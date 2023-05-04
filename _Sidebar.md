@@ -1,4 +1,5 @@
 ### [[Home|Home]]
 
 ### Mobs
-- [[Deepfish|mobs/Deepfish]]
+- [[Deepfish|mobs\Deepfish]]
+- 

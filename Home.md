@@ -1,4 +1,4 @@
-![banner](images\species_banner.png)
+![banner](images/species_banner.png)
 # Welcome to the **Species** wiki!
 
 Yippee a mod that adds fictional mobs to the game, with cool and unique functions.
