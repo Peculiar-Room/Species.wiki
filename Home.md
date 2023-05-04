@@ -9,3 +9,5 @@ This wiki is made to help people navigate all the silly features the mod offers 
 It's currently WIP, so if you have any questions, let us know in our discord server!
 
 It is also, if not stated otherwise, always referring to the latest version of the mod.
+
+![first_update](images/first_update.png)
