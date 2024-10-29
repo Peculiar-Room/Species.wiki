@@ -6,9 +6,9 @@
 
 | Attribute    | Value |
 | --------: | :------- |
-| Health points | `2` ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) ) |
-| Behavior | Passive |
-| Mob type | Ambient |
+| **Health points** | `2` ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) ) |
+| **Behavior** | Passive |
+| **Mob type** | Ambient |
 
 </div>
 
