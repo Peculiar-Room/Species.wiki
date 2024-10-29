@@ -22,7 +22,7 @@ Deepfish can spawn in groups of `4` to `6` in any biome. A deepfish needs water 
 
 | Item | Roll Chance | Quantity  (Default) | Quantity (Looting I) | Quantity (Looting II) | Quantity (Looting III) |
 | :-------- | :------- | :------- | :------- | :------- | :------- |
-| ![Slimeball](https://minecraft.wiki/images/Invicon_Slimeball.png?ed89f) - Slimeball | `5%` | `0`-`1` | `0`-`1` | `0`-`1` | `0`-`1` |
+| ![Slimeball](https://minecraft.wiki/images/Invicon_Slimeball.png?ed89f)Slimeball | `5%` | `0`-`1` | `0`-`1` | `0`-`1` | `0`-`1` |
 
 - `1`-`3` experience points when killed by a player or tamed wolf
 
