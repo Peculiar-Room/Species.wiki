@@ -23,14 +23,20 @@ Limpet type depends on various spawning conditions.
 | :-------- | ------- | ------- | :-------: |
 | ![image](https://github.com/user-attachments/assets/d8a29e2c-d0e5-4196-8fb6-3eee0fbaa9f9) Emerald | Above `20` | [MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains) | - |
 | ![image](https://github.com/user-attachments/assets/fee17543-552f-4a04-8ce2-193a90b3ddb5) Coal | Above `20` and below `-20` | Any | -|
-| ![image](https://github.com/user-attachments/assets/b6c47404-3958-4fa2-9829-53b5ed587c04) Lapis | Above `20` | Any | $\frac{1}{6}$|
+| ![image](https://github.com/user-attachments/assets/b6c47404-3958-4fa2-9829-53b5ed587c04) Lapis Lazuli | Above `20` | Any | $\frac{1}{6}$|
 | ![image](https://github.com/user-attachments/assets/b4bb70cc-c749-4bb6-a017-4cc819f9f521) Amethyst | `20` to `-20` | Any | - |
 | ![image](https://github.com/user-attachments/assets/4fc1c291-c580-44be-9776-4ee9ba6a6585) Diamond | Below `-20` | Any | $\frac{1}{6}$ |
 
 ## Drops
-
+# On Death
 - `0`-`5` experience points when killed by a player or tamed wolf. Only a limpet that has lost its shell can be killed.
+# When Mined
+Limpets with minerals on them can be struck with a pickaxe multiple times in order to extract them. Fortune affects the amount of items dropped.
 
+| Item | Quantity  (Default) | Quantity (Fortune I) | Quantity (Fortune II) | Quantity (Fortune III) |
+| :-------- | :------- | :------- | :------- | :------- |
+|![image](https://github.com/user-attachments/assets/379c0493-ea4f-4a08-864a-3004cffd9cb1) Coal| `0` to `24` | `14` to `27` | `14` to `31` | `14` to `34` |
+|![image](https://github.com/user-attachments/assets/bf2f5cec-8ec8-402c-a280-e3b8a8ece054) Lapis Lazuli| `0` to `16` | `16` to `18` | `16` to `20` | `14` to `23` |
 ## Behavior
 Deepfish tend to swim in schools with a maximum of `7` deepfish per school.
 Deepfish can be collected using a bucket. When placed down from a bucket, they will not despawn.
