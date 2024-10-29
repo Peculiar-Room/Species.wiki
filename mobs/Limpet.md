@@ -29,7 +29,7 @@ Limpet type depends on various spawning conditions.
 
 ## Drops
 
-- `1`-`3` experience points when killed by a player or tamed wolf
+- `0`-`5` experience points when killed by a player or tamed wolf. Only a limpet that has lost its shell can be killed.
 
 ## Behavior
 Deepfish tend to swim in schools with a maximum of `7` deepfish per school.
