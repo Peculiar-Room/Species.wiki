@@ -1,8 +1,5 @@
 ### [[Home|Home]]
 
-***
-
-
 ## Mobs
 
 ### v1: Release 
