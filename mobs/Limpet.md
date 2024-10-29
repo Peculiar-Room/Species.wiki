@@ -12,7 +12,7 @@
 
 </div>
 
-Limpets are a shy mollusc found all across the overworld. Their unique shells can occasionally have minerals on them. The type of mineral depends on the place the limpet spawned. These minerals can be extracted, but not before chasing the limpet down. Designed by [GLaDOS](https://github.com/Peculiar-Room/Species/wiki#development). 
+Limpets are a shy mollusc found all across the overworld. Their unique shells can occasionally have minerals on them. The type of mineral depends on the limpet's environment. These minerals can be extracted, but not before chasing the limpet down. Designed by [GLaDOS](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
 
