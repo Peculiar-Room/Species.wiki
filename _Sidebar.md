@@ -9,3 +9,7 @@
 
 ### v2: Mobs that Time Forgot
 - [[Mammutilation|Mammutilation]]
+- [[Goober|Goober]]
+- [[Springling|Springling]]
+- [[Treeper|Treeper]]
+- [[Cruncher|Cruncher]]
