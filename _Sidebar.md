@@ -1,4 +1,9 @@
-## [[Home|Home]]
+### [[Home|Home]]
+
+***
+
+
+## Mobs
 
 ### v1: Release 
 - [[Deepfish|Deepfish]]
@@ -16,3 +21,7 @@
 
 ### v3: Peaceful
 - [[???|???]]
+
+## Structures
+- [[Wraptor Coop|Wraptor Coop]]
+- [[Paleontology Digsite|Paleontology Digsite]]
