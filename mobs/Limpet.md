@@ -59,7 +59,7 @@ Limpet shells have `3` breaking stages, after which the shell will completely br
 
 Using a silk touch pickaxe on the limpet will remove only the minerals, leaving the shell on. It will also grant the player an advancement.
 
-# Easter-Eggs
+# Easter eggs
 Limpets named `Gary` will take on a unique skin. 
 ![limpet(18)](https://github.com/user-attachments/assets/06a3ad9d-e32a-4edb-ba2c-64dcd2d7fb0f)
 
