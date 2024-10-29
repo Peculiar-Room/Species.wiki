@@ -61,7 +61,7 @@ Using a silk touch pickaxe on the limpet will remove only the minerals, leaving 
 
 ### Easter eggs
 Limpets named `Gary` will take on a unique skin. 
-![limpet(18)](https://github.com/user-attachments/assets/06a3ad9d-e32a-4edb-ba2c-64dcd2d7fb0f)
+![limpet(18)](https://github.com/user-attachments/assets/00959a9e-0cef-4b2f-9eb6-96d0eef5d311)
 
 
 ## Advancements
