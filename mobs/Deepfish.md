@@ -6,13 +6,13 @@
 
 | Attribute    | Value |
 | --------: | :------- |
-| Health points | 2 ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) ) |
+| Health points | `2` ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) ) |
 | Behavior | Passive |
 | Mob type | Ambient |
 
 </div>
 
-Deepfish are an aquatic ambient passive mob found underground. They were made by [Bornulhu](https://github.com/Peculiar-Room/Species/wiki#development). 
+Deepfish are an aquatic ambient passive mob found underground. Designed by [Bornulhu](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
 
@@ -20,9 +20,14 @@ Deepfish can spawn in groups of `4` to `6` in any biome. A deepfish needs water 
 
 ## Drops
 
+| Item | Roll Chance | Quantity  (Default) | Quantity (Looting I) | Quantity (Looting II) | Quantity (Looting III) |
+| :-------- | :------- | :------- | :------- | :------- | :------- |
+| ![Slimeball](https://minecraft.wiki/images/Invicon_Slimeball.png?ed89f) Slimeball | `5%` | `0`-`1` | `0`-`1` | `0`-`1` | `0`-`1` |
 
+- `1`-`3` experience points when killed by a player or tamed wolf
 
 ## Behavior
-
-## Gallery
+Deepfish tend to swim in schools with a maximum of `7` deepfish per school. 
+Deepfish can be collected using a bucket. When placed down from a bucket, they will not despawn. 
+The eyes, mouth and tail of a deepfish pulsate in and out of visibility.  
 
