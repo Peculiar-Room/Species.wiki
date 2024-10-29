@@ -8,7 +8,7 @@
 | --------: | :------- |
 | Health points | 2 ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) ) |
 | Behavior | Passive |
-| Mob Type | Ambient |
+| Mob type | Ambient |
 
 </div>
 
@@ -16,8 +16,11 @@ Deepfish are an aquatic ambient passive mob found underground. They were made by
 
 ## Spawning
 
+Deepfish can spawn in groups of `4` to `6` in any biome. A deepfish needs water blocks at Y-level `0` and below at a light level of `0`, in order to spawn.
 
 ## Drops
+
+
 
 ## Behavior
 
