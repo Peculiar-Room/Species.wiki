@@ -12,7 +12,7 @@
 
 </div>
 
-Deepfish are an aquatic ambient passive mob found underground. Designed by [Bornulhu](https://github.com/Peculiar-Room/Species/wiki#development). 
+Deepfish are an enigmatic fish found underground. They have various pink markings across their bodies that pulsate, and they make musical 'hums' in order to communicate. Designed by [Bornulhu](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
 
