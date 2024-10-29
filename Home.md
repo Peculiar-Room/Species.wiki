@@ -15,3 +15,4 @@ The core developers make the first five mobs - Ninni, Noon, Reda, Bornhulu, GLaD
 Additionally, each update adds a new music disc - made by a guest musician. Check out the [Species OST](https://youtube.com/playlist?list=PLEd0SRSGI4YZNN0DqAPesPPwLdSmGYRZF&si=epQ32YkJZB_PmXS8) on youtube! 
 
 ![first_update](images/first_update.png)
+![image](https://github.com/user-attachments/assets/3704e467-599c-4c7d-ab23-010de26e0316)
