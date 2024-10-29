@@ -27,8 +27,8 @@ Deepfish can spawn in groups of `4` to `6` in any biome. A deepfish needs water 
 - `1`-`3` experience points when killed by a player or tamed wolf
 
 ## Behavior
-Deepfish tend to swim in schools with a maximum of `7` deepfish per school. 
-Deepfish can be collected using a bucket. When placed down from a bucket, they will not despawn. 
-The eyes, mouth and tail of a deepfish pulsate in and out of visibility.  
+Deepfish tend to swim in schools with a maximum of `7` deepfish per school.
+Deepfish can be collected using a bucket. When placed down from a bucket, they will not despawn.
+The eyes, mouth and tail of a deepfish pulsate in and out of visibility.
 Deepfish will suffocate and die outside of water. 
 
