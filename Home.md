@@ -8,4 +8,5 @@ This wiki is made to help people navigate all the features the mod offers. Almos
 
 Feel free to join our discord server if you have any questions! 
 
+
 ![first_update](images/first_update.png)
