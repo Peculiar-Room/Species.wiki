@@ -7,7 +7,7 @@
 - [[Roombug|Roombug]]
 - [[Wraptor|Wraptor]]
 
-### v2: Mobs that Time Forgot
+### v2: Mobs That Time Forgot
 - [[Goober|Goober]]
 - [[Mammutilation|Mammutilation]]
 - [[Springling|Springling]]
