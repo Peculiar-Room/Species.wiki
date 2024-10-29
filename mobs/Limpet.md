@@ -20,12 +20,12 @@ Limpets  can spawn in any biome except the deep dark. They require a light level
 Limpet type depends on various spawning conditions. 
 
 | Mineral    | Y-Level | Biome | Chance |
-| :--------: | ------- | ------- | :-------: |
-| ![image](https://github.com/user-attachments/assets/1ba6e5f7-963c-4434-a698-3bdda3967a24) Emerald | Above `20` | [MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains) | - |
-| Coal | Above `20` and below `-20` | Any | -|
-| Lapis | Above `20` | Any | $\frac{1}{6}$|
-| Amethyst | `20` to `-20` | Any | - |
-| Diamond | Below `-20` | Any | $\frac{1}{6}$ |
+| :-------- | ------- | ------- | :-------: |
+| ![image](https://github.com/user-attachments/assets/d8a29e2c-d0e5-4196-8fb6-3eee0fbaa9f9) Emerald | Above `20` | [MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains) | - |
+| ![image](https://github.com/user-attachments/assets/fee17543-552f-4a04-8ce2-193a90b3ddb5) Coal | Above `20` and below `-20` | Any | -|
+| ![image](https://github.com/user-attachments/assets/b6c47404-3958-4fa2-9829-53b5ed587c04) Lapis | Above `20` | Any | $\frac{1}{6}$|
+| ![image](https://github.com/user-attachments/assets/b4bb70cc-c749-4bb6-a017-4cc819f9f521) Amethyst | `20` to `-20` | Any | - |
+| ![image](https://github.com/user-attachments/assets/4fc1c291-c580-44be-9776-4ee9ba6a6585) Diamond | Below `-20` | Any | $\frac{1}{6}$ |
 
 ## Drops
 
