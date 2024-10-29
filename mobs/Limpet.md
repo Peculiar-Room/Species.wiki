@@ -28,9 +28,9 @@ Limpet type depends on various spawning conditions.
 | ![image](https://github.com/user-attachments/assets/4fc1c291-c580-44be-9776-4ee9ba6a6585) Diamond | Below `-20` | ANY | $\frac{1}{6}$ |
 
 ## Drops
-# On Death
+### On Death
 - `0`-`5` experience points when killed by a player or tamed wolf. Only a limpet that has lost its shell can be killed.
-# When Mined
+### When Mined
 Limpets with minerals on them can be struck with a pickaxe multiple times in order to extract them. Fortune affects the amount of items dropped.
 
 | Item | Quantity  (Default) | Quantity (Fortune I) | Quantity (Fortune II) | Quantity (Fortune III) | Tool 
@@ -59,7 +59,7 @@ Limpet shells have `3` breaking stages, after which the shell will completely br
 
 Using a silk touch pickaxe on the limpet will remove only the minerals, leaving the shell on. It will also grant the player an advancement.
 
-# Easter eggs
+### Easter eggs
 Limpets named `Gary` will take on a unique skin. 
 ![limpet(18)](https://github.com/user-attachments/assets/06a3ad9d-e32a-4edb-ba2c-64dcd2d7fb0f)
 
