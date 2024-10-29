@@ -12,20 +12,20 @@
 
 </div>
 
-Limpets are a shy mollusc found all across the overworld. Their unique shells can occasionally have minerals on them. The type of mineral depends on the limpet's environment. These minerals can be extracted, but not before chasing the limpet down. Designed by [GLaDOS](https://github.com/Peculiar-Room/Species/wiki#development). 
+Limpets are a shy mollusk found all across the overworld. Their unique shells can occasionally have minerals on them. The type of mineral depends on the limpet's environment. These minerals can be extracted, but not before chasing the limpet down. Designed by [GLaDOS](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
 
-Limpets  can spawn in any biome except the deep dark. They require a light level of `0` in order to spawn. 
+Limpets can spawn in any biome except the deep dark. They require a light level of `0` in order to spawn. 
 Limpet type depends on various spawning conditions. 
 
 | Mineral    | Y-Level | Biome | Chance |
 | :-------- | ------- | ------- | :-------: |
 | ![image](https://github.com/user-attachments/assets/d8a29e2c-d0e5-4196-8fb6-3eee0fbaa9f9) Emerald | Above `20` | [MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains) | - |
-| ![image](https://github.com/user-attachments/assets/fee17543-552f-4a04-8ce2-193a90b3ddb5) Coal | Above `20` and below `-20` | Any | -|
-| ![image](https://github.com/user-attachments/assets/b6c47404-3958-4fa2-9829-53b5ed587c04) Lapis Lazuli | Above `20` | Any | $\frac{1}{6}$|
-| ![image](https://github.com/user-attachments/assets/b4bb70cc-c749-4bb6-a017-4cc819f9f521) Amethyst | `20` to `-20` | Any | - |
-| ![image](https://github.com/user-attachments/assets/4fc1c291-c580-44be-9776-4ee9ba6a6585) Diamond | Below `-20` | Any | $\frac{1}{6}$ |
+| ![image](https://github.com/user-attachments/assets/fee17543-552f-4a04-8ce2-193a90b3ddb5) Coal | Above `20` and below `-20` | ANY | -|
+| ![image](https://github.com/user-attachments/assets/b6c47404-3958-4fa2-9829-53b5ed587c04) Lapis Lazuli | Above `20` | ANY | $\frac{1}{6}$|
+| ![image](https://github.com/user-attachments/assets/b4bb70cc-c749-4bb6-a017-4cc819f9f521) Amethyst | `20` to `-20` | ANY | - |
+| ![image](https://github.com/user-attachments/assets/4fc1c291-c580-44be-9776-4ee9ba6a6585) Diamond | Below `-20` | ANY | $\frac{1}{6}$ |
 
 ## Drops
 # On Death
@@ -33,14 +33,38 @@ Limpet type depends on various spawning conditions.
 # When Mined
 Limpets with minerals on them can be struck with a pickaxe multiple times in order to extract them. Fortune affects the amount of items dropped.
 
-| Item | Quantity  (Default) | Quantity (Fortune I) | Quantity (Fortune II) | Quantity (Fortune III) |
-| :-------- | :------- | :------- | :------- | :------- |
-|![image](https://github.com/user-attachments/assets/379c0493-ea4f-4a08-864a-3004cffd9cb1) Coal| `0` to `24` | `14` to `27` | `14` to `31` | `14` to `34` |
-|![image](https://github.com/user-attachments/assets/bf2f5cec-8ec8-402c-a280-e3b8a8ece054) Lapis Lazuli| `0` to `16` | `16` to `18` | `16` to `20` | `16` to `23` |
-|![image](https://github.com/user-attachments/assets/e3d3e2e7-e8dc-4cec-b7fc-5082e2565274) Amethyst| `0` to `8` | `8` to `9` | `8` to `10` | `8` to `11` |
-|![image](https://github.com/user-attachments/assets/4056313d-d252-40c1-b14e-7f1ed4ff931c) Diamond| `0` to `6` | `6` | `6` to `7` | `6` to `8` |
+| Item | Quantity  (Default) | Quantity (Fortune I) | Quantity (Fortune II) | Quantity (Fortune III) | Tool 
+| :-------- | :------- | :------- | :------- | :------- | :------- |
+|![image](https://github.com/user-attachments/assets/8d215805-f0fc-4541-a9f1-32af3967cace) Emerald| `0` to `8` | `4` to `9` | `4` to `10` | `4` to `11` | ![image](https://github.com/user-attachments/assets/a96b1c30-212d-4ca4-bdbf-d0935839f330) Iron or higher |
+|![image](https://github.com/user-attachments/assets/379c0493-ea4f-4a08-864a-3004cffd9cb1) Coal| `0` to `24` | `14` to `27` | `14` to `31` | `14` to `34` | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher |
+|![image](https://github.com/user-attachments/assets/bf2f5cec-8ec8-402c-a280-e3b8a8ece054) Lapis Lazuli| `0` to `16` | `8` to `18` | `8` to `20` | `8` to `23` | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher |
+|![image](https://github.com/user-attachments/assets/e3d3e2e7-e8dc-4cec-b7fc-5082e2565274) Amethyst| `0` to `8` | `4` to `9` | `4` to `10` | `4` to `11` | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher |
+|![image](https://github.com/user-attachments/assets/4056313d-d252-40c1-b14e-7f1ed4ff931c) Diamond| `0` to `6` | `3` to `6` | `3` to `7` | `3` to `8` | ![image](https://github.com/user-attachments/assets/a96b1c30-212d-4ca4-bdbf-d0935839f330) Iron or higher |
+
 ## Behavior
-Deepfish tend to swim in schools with a maximum of `7` deepfish per school.
-Deepfish can be collected using a bucket. When placed down from a bucket, they will not despawn.
-The eyes, mouth and tail of a deepfish pulsate in and out of visibility.
-Deepfish will suffocate and die outside of water. 
+A limpet with a shell will resist all non-pickaxe attacks up to `12` hp. Limpets are capable of hiding in their shells, and they will do so when hit. Limpets that are hiding in their shell can be walked on, similar to a shulker.
+
+When a player holds a pickaxe in their hand, a limpet will sit in place and quiver, while making whimpering noises. Striking them breaks their shell by a stage and initiates a chase, where the limpet will attempt to run away from the player. The pickaxe will enter a `4` second cooldown ( `80` ticks ) for every successful hit in survival mode.
+
+Limpet shells have `3` breaking stages, after which the shell will completely break, leaving the limpet exposed and dropping its respective minerals. A partially broken shell can be repaired with its respective minerals. A limpet that has been repaired will not despawn. 
+
+| Limpet   | Mineral | 
+| -------- | ------- | 
+| ![image](https://github.com/user-attachments/assets/f05e03c0-37bc-4172-b54e-0f482a17869e) None | ![image](https://github.com/user-attachments/assets/32465601-d0d3-490e-b417-61afa7f3e6bc) Bonemeal |
+| ![image](https://github.com/user-attachments/assets/d8a29e2c-d0e5-4196-8fb6-3eee0fbaa9f9) Emerald | ![image](https://github.com/user-attachments/assets/8d215805-f0fc-4541-a9f1-32af3967cace) Emerald |
+| ![image](https://github.com/user-attachments/assets/fee17543-552f-4a04-8ce2-193a90b3ddb5) Coal | ![image](https://github.com/user-attachments/assets/379c0493-ea4f-4a08-864a-3004cffd9cb1) Coal |
+| ![image](https://github.com/user-attachments/assets/b6c47404-3958-4fa2-9829-53b5ed587c04) Lapis Lazuli | ![image](https://github.com/user-attachments/assets/bf2f5cec-8ec8-402c-a280-e3b8a8ece054) Lapis Lazuli | 
+| ![image](https://github.com/user-attachments/assets/b4bb70cc-c749-4bb6-a017-4cc819f9f521) Amethyst |![image](https://github.com/user-attachments/assets/e3d3e2e7-e8dc-4cec-b7fc-5082e2565274) Amethyst| 
+| ![image](https://github.com/user-attachments/assets/4fc1c291-c580-44be-9776-4ee9ba6a6585) Diamond |  ![image](https://github.com/user-attachments/assets/4056313d-d252-40c1-b14e-7f1ed4ff931c) Diamond | 
+
+Using a silk touch pickaxe on the limpet will remove only the minerals, leaving the shell on. It will also grant the player an advancement.
+
+# Easter-Eggs
+Limpets named `Gary` will take on a unique skin. 
+![limpet(18)](https://github.com/user-attachments/assets/06a3ad9d-e32a-4edb-ba2c-64dcd2d7fb0f)
+
+
+## Advancements
+| Icon   | Advancement | In-game description |
+| :--------: | ------- | ------- |
+| ![image](https://github.com/user-attachments/assets/cfaa487b-e847-475c-973a-782963319187) | The Conchequences of Hiding | Break the Shell of a Limpet using Silk Touch |
