@@ -7,7 +7,7 @@
 | Attribute    | Value |
 | --------: | :------- |
 | **Health points** | `10` ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) ) |
-| **Behavior** | Passive <br /> Hostile only if [birt dwelling]() is broken |
+| **Behavior** | Passive <br /> Hostile only if [birt dwelling](https://github.com/Peculiar-Room/Species/wiki/Birt#birt-dwelling) is broken or [birt egg](https://github.com/Peculiar-Room/Species/wiki/Birt#birt-egg ) is harvested |
 | **Mob ID** | `species:birt` |
 
 </div>
@@ -24,9 +24,9 @@ Naturally generated [birt dwellings](https://github.com/Peculiar-Room/Species/wi
 - `1`-`3` experience points when killed by a player or tamed wolf. Like other baby animals, killing a baby birt yields no experience.
 
 ## Behavior
-Birts hover a few blocks off the ground, and they often land on the ground. Despite having babies, birts cannot be bred - the only way to spawn a baby birt is by throwing a [birt egg](https://github.com/Peculiar-Room/Species/wiki/Birt#birt-egg ).
+Birts hover a few blocks off the ground, and they often land on the ground. Despite having babies, birts cannot be bred - the only way to spawn a baby birt is by throwing a [birt egg](https://github.com/Peculiar-Room/Species/wiki/Birt#birt-egg).
 
-Birts have a unique way of communicating - when two birts are near each other, their antennae and eyes may vibrate and flash, alongside their entire bodies. After a few seconds of flashing, they birt will send a signal to the other birt in the interaction. This behavior has no affect on the player. 
+Birts have a unique way of communicating - when two birts are near each other, their antennae and eyes may vibrate and flash, alongside their entire bodies. After a few seconds of flashing, the birt will send a signal to the other birt in the interaction. This behavior has no affect on the player. 
 
 ### Housing
 
