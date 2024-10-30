@@ -106,6 +106,23 @@ Birted is an effect that prevents mobs or players from jumping or walking. It al
 
 A mob or player hit by a birt egg without the birted effect already applied will play a custom 'stunning' sound. 
 
+### dial
+<div align="center">
+
+| ![image](https://github.com/user-attachments/assets/2f1cf896-b147-4bb7-b40f-93ff734d0975) | 
+| :--------: |
+| ![image](https://github.com/user-attachments/assets/ffd78f2c-0ae1-408e-9ca3-1624334a1a56) |
+
+| Attribute    | Value |
+| :-------- | :------- |
+| Stackable | No |
+
+</div>
+
+The disc 'dial' can be crafted using disc 5 fragments and a birt egg. 
+| Ingredients    | Crafting recipe |
+| :-------- | :-------: |
+| Birt Egg <br /> + Disc Fragments | ![image](https://github.com/user-attachments/assets/10e77390-79e5-4e59-9493-baef1d6b5169) |
 
 ## Advancements
 | Icon   | Advancement | In-game description |
