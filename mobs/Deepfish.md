@@ -19,7 +19,7 @@ Deepfish are an enigmatic fish found underground. They have various pink marking
 Deepfish can spawn in groups of `4` to `6` in any biome. A deepfish needs water blocks at Y-level `0` and below at a light level of `0`, in order to spawn.
 
 ## Drops
-
+### On Death
 | Item | Roll Chance | Quantity  (Default) | Quantity (Looting I) | Quantity (Looting II) | Quantity (Looting III) |
 | :--------: | :------- | :------- | :------- | :------- | :------- |
 | ![image](https://github.com/user-attachments/assets/e77a790b-f38e-4e34-961f-be33ab38938e) Slimeball | `5%` | `0`-`1` | `0`-`1` | `0`-`1` | `0`-`1` |
