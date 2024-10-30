@@ -57,7 +57,7 @@ Limpet shells have `3` breaking stages, after which the shell will completely br
 | ![image](https://github.com/user-attachments/assets/b4bb70cc-c749-4bb6-a017-4cc819f9f521) Amethyst |![image](https://github.com/user-attachments/assets/e3d3e2e7-e8dc-4cec-b7fc-5082e2565274) Amethyst| 
 | ![image](https://github.com/user-attachments/assets/4fc1c291-c580-44be-9776-4ee9ba6a6585) Diamond |  ![image](https://github.com/user-attachments/assets/4056313d-d252-40c1-b14e-7f1ed4ff931c) Diamond | 
 
-Using a silk touch pickaxe on the limpet will remove only the minerals, leaving the shell on. It will also grant the player an advancement.
+Using a silk touch pickaxe on the limpet will remove only the minerals, leaving the shell intact. It will also grant the player an advancement.
 
 ### Easter eggs
 Limpets named `Gary` will take on a unique skin. 
