@@ -16,18 +16,20 @@ Limpets are a shy mollusk found all across the overworld. Their unique shells ca
 
 ## Spawning
 
-Limpets spawn naturally on stone, granite, diorite, andesite, tuff, and deepslate. They can spawn in any biome except the deep dark. They require a light level of `0`, and a sky light of `0` in order to spawn.
+Limpets spawn naturally on stone, granite, diorite, andesite, tuff, and deepslate. They can spawn in any biome except biomes in the `#species:without_limpet_spawns` tag. They require a light level of `0`, and a sky light of `0` in order to spawn.
 Limpet type depends on various spawning conditions. 
 
 | Limpet Type    | Y-Level | Biome | Chance |
 | :-------- | ------- | ------- | :-------: |
-| ![image](https://i.imgur.com/cOWBtY2.png) Emerald | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> `16` to `30` |[`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#is_mountain`](https://minecraft.wiki/w/Tag)<br /> ANY | `80%`<br />`30%`<br />`20%`<br />`5%`<br /> |
-| ![image](https://i.imgur.com/wleXY2u.png) Coal | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> Above `30`<br /> `16` to `30`<br /> Below `16` | [`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#is_mountain`](https://minecraft.wiki/w/Tag)<br /> ANY<br /> ANY<br /> ANY | `20%` <br /> `50%` <br /> `60%` <br />`80%` <br />`65%` <br />`45%` <br />|
-| ![image](https://i.imgur.com/f1xvvZl.png) Lapis Lazuli | `30` to `64` <br />  `16` to `30` <br />Above `30` <br /> `16` to `30`<br /> Below `16` | [`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>ANY<br />ANY<br />ANY<br /> | `20%` <br /> `10%` <br /> `20%` <br /> `20%` <br /> `20%` |
+| ![image](https://i.imgur.com/cOWBtY2.png) Emerald | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> `16` to `30` |[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br /> ANY | `80%`<br />`30%`<br />`20%`<br />`5%`<br /> |
+| ![image](https://i.imgur.com/wleXY2u.png) Coal | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> Above `30`<br /> `16` to `30`<br /> Below `16` | [`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br /> ANY<br /> ANY<br /> ANY | `20%` <br /> `50%` <br /> `60%` <br />`80%` <br />`65%` <br />`45%` <br />|
+| ![image](https://i.imgur.com/f1xvvZl.png) Lapis Lazuli | `30` to `64` <br />  `16` to `30` <br />Above `30` <br /> `16` to `30`<br /> Below `16` | [`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>ANY<br />ANY<br />ANY<br /> | `20%` <br /> `10%` <br /> `20%` <br /> `20%` <br /> `20%` |
 | ![image](https://i.imgur.com/pgq4PDp.png) Amethyst | `16` to `30` | ANY | `10%` |
 | ![image](https://i.imgur.com/BUPjtPi.png) Diamond | Below `16` | ANY | `35%` |
 
-`#is_mountain` refers to the meadow, frozen peaks, jagged peaks, stony peaks, snowy slopes and cherry grove
+`#species:without_limpet_spawns` by default only comprehends the deep dark
+
+`#minecraft:is_mountain` refers to the meadow, frozen peaks, jagged peaks, stony peaks, snowy slopes and cherry grove
 
 ## Drops
 ### On Death
