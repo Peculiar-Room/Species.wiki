@@ -12,16 +12,17 @@ Feel free to join the [The Peculiar Room](https://discord.gg/gt74VjsggK) discord
 Each update has a specific theme - every mob is made based on this theme. Typically, the update adds 6 new mobs. 
 The core developers ( Noonyeyz, Floofhips, GLaDOS edition, Ninni, and Bornulhu ) make the first five mobs. The sixth mob is made by a guest artist, chosen by the developers.
 
-| Guest Artist   | Social | Mob |
-| :-------- | :------- | :------- |
-| ??? | ??? | ??? |
+| Update | Guest Artist   | Social | Mob |
+| :-------- | :-------- | :------- | :------- |
+| v3 | ??? | ??? | ??? |
 
 Additionally, each update adds a new music disc - made by a guest musician. Check out the [Species OST](https://youtube.com/playlist?list=PLEd0SRSGI4YZNN0DqAPesPPwLdSmGYRZF&si=epQ32YkJZB_PmXS8) on youtube! 
 
-| Guest Musician   | Social | Track |
-| :------- | :------- | :------- |
-| bunten | ??? | ![image](https://github.com/user-attachments/assets/7049131a-55c7-4e4c-9c2d-c68646d28f49) dial |
-| Exclaim! | ??? | ![image](https://github.com/user-attachments/assets/4099600b-747d-40e6-bb33-01c39424bf2f) Lapidarian |
+| Update | Guest Musician   | Social | Track |
+| :------- | :------- | :------- | :------- |
+| v1 | bunten | ??? | ![image](https://github.com/user-attachments/assets/7049131a-55c7-4e4c-9c2d-c68646d28f49) dial |
+| v2 | Exclaim! | ??? | ![image](https://github.com/user-attachments/assets/4099600b-747d-40e6-bb33-01c39424bf2f) Lapidarian |
+| v3 | ??? | ??? | ??? |
 
 ![first_update](images/first_update.png)
 ![image](https://github.com/user-attachments/assets/3704e467-599c-4c7d-ab23-010de26e0316)
