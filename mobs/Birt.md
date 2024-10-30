@@ -12,23 +12,13 @@
 
 </div>
 
-Deepfish are an enigmatic fish found underground. They have various pink markings across their bodies that pulsate, and they make musical 'hums' in order to communicate. Designed by [Bornulhu](https://github.com/Peculiar-Room/Species/wiki#development). 
+Birts are not-quite-birds that flock in birch forests. They often gather and plot in their nests, and are able to communicate with each other over long distances using a long antennae on the top of their heads. Their eggs are extremely tough and can concuss any entity if thrown at them. Designed by [Reda](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
 
-Deepfish can spawn in groups of `4` to `6` in any biome. A deepfish needs water blocks at Y-level `0` and below at a light level of `0`, in order to spawn.
-
 ## Drops
-
-| Item | Roll Chance | Quantity  (Default) | Quantity (Looting I) | Quantity (Looting II) | Quantity (Looting III) |
-| :--------: | :------- | :------- | :------- | :------- | :------- |
-| ![Slimeball](https://minecraft.wiki/images/Invicon_Slimeball.png?ed89f)Slimeball | `5%` | `0`-`1` | `0`-`1` | `0`-`1` | `0`-`1` |
 
 - `1`-`3` experience points when killed by a player or tamed wolf
 
 ## Behavior
-Deepfish tend to swim in schools with a maximum of `7` deepfish per school. 
-Deepfish can be collected using a bucket. When placed down from a bucket, they will not despawn. 
-The eyes, mouth and tail of a deepfish pulsate in and out of visibility.  
-Deepfish will suffocate and die outside of water. 
 
