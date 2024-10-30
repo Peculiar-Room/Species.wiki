@@ -50,7 +50,7 @@ Birted birches are birch trees that can spawn in any biome tagged `#birt_tree_sp
 
 Breaking a birt dwelling will aggravate any birts inside or nearby.
 
-A single [birt egg]() will be spawned every-day within a birt dwelling, per birt  inside. These eggs can be harvested by right-clicking the birt dwelling. Doing so aggravates the birts inside. In order to harvest eggs without aggravating the birts inside, the player must make [loud sounds]() around the dwelling. 
+A single [birt egg]() will be spawned every-day within a birt dwelling, per birt  inside. These eggs can be harvested by right-clicking the birt dwelling. Doing so aggravates the birts inside. In order to harvest eggs without aggravating the birts inside, the player must make [loud sounds]() within `16` blocks of the dwelling. 
 
 <div align="center">
 
