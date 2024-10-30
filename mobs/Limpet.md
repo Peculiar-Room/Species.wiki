@@ -48,7 +48,7 @@ When a player holds a pickaxe in their hand, a limpet will sit in place and quiv
 
 Limpet shells have `3` breaking stages, after which the shell will completely break, leaving the limpet exposed and dropping its respective minerals. A partially broken shell can be repaired with its respective minerals. A limpet that has been repaired will not despawn. 
 
-| Limpet   | Mineral | 
+| Limpet   | Repair  Mineral | 
 | -------- | ------- | 
 | ![image](https://github.com/user-attachments/assets/f05e03c0-37bc-4172-b54e-0f482a17869e) None | ![image](https://github.com/user-attachments/assets/32465601-d0d3-490e-b417-61afa7f3e6bc) Bonemeal |
 | ![image](https://github.com/user-attachments/assets/d8a29e2c-d0e5-4196-8fb6-3eee0fbaa9f9) Emerald | ![image](https://github.com/user-attachments/assets/8d215805-f0fc-4541-a9f1-32af3967cace) Emerald |
