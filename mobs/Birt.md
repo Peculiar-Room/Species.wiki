@@ -12,7 +12,7 @@
 
 </div>
 
-Birts are not-quite-birds that flock in birch forests. They often gather and plot in their nests, and are able to communicate with each other over long distances using a long antenna on the top of their heads. Their eggs are extremely tough and can concuss any entity if thrown at them. Designed by [Floofhips](https://github.com/Peculiar-Room/Species/wiki#development). 
+Birts are not-quite-birds that flock in birch forests. They often gather and plot in their nests, and are able to communicate with each other over long distances using a long antenna on the top of their heads. Their eggs are extremely tough and can concuss mobs or players if thrown at them. Designed by [Floofhips](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
 Naturally generated [birt dwellings](https://github.com/Peculiar-Room/Species/wiki/Birt#birt-dwelling) generate with `2` to `3` birts in them. Birt dwellings can generate on [birted birches](https://github.com/Peculiar-Room/Species/wiki/Birt#birted-birch)
