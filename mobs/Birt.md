@@ -8,13 +8,14 @@
 | --------: | :------- |
 | **Health points** | `10` ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) ) |
 | **Behavior** | Neutral |
-| **Mob type** | Ambient |
+| **Mob ID** | `species:birt` |
 
 </div>
 
 Birts are not-quite-birds that flock in birch forests. They often gather and plot in their nests, and are able to communicate with each other over long distances using a long antennae on the top of their heads. Their eggs are extremely tough and can concuss any entity if thrown at them. Designed by [Reda](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
+Naturally generated [birt dwellings](null) generate with 3 birts in them. 
 
 ## Drops
 
