@@ -29,7 +29,7 @@ Deepfish can spawn in groups of `4` to `6` in any biome. A deepfish needs water 
 ## Behavior
 Deepfish tend to swim in schools with a maximum of `7` deepfish per school. The eyes, mouth and tail of a deepfish pulsate in and out of visibility.  
  
-Deepfish can be collected using a bucket. Deepfish placed down from a bucket will not despawn. When a bucket of deepfish is placed down, it wiil place the deepfish within a block of water, whilst emptying the bucket. 
+Deepfish can be collected using a bucket. Deepfish placed down from a bucket will not despawn. When a bucket of deepfish is placed down, it will place the deepfish within a block of water, whilst emptying the bucket. 
 
 Deepfish will suffocate and die outside of water. 
 
