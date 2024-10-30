@@ -7,12 +7,12 @@
 | Attribute    | Value |
 | --------: | :------- |
 | **Health points** | `10` ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) ) |
-| **Behavior** | Neutral |
+| **Behavior** | Passive <br /> Hostile only if [birt dwelling]() is broken |
 | **Mob ID** | `species:birt` |
 
 </div>
 
-Birts are not-quite-birds that flock in birch forests. They often gather and plot in their nests, and are able to communicate with each other over long distances using a long antennae on the top of their heads. Their eggs are extremely tough and can concuss any entity if thrown at them. Designed by [Floofhips](https://github.com/Peculiar-Room/Species/wiki#development). 
+Birts are not-quite-birds that flock in birch forests. They often gather and plot in their nests, and are able to communicate with each other over long distances using a long antenna on the top of their heads. Their eggs are extremely tough and can concuss any entity if thrown at them. Designed by [Floofhips](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
 Naturally generated [birt dwellings]() generate with `2` to `3` birts in them. Birt dwellings can generate on [birted birches]()
@@ -21,9 +21,24 @@ Naturally generated [birt dwellings]() generate with `2` to `3` birts in them. B
 
 ## Drops
 
-- `1`-`3` experience points when killed by a player or tamed wolf
+- `1`-`3` experience points when killed by a player or tamed wolf. Like other baby animals, killing a baby birt yields no experience.
 
 ## Behavior
+Birts hover a few blocks off the ground, and they often land on the ground. Despite having babies, birts cannot be bred - the only way to spawn a baby birt is by throwing a [birt egg]().
+
+Birts have a unique way of communicating - when two birts are near each other, their antennae and eyes may vibrate and flash, alongside their entire bodies. After a few seconds of flashing, they birt will send a signal to the other birt in the interaction. This behavior has no affect on the player. 
+
+### Housing
+
+Birts can enter and leave birt dwellings. Birts return to their nests at day, and only leave at night. Birts will attempt to come back to their dwellings when they are more than `22` blocks away, however they are able to venture further in order to pursue a target.
+
+### Attacking
+Birts will attack any players that destroy birt dwellings that they are inside or nearby. They will also attack any players that harvest eggs from their birt dwellings.
+
+### Loud Sounds
+Certain loud sounds can intefere with a birts antenna. This interference turns aggravated birts passive. Loud sounds played within `8` blocks of a dwelling also allow the player to collect eggs from a dwelling without aggravating them. 
+
+Sounds that are considered as loud sounds are explosions, playing goat horns, playing a music disc on a jukebox, or ringing a bell.
 
 ## Related Features
 ### Birt Dwelling
@@ -36,24 +51,35 @@ Naturally generated [birt dwellings]() generate with `2` to `3` birts in them. B
 
 | Attribute    | Value |
 | :-------- | :------- |
-| [Renewable](https://minecraft.wiki/w/Renewable_resource) | No |
+| Renewable | Yes |
 | Stackable | Yes (64) without birts inside <br /> No with birt(s) inside |
 | Tool | ![image](https://minecraft.wiki/images/SlotSprite_Axe_Required.png?051ff) |
 
 </div>
 
 
-Birt dwellings can spawn in birted birches. Naturally generated birt dwellings can have `2` to `3` birts inside them.
+Birt dwellings can spawn on birted birches. Naturally generated birt dwellings can have `2` to `3` birts inside them.
+
+Birt dwellings can also be crafted with birt eggs and a birch log. 
+| Ingredients    | Crafting recipe |
+| :-------- | :-------: |
+| Birt Eggs <br /> + Birch Log | ![image](https://github.com/user-attachments/assets/478a6197-6d6d-4e70-9970-d757629c868f) |
+
+If a birt dwelling is broken with a tool not enchanted with silk touch, it drops itself and any birts inside emerge angry at the player. Nearby birts will also become angry and attack. If a silk touch tool is used, the birt dwelling drops itself and any birts inside remain inside, and any birts nearby do not become angry.
+
+A single birt egg will be spawned every-day within a birt dwelling, per birt  inside. Up to `3` eggs can be stored within one dwelling. These eggs can be harvested by right-clicking the birt dwelling. Doing so aggravates the birts inside. In order to harvest eggs without aggravating the birts inside, the player must make [loud sounds]() within `8` blocks of the dwelling. 
 
 
-Birted birches are birch trees that can spawn in any biome tagged `#birt_tree_spawns_in`. By default, this includes the forest, flower forest, birch forest and old growth birch forest. Birted birches can have `2` to `3` birt dwellings inside them.
-
-Breaking a birt dwelling will aggravate any birts inside or nearby.
-
-A single [birt egg]() will be spawned every-day within a birt dwelling, per birt  inside. These eggs can be harvested by right-clicking the birt dwelling. Doing so aggravates the birts inside. In order to harvest eggs without aggravating the birts inside, the player must make [loud sounds]() within `16` blocks of the dwelling. 
+### Birted Birch
+Birted birches are birch trees that can spawn in any biome tagged `#birt_tree_spawns_in`. By default, this includes the forest, flower forest, birch forest and old growth birch forest. Birted birches can have `2` to `3` birt dwellings on them.
 
 <div align="center">
 
 ![image](https://github.com/user-attachments/assets/5e98602d-70f4-4136-9d75-b0d892b74c8c)
 
 </div>
+
+## Advancements
+| Icon   | Advancement | In-game description |
+| :--------: | ------- | ------- |
+| ![image](https://github.com/user-attachments/assets/83a58361-ce93-4d6a-a222-d9d3dd622cf1) | Birt is the word | Throw a birt egg at a warden and live to tell the tale |
