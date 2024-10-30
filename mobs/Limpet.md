@@ -16,16 +16,16 @@ Limpets are a shy mollusk found all across the overworld. Their unique shells ca
 
 ## Spawning
 
-Limpets can spawn in any biome except the deep dark. They require a light level of `0` in order to spawn. 
+Limpets spawn naturally on stone, granite, diorite, andesite, tuff, and deepslate. They can spawn in any biome except the deep dark. They require a light level of `0`, and a sky light of `0` in order to spawn.
 Limpet type depends on various spawning conditions. 
 
-| Mineral    | Y-Level | Biome | Chance |
+| Limpet Type    | Y-Level | Biome | Chance |
 | :-------- | ------- | ------- | :-------: |
-| ![image](https://github.com/user-attachments/assets/d8a29e2c-d0e5-4196-8fb6-3eee0fbaa9f9) Emerald | Above `20` | [MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains) | - |
-| ![image](https://github.com/user-attachments/assets/fee17543-552f-4a04-8ce2-193a90b3ddb5) Coal | Above `20` and below `-20` | ANY | -|
-| ![image](https://github.com/user-attachments/assets/b6c47404-3958-4fa2-9829-53b5ed587c04) Lapis Lazuli | Above `20` | ANY | $\frac{1}{6}$|
-| ![image](https://github.com/user-attachments/assets/b4bb70cc-c749-4bb6-a017-4cc819f9f521) Amethyst | `20` to `-20` | ANY | - |
-| ![image](https://github.com/user-attachments/assets/4fc1c291-c580-44be-9776-4ee9ba6a6585) Diamond | Below `-20` | ANY | $\frac{1}{6}$ |
+| ![image](https://i.imgur.com/cOWBtY2.png) Emerald | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> `16` to `30` | [MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>[MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>[MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br /> ANY | `80%`<br />`30%`<br />`20%`<br />`5%`<br /> |
+| ![image](https://i.imgur.com/wleXY2u.png) Coal | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> Above `30`<br /> `16` to `30`<br /> Below `16` | [MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>[MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>[MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br /> ANY<br /> ANY<br /> ANY | `20%` <br /> `50%` <br /> `60%` <br />`80%` <br />`65%` <br />`45%` <br />|
+| ![image](https://i.imgur.com/f1xvvZl.png) Lapis Lazuli | `30` to `64` <br />  `16` to `30` <br />Above `30` <br /> `16` to `30`<br /> Below `16` | [MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>[MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>ANY<br />ANY<br />ANY<br /> | `20%` <br /> `10%` <br /> `20%` <br /> `20%` <br /> `20%` |
+| ![image](https://i.imgur.com/pgq4PDp.png) Amethyst | `16` to `30` | ANY | `10%` |
+| ![image](https://i.imgur.com/BUPjtPi.png) Diamond | Below `16` | ANY | `35%` |
 
 ## Drops
 ### On Death
@@ -48,12 +48,12 @@ When a player holds a pickaxe in their hand, a limpet will sit in place and quiv
 
 Limpet shells have `3` breaking stages, after which the shell will completely break, leaving the limpet exposed and dropping its respective minerals. A partially broken shell can be repaired with its respective minerals. A limpet that has been repaired will not despawn. 
 
-| Limpet   | Repair  Mineral | 
+| Limpet Type   | Repair  Mineral | 
 | -------- | ------- | 
 | ![image](https://github.com/user-attachments/assets/f05e03c0-37bc-4172-b54e-0f482a17869e) None | ![image](https://github.com/user-attachments/assets/32465601-d0d3-490e-b417-61afa7f3e6bc) Bonemeal |
-| ![image](https://github.com/user-attachments/assets/d8a29e2c-d0e5-4196-8fb6-3eee0fbaa9f9) Emerald | ![image](https://github.com/user-attachments/assets/8d215805-f0fc-4541-a9f1-32af3967cace) Emerald |
-| ![image](https://github.com/user-attachments/assets/fee17543-552f-4a04-8ce2-193a90b3ddb5) Coal | ![image](https://github.com/user-attachments/assets/379c0493-ea4f-4a08-864a-3004cffd9cb1) Coal |
-| ![image](https://github.com/user-attachments/assets/b6c47404-3958-4fa2-9829-53b5ed587c04) Lapis Lazuli | ![image](https://github.com/user-attachments/assets/bf2f5cec-8ec8-402c-a280-e3b8a8ece054) Lapis Lazuli | 
+| ![image](https://i.imgur.com/cOWBtY2.png) Emerald | ![image](https://github.com/user-attachments/assets/8d215805-f0fc-4541-a9f1-32af3967cace) Emerald |
+| ![image](https://i.imgur.com/wleXY2u.png) Coal | ![image](https://github.com/user-attachments/assets/379c0493-ea4f-4a08-864a-3004cffd9cb1) Coal |
+| ![image](https://i.imgur.com/f1xvvZl.png) Lapis Lazuli | ![image](https://github.com/user-attachments/assets/bf2f5cec-8ec8-402c-a280-e3b8a8ece054) Lapis Lazuli | 
 | ![image](https://github.com/user-attachments/assets/b4bb70cc-c749-4bb6-a017-4cc819f9f521) Amethyst |![image](https://github.com/user-attachments/assets/e3d3e2e7-e8dc-4cec-b7fc-5082e2565274) Amethyst| 
 | ![image](https://github.com/user-attachments/assets/4fc1c291-c580-44be-9776-4ee9ba6a6585) Diamond |  ![image](https://github.com/user-attachments/assets/4056313d-d252-40c1-b14e-7f1ed4ff931c) Diamond | 
 
