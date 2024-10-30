@@ -21,11 +21,13 @@ Limpet type depends on various spawning conditions.
 
 | Limpet Type    | Y-Level | Biome | Chance |
 | :-------- | ------- | ------- | :-------: |
-| ![image](https://i.imgur.com/cOWBtY2.png) Emerald | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> `16` to `30` | [MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>[MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>[MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br /> ANY | `80%`<br />`30%`<br />`20%`<br />`5%`<br /> |
-| ![image](https://i.imgur.com/wleXY2u.png) Coal | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> Above `30`<br /> `16` to `30`<br /> Below `16` | [MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>[MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>[MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br /> ANY<br /> ANY<br /> ANY | `20%` <br /> `50%` <br /> `60%` <br />`80%` <br />`65%` <br />`45%` <br />|
-| ![image](https://i.imgur.com/f1xvvZl.png) Lapis Lazuli | `30` to `64` <br />  `16` to `30` <br />Above `30` <br /> `16` to `30`<br /> Below `16` | [MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>[MOUNTAIN](https://minecraft.fandom.com/wiki/Mountains)<br/>ANY<br />ANY<br />ANY<br /> | `20%` <br /> `10%` <br /> `20%` <br /> `20%` <br /> `20%` |
+| ![image](https://i.imgur.com/cOWBtY2.png) Emerald | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> `16` to `30` |[`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#is_mountain`](https://minecraft.wiki/w/Tag)<br /> ANY | `80%`<br />`30%`<br />`20%`<br />`5%`<br /> |
+| ![image](https://i.imgur.com/wleXY2u.png) Coal | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> Above `30`<br /> `16` to `30`<br /> Below `16` | [`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#is_mountain`](https://minecraft.wiki/w/Tag)<br /> ANY<br /> ANY<br /> ANY | `20%` <br /> `50%` <br /> `60%` <br />`80%` <br />`65%` <br />`45%` <br />|
+| ![image](https://i.imgur.com/f1xvvZl.png) Lapis Lazuli | `30` to `64` <br />  `16` to `30` <br />Above `30` <br /> `16` to `30`<br /> Below `16` | [`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#is_mountain`](https://minecraft.wiki/w/Tag)<br/>ANY<br />ANY<br />ANY<br /> | `20%` <br /> `10%` <br /> `20%` <br /> `20%` <br /> `20%` |
 | ![image](https://i.imgur.com/pgq4PDp.png) Amethyst | `16` to `30` | ANY | `10%` |
 | ![image](https://i.imgur.com/BUPjtPi.png) Diamond | Below `16` | ANY | `35%` |
+
+`#is_mountain` refers to the meadow, frozen peaks, jagged peaks, stony peaks, snowy slopes and cherry grove
 
 ## Drops
 ### On Death
