@@ -32,6 +32,8 @@ Birts have a unique way of communicating - when two birts are near each other, t
 
 Birts can enter and leave birt dwellings. Birts return to their nests at day, and only leave at night. Birts will attempt to come back to their dwellings when they are more than `22` blocks away, however they are able to venture further in order to pursue a target.
 
+Every morning, a birt egg is spawned per birt in a nest. These eggs can be harvested by right clicking the dwelling. 
+
 ### Attacking
 Birts will attack any players that destroy birt dwellings that they are inside or nearby. They will also attack any players that harvest eggs from their birt dwellings.
 
@@ -61,7 +63,6 @@ Birted birches are birch trees that can spawn in any biome tagged `#birt_tree_sp
 
 | Attribute    | Value |
 | :-------- | :------- |
-| Renewable | Yes |
 | Stackable | Yes (64) without birts inside <br /> No with birt(s) inside |
 | Tool | ![image](https://minecraft.wiki/images/SlotSprite_Axe_Required.png?051ff) |
 
@@ -76,7 +77,34 @@ Birt dwellings can also be crafted with birt eggs and a birch log.
 
 If a birt dwelling is broken with a tool not enchanted with silk touch, it drops itself and any birts inside emerge angry at the player. Nearby birts will also become angry and attack. If a silk touch tool is used, the birt dwelling drops itself and any birts inside remain inside, and any birts nearby do not become angry.
 
-A single birt egg will be spawned every-day within a birt dwelling, per birt  inside. Up to `3` eggs can be stored within one dwelling. These eggs can be harvested by right-clicking the birt dwelling. Doing so aggravates the birts inside. In order to harvest eggs without aggravating the birts inside, the player must make [loud sounds]() within `8` blocks of the dwelling. 
+A single birt egg will be spawned every-day within a birt dwelling, per birt  inside. Up to `5` eggs can be stored within one dwelling. These eggs can be harvested by right-clicking the birt dwelling. Doing so aggravates the birts inside. In order to harvest eggs without aggravating the birts inside, the player must make [loud sounds]() within `8` blocks of the dwelling. 
+
+### Birt Egg
+<div align="center">
+
+| ![image](https://github.com/user-attachments/assets/58026e43-a623-4dd9-a148-dbd8c51722c9) | 
+| :--------: |
+| ![image](https://github.com/user-attachments/assets/9a463e81-0e27-4fe8-9897-2253174f8d28) |
+
+| Attribute    | Value |
+| :-------- | :------- |
+| Stackable | Yes (16) |
+
+</div>
+
+**Spawning Birts**
+
+When thrown by a dispenser or by pressing the use button, a birt egg has a 1⁄8 (12.5%) chance of spawning a baby birt. If this occurs, there is a 1⁄32 (3.125%) chance of spawning three additional baby birts (on average, 1 out of every 256 eggs spawns 4 chicks). In other words, whenever an egg is thrown, there is a 31⁄256 chance of spawning 1 birt and a 1⁄256 chance of spawning four birts.
+
+**Combat**
+
+Players or dispensers are able to throw birt eggs as projectiles and deal damage and knockback to other mobs or players. They deal `2` hp on impact, and also apply a new effect 'Birted' for `3` seconds ( `60` ticks ).
+
+**Birted**
+
+Birted is an effect that prevents mobs or players from jumping or walking. It also prevents them from receiving knockback. A circle of moving birt particles will spawn around the afflicted mob or player. 
+
+A mob or player hit by a birt egg without the birted effect already applied will play a custom 'stunning' sound. 
 
 
 ## Advancements
