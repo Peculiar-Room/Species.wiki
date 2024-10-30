@@ -38,7 +38,7 @@ Every morning, a birt egg is spawned per birt in a nest. These eggs can be harve
 Birts will attack any players that destroy birt dwellings that they are inside or nearby. They will also attack any players that harvest eggs from their birt dwellings.
 
 ### Loud Sounds
-Certain loud sounds can intefere with a birts antenna. This interference turns aggravated birts passive. Loud sounds played within `8` blocks of a dwelling also allow the player to collect eggs from a dwelling without aggravating them. 
+Certain loud sounds can intefere with a birts antenna. This interference turns aggravated birts passive. Loud sounds played within `16` blocks of a birt will pacify them. Loud sounds played within `8` blocks of a dwelling also allow the player to collect eggs from a dwelling without aggravating them. 
 
 Sounds that are considered as loud sounds are explosions, playing goat horns, playing a music disc on a jukebox, or ringing a bell.
 
