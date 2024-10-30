@@ -39,11 +39,11 @@ Limpets with minerals on them can be struck with a pickaxe multiple times in ord
 
 | Item | Quantity  (Default) | Quantity (Fortune I) | Quantity (Fortune II) | Quantity (Fortune III) | Tool 
 | :-------- | :------- | :------- | :------- | :------- | :------- |
-|![image](https://github.com/user-attachments/assets/8d215805-f0fc-4541-a9f1-32af3967cace) Emerald| `0` to `8` | `4` to `9` | `4` to `10` | `4` to `11` | ![image](https://github.com/user-attachments/assets/a96b1c30-212d-4ca4-bdbf-d0935839f330) Iron or higher |
-|![image](https://github.com/user-attachments/assets/379c0493-ea4f-4a08-864a-3004cffd9cb1) Coal| `0` to `24` | `14` to `27` | `14` to `31` | `14` to `34` | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher |
-|![image](https://github.com/user-attachments/assets/bf2f5cec-8ec8-402c-a280-e3b8a8ece054) Lapis Lazuli| `0` to `16` | `8` to `18` | `8` to `20` | `8` to `23` | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher |
-|![image](https://github.com/user-attachments/assets/e3d3e2e7-e8dc-4cec-b7fc-5082e2565274) Amethyst| `0` to `8` | `4` to `9` | `4` to `10` | `4` to `11` | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher |
-|![image](https://github.com/user-attachments/assets/4056313d-d252-40c1-b14e-7f1ed4ff931c) Diamond| `0` to `6` | `3` to `6` | `3` to `7` | `3` to `8` | ![image](https://github.com/user-attachments/assets/a96b1c30-212d-4ca4-bdbf-d0935839f330) Iron or higher |
+|![image](https://github.com/user-attachments/assets/8d215805-f0fc-4541-a9f1-32af3967cace) Emerald| `4` to `8` | `5` to `9` | `5` to `10` | `6` to `12` | ![image](https://github.com/user-attachments/assets/a96b1c30-212d-4ca4-bdbf-d0935839f330) Iron or higher |
+|![image](https://github.com/user-attachments/assets/379c0493-ea4f-4a08-864a-3004cffd9cb1) Coal| `12` to `24` | `14` to `28` | `16` to `31` | `17` to `35` | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher |
+|![image](https://github.com/user-attachments/assets/bf2f5cec-8ec8-402c-a280-e3b8a8ece054) Lapis Lazuli| `8` to `16` | `9` to `18` | `10` to `21` | `12` to `23` | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher |
+|![image](https://github.com/user-attachments/assets/e3d3e2e7-e8dc-4cec-b7fc-5082e2565274) Amethyst| `4` to `8` | `5` to `9` | `5` to `10` | `6` to `12` | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher |
+|![image](https://github.com/user-attachments/assets/4056313d-d252-40c1-b14e-7f1ed4ff931c) Diamond| `3` to `6` | `3` to `7` | `4` to `8` | `4` to `9` | ![image](https://github.com/user-attachments/assets/a96b1c30-212d-4ca4-bdbf-d0935839f330) Iron or higher |
 
 ## Behavior
 A limpet with a shell will resist all non-pickaxe attacks up to `12` hp. Limpets are capable of hiding in their shells, and they will do so when hit. Limpets that are hiding in their shell can be walked on, similar to a shulker.
