@@ -33,3 +33,7 @@ Deepfish can be collected using a bucket. Deepfish placed down from a bucket wil
 
 Deepfish will suffocate and die outside of water. 
 
+## Advancements
+| Icon   | Advancement | In-game description |
+| :--------: | ------- | ------- |
+| ![image](https://github.com/user-attachments/assets/18365667-3eba-4032-b274-b41a6e6659d9) | Song of the deep | Catch a Deepfish in a bucket |
