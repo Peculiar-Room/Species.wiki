@@ -41,6 +41,16 @@ Certain loud sounds can intefere with a birts antenna. This interference turns a
 Sounds that are considered as loud sounds are explosions, playing goat horns, playing a music disc on a jukebox, or ringing a bell.
 
 ## Related Features
+
+### Birted Birch
+Birted birches are birch trees that can spawn in any biome tagged `#birt_tree_spawns_in`. By default, this includes the forest, flower forest, birch forest and old growth birch forest. Birted birches can have `2` to `3` birt dwellings on them.
+
+<div align="center">
+
+![image](https://github.com/user-attachments/assets/5e98602d-70f4-4136-9d75-b0d892b74c8c)
+
+</div>
+
 ### Birt Dwelling
 
 <div align="center">
@@ -57,7 +67,6 @@ Sounds that are considered as loud sounds are explosions, playing goat horns, pl
 
 </div>
 
-
 Birt dwellings can spawn on birted birches. Naturally generated birt dwellings can have `2` to `3` birts inside them.
 
 Birt dwellings can also be crafted with birt eggs and a birch log. 
@@ -69,15 +78,6 @@ If a birt dwelling is broken with a tool not enchanted with silk touch, it drops
 
 A single birt egg will be spawned every-day within a birt dwelling, per birt  inside. Up to `3` eggs can be stored within one dwelling. These eggs can be harvested by right-clicking the birt dwelling. Doing so aggravates the birts inside. In order to harvest eggs without aggravating the birts inside, the player must make [loud sounds]() within `8` blocks of the dwelling. 
 
-
-### Birted Birch
-Birted birches are birch trees that can spawn in any biome tagged `#birt_tree_spawns_in`. By default, this includes the forest, flower forest, birch forest and old growth birch forest. Birted birches can have `2` to `3` birt dwellings on them.
-
-<div align="center">
-
-![image](https://github.com/user-attachments/assets/5e98602d-70f4-4136-9d75-b0d892b74c8c)
-
-</div>
 
 ## Advancements
 | Icon   | Advancement | In-game description |
