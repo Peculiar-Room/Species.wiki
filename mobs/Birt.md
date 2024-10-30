@@ -15,7 +15,7 @@
 Birts are not-quite-birds that flock in birch forests. They often gather and plot in their nests, and are able to communicate with each other over long distances using a long antenna on the top of their heads. Their eggs are extremely tough and can concuss any entity if thrown at them. Designed by [Floofhips](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
-Naturally generated [birt dwellings]() generate with `2` to `3` birts in them. Birt dwellings can generate on [birted birches]()
+Naturally generated [birt dwellings](https://github.com/Peculiar-Room/Species/wiki/Birt#birt-dwelling) generate with `2` to `3` birts in them. Birt dwellings can generate on [birted birches](https://github.com/Peculiar-Room/Species/wiki/Birt#birted-birch)
 
 </div>
 
@@ -24,7 +24,7 @@ Naturally generated [birt dwellings]() generate with `2` to `3` birts in them. B
 - `1`-`3` experience points when killed by a player or tamed wolf. Like other baby animals, killing a baby birt yields no experience.
 
 ## Behavior
-Birts hover a few blocks off the ground, and they often land on the ground. Despite having babies, birts cannot be bred - the only way to spawn a baby birt is by throwing a [birt egg]().
+Birts hover a few blocks off the ground, and they often land on the ground. Despite having babies, birts cannot be bred - the only way to spawn a baby birt is by throwing a [birt egg](https://github.com/Peculiar-Room/Species/wiki/Birt#birt-egg ).
 
 Birts have a unique way of communicating - when two birts are near each other, their antennae and eyes may vibrate and flash, alongside their entire bodies. After a few seconds of flashing, they birt will send a signal to the other birt in the interaction. This behavior has no affect on the player. 
 
@@ -77,7 +77,7 @@ Birt dwellings can also be crafted with birt eggs and a birch log.
 
 If a birt dwelling is broken with a tool not enchanted with silk touch, it drops itself and any birts inside emerge angry at the player. Nearby birts will also become angry and attack. If a silk touch tool is used, the birt dwelling drops itself and any birts inside remain inside, and any birts nearby do not become angry.
 
-A single birt egg will be spawned every-day within a birt dwelling, per birt  inside. Up to `5` eggs can be stored within one dwelling. These eggs can be harvested by right-clicking the birt dwelling. Doing so aggravates the birts inside. In order to harvest eggs without aggravating the birts inside, the player must make [loud sounds]() within `8` blocks of the dwelling. 
+A single birt egg will be spawned every-day within a birt dwelling, per birt  inside. Up to `5` eggs can be stored within one dwelling. These eggs can be harvested by right-clicking the birt dwelling. Doing so aggravates the birts inside. In order to harvest eggs without aggravating the birts inside, the player must make [loud sounds](https://github.com/Peculiar-Room/Species/wiki/Birt#loud-sounds) within `8` blocks of the dwelling. 
 
 ### Birt Egg
 <div align="center">
@@ -94,7 +94,7 @@ A single birt egg will be spawned every-day within a birt dwelling, per birt  in
 
 **Spawning Birts**
 
-When thrown by a dispenser or by pressing the use button, a birt egg has a 1⁄8 (12.5%) chance of spawning a baby birt. If this occurs, there is a 1⁄32 (3.125%) chance of spawning three additional baby birts (on average, 1 out of every 256 eggs spawns 4 chicks). In other words, whenever an egg is thrown, there is a 31⁄256 chance of spawning 1 birt and a 1⁄256 chance of spawning four birts.
+When thrown by a dispenser or by pressing the use button, a birt egg has a 1⁄8 (12.5%) chance of spawning a baby birt. If this occurs, there is a 1⁄32 (3.125%) chance of spawning three additional baby birts (on average, 1 out of every 256 eggs spawns 4 birts). In other words, whenever an egg is thrown, there is a 31⁄256 chance of spawning 1 birt and a 1⁄256 chance of spawning four birts.
 
 **Combat**
 
