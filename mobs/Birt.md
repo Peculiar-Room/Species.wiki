@@ -94,7 +94,7 @@ A single birt egg will be spawned every-day within a birt dwelling, per birt  in
 
 **Spawning Birts**
 
-When thrown by a dispenser or by pressing the use button, a birt egg has a 1⁄8 (12.5%) chance of spawning a baby birt. If this occurs, there is a 1⁄32 (3.125%) chance of spawning three additional baby birts (on average, 1 out of every 256 eggs spawns 4 birts). In other words, whenever an egg is thrown, there is a 31⁄256 chance of spawning 1 birt and a 1⁄256 chance of spawning four birts.
+When thrown by a dispenser or by pressing the use button, a birt egg has a `1⁄8` (`12.5%`) chance of spawning a baby birt. If this occurs, there is a `1⁄32` (`3.125%`) chance of spawning three additional baby birts (on average, `1` out of every `256` eggs spawns `4` birts). In other words, whenever an egg is thrown, there is a `31⁄256` chance of spawning `1` birt and a `1⁄256` chance of spawning `4` birts.
 
 **Combat**
 
