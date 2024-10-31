@@ -14,7 +14,7 @@ The core developers ( Noonyeyz, [Floofhips](https://x.com/FloofHips?t=1qA5OxbKTO
 
 | Update | Guest Artist   | Social | Mob |
 | :-------- | :-------- | :------- | :------- |
-| v3 | ??? | ??? | ??? |
+| v3 | cappin | ??? | ??? |
 
 Additionally, each update adds a new music disc - made by a guest musician. Check out the [Species OST](https://youtube.com/playlist?list=PLEd0SRSGI4YZNN0DqAPesPPwLdSmGYRZF&si=epQ32YkJZB_PmXS8) on youtube! 
 
