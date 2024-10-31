@@ -23,7 +23,7 @@ Roombugs require a well-lit grass block to spawn on. The light level must be `8`
 
 ## Drops
 
-- `1`-`3` experience points when killed by a player or tamed wolf. Like other baby animals, killing a baby roombug yields no experience. Note that baby roombugs can only be spawned with commands.
+- `1`-`3` experience points when killed by a player or tamed wolf.
 
 ## Behavior
 Roombugs generally wander aimlessly. If harmed, the roombug flees for a few seconds. Roombugs are considered arthropods and take increased damage from the `Bane of Arthropods` enchantment.
