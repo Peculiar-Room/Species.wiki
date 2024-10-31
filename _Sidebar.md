@@ -16,7 +16,7 @@
 - [[Springling|Springling]]
 - [[Treeper|Treeper]]
 
-### v3: Peaceful
+### v3: PEACELESS
 - [[???|???]]
 
 ## Structures
