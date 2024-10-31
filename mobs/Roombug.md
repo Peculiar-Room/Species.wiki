@@ -33,12 +33,12 @@ Roombugs can be stood on, similar to shulkers.
 Unlike other animals, roombugs cannot be bred. 
 
 ### Taming
-Roombugs can be tamed using honeycomb. Note that the amount of honeycombs required is random: Each has a 1⁄3 chance of taming the roombug.
+Roombugs can be tamed using honeycomb. Note that the amount of honeycombs required is random: Each has a `1⁄3` chance of taming the roombug.
 
 Tamed roombugs can be healed by feeding them honey bottles.
 
 ### Movement
-Tamed rombugs will follow the player around, and if the player leaves a radius of 12 blocks around them, they will attempt to teleport. Note that roombugs will need extra room to teleport due to their size or the size of the mob on top of them. 
+Tamed rombugs will follow the player around, and if the player leaves a radius of `12` blocks around them, they will attempt to teleport. Note that roombugs will need extra room to teleport due to their size or the size of the mob on top of them. 
 
 A tamed roombug can be made to 'sleep' by shift right-clicking it. This will send the roombug into sleep mode, and the roombug will begin to sleep while displaying 'z' particles and making snoring noises. In this state, other mobs can mount the roombug. Players may also mount a tamed roombug by right-clicking them, but their movement cannot be controlled.
 
