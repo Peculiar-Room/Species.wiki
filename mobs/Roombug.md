@@ -66,4 +66,4 @@ A mob can be dismounted from a roombug by shift right clicking the mob itself.
 </div>
 
 ## Easter eggs
-Roombugs named `goofy_aah`, `goofy_ahh` or `goofy_ah` have a unique silly stepping sound. 
+Roombugs named `goofy aah`, `goofy ahh` or `goofy ah` have a unique silly stepping sound. 
