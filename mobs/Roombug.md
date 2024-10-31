@@ -15,7 +15,7 @@
 Roombugs are large, lazy arthropods found lounging around in hot biomes. Their thick shells allow them to withstand heavy loads, and they can easily carry other mobs on top of them. Their trust can be gained using their affinity for honey. Designed by [Ninni](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
-Roombugs spawn naturally in the overworld in biomes tagged `#roombug_spawns`. They spawn in small groups with `1` to `3` individuals. Each cow has a 5% chance of spawning as a baby.
+Roombugs spawn naturally in the overworld in biomes tagged `#roombug_spawns`. They spawn in small groups with `1` to `3` individuals.
 
 By default, `#roombug_spawns` comprehends `#minecraft:is_badlands` and `#minecraft:is_savanna` which (combined) includes the savanna, savanna plateau, windswept savanna, badlands, eroded badlands, and wooded badlands
 
