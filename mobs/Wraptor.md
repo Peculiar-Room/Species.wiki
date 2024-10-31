@@ -7,7 +7,7 @@
 | Attribute    | Value |
 | --------: | :------- |
 | **Health points** | `18` ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) x `9` ) |
-| **Behavior** | Netural |
+| **Behavior** | Neutral |
 | **Attack Strength** | Easy: 3 (![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Half_Heart_%28icon%29.png?cb16e)) <br /> Normal: 5 (![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Half_Heart_%28icon%29.png?cb16e)) <br /> Hard: 7 (![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Half_Heart_%28icon%29.png?cb16e)) <br /> |
 | **Mob ID** | `species:wraptor` |
 
