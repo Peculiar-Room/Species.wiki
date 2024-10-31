@@ -32,13 +32,6 @@ dinosore. Designed by [Noonyeyz](https://github.com/Peculiar-Room/Species/wiki#d
 
 ### Breeding
 
-
-<div align="center">
-
-![image](https://github.com/user-attachments/assets/e6ae2c05-d67c-49c8-b08c-7fa8c89a41b8)
-
-</div>
-
 ## Easter eggs 
 
 ## Related Features
