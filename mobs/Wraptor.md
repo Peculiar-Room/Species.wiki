@@ -28,14 +28,28 @@ Wraptors are found in flocks of `4` to `6` in warped forests, respawning over ti
 - `1`-`3` experience points when killed by a player or tamed wolf. Baby wraptors (?)
 
 ### Shearing
+Each time they are sheared, wraptors give `2` to `7` feathers and do not take any damage. 
+This is not affected by Fortune or Looting.
 
 ### Breeding
+Upon successful breeding, `1`–`7` experience points is dropped.
 
 ## Behavior
 
 ### Shearing 
+Wraptors have `4` stages of feathers. Each stage can be sheared once to drop feathers. After being completely sheared, a pair of hidden wings will be revealed, and the wraptor will roar and attack the player that sheared it. 
 
 ### Breeding
+
+A turtle lays eggs after digging. Feeding two turtles seagrass results in them entering love mode and one of the turtles becoming pregnant. The pregnant turtle has eggs in its body and is therefore about 0.2 blocks taller than normal. 
+
+**Egg laying**
+
+The turtle then travels back to its home position, which is where it first spawned. The turtle does not stop traveling until is is within a 9-block distance from its home position. Upon arrival, it seeks a nearby sand block on which to lay its eggs. Then, it spends a few seconds digging vigorously while turning 360 degrees a few times. Finally, it lays a cluster of 1–4 turtle eggs, as a single block. Turtles have a cooldown of 90 seconds (1800 game ticks) after breeding in Bedrock Edition, or 5 minutes (300 seconds; 6000 game ticks) in Java Edition.
+
+**Egg hatching**
+
+Turtle eggs can be placed on any block in clusters of up to 4; however, they only hatch on sand, red sand, or suspicious sand, above or below water. Eggs can be broken without tools and can also be trampled by living entities falling or walking on them. When a cluster is trampled, the eggs crack and break one at a time. A turtle can walk on turtle eggs without breaking them. Turtle eggs progress toward hatching by cracking. Cracking occurs during random ticks, and an egg hatches once it has cracked 3 times. When a cluster of eggs hatches, all eggs within the block hatch simultaneously. Eggs grow faster at night and typically take 4 to 5 in-game days to hatch. Mining a cluster of turtle eggs with Silk Touch causes it to drop one egg at a time, which the player can collect. Eggs do not preserve the cracking stage when harvested.
 
 ## Easter eggs 
 
@@ -68,7 +82,7 @@ Wraptors are found in flocks of `4` to `6` in warped forests, respawning over ti
 | :-------- | :------- |
 | Stackable | Yes (64) |
 | Restores | 7 (![image](https://github.com/user-attachments/assets/a83c0194-f255-4296-a097-4d6c76c78d71)![image](https://github.com/user-attachments/assets/d68e39b2-bbe2-406c-b929-0f5928872f94)![image](https://github.com/user-attachments/assets/d68e39b2-bbe2-406c-b929-0f5928872f94)![image](https://github.com/user-attachments/assets/d68e39b2-bbe2-406c-b929-0f5928872f94)) |
-| Status effects | ![image](https://github.com/user-attachments/assets/7c934574-8dbb-4db9-ba3c-2f61d120a551) Wither Resistance (1:30) |
+| Status effects | ![image](https://github.com/user-attachments/assets/f0de282c-1d37-45d6-806b-af7032c2bc4b) Wither Resistance (1:30) |
 | Item ID | `species:cracked_wraptor_egg` |
 
 
