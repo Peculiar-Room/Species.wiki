@@ -25,7 +25,7 @@ Wraptors are found in flocks of `4` to `6` in warped forests, respawning over ti
 | :--------: | :------- | :------- | :------- | :------- | :------- |
 | ![image](https://github.com/user-attachments/assets/8c8aa768-74bb-4ffe-8f09-c57b1c22906a) Feather | `100%` | `1`-`2` | `1`-`2` | `1`-`2` | `1`-`2` |
 
-- `1`-`3` experience points when killed by a player or tamed wolf
+- `1`-`3` experience points when killed by a player or tamed wolf. Baby wraptors (?)
 
 ### Shearing
 
