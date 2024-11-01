@@ -65,6 +65,7 @@ Birted birches are unique birch trees that can spawn in any biome tagged `#birt_
 | :-------- | :------- |
 | Stackable | Yes (64) without birts inside <br /> No with birt(s) inside |
 | Tool | ![image](https://minecraft.wiki/images/SlotSprite_Axe_Required.png?051ff) |
+| Block ID | `species:birt_dwelling` |
 
 </div>
 
@@ -89,6 +90,7 @@ A single birt egg will be spawned every-day within a birt dwelling, per birt  in
 | Attribute    | Value |
 | :-------- | :------- |
 | Stackable | Yes (16) |
+| Item ID | `species:birt_egg` |
 
 </div>
 
@@ -116,6 +118,7 @@ A mob or player hit by a birt egg without the birted effect already applied will
 | Attribute    | Value |
 | :-------- | :------- |
 | Stackable | No |
+| Item ID | `species:music_disc_dial` |
 
 </div>
 
