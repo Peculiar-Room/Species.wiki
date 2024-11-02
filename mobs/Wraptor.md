@@ -28,7 +28,7 @@ Wraptors are found in flocks of `4` to `6` in warped forests, respawning over ti
 - `1`-`3` experience points when killed by a player or tamed wolf. Baby wraptors (?)
 
 ### Shearing
-Each time they are sheared, wraptors give `2` to `7` feathers and do not take any damage. 
+Each time they are sheared, wraptors give `2`-`7` feathers and do not take any damage. 
 This is not affected by Fortune or Looting.
 
 ### Breeding
