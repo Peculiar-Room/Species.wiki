@@ -36,20 +36,29 @@ Upon successful breeding, `1`–`7` experience points is dropped.
 
 ## Behavior
 
+Wraptors attack wither skeletons. Subsequently, wither skeletons are afraid of wraptors. Wraptors are also immune to the wither effect, and will take no damage from it.
+
+When in the overworld or the end, wraptors begin to shiver. A few seconds after shivering, they will gradually lose their feathers, one stage at a time. They will not grow back unless the wraptor is returned to the nether. 
+
 ### Shearing 
-Wraptors have `4` stages of feathers. Each stage can be sheared once to drop feathers. After being completely sheared, a pair of hidden wings will be revealed, and the wraptor will roar and attack the player that sheared it. 
+Wraptors have `4` stages of feathers. Each stage can be sheared once to drop feathers. After being completely sheared, a pair of hidden wings will be revealed, and the wraptor will roar and attack the player that sheared it. Wraptors that have been hatched from eggs will not attack players when sheared fully. 
+
+`150` seconds (`450` ticks) after being sheared, wraptors will begin to regrow their feathers, one stage at a time. 
 
 ### Breeding
 
-A turtle lays eggs after digging. Feeding two turtles seagrass results in them entering love mode and one of the turtles becoming pregnant. The pregnant turtle has eggs in its body and is therefore about 0.2 blocks taller than normal. 
+A wraptor will lay a single egg after breeding. Feeding two wraptors any item from the `#wraptor_breed_items` tag will result in them entering love mode. By default, the tag contains only shroomlights. 
 
 **Egg laying**
+Bred wraptors will lay a single egg on any block in the `#wraptor_nesting_blocks` tag. By default, the tag contains magma blocks, warped wart blocks, warped nylium, soul soil and soul sand. 
 
-The turtle then travels back to its home position, which is where it first spawned. The turtle does not stop traveling until is is within a 9-block distance from its home position. Upon arrival, it seeks a nearby sand block on which to lay its eggs. Then, it spends a few seconds digging vigorously while turning 360 degrees a few times. Finally, it lays a cluster of 1–4 turtle eggs, as a single block. Turtles have a cooldown of 90 seconds (1800 game ticks) after breeding in Bedrock Edition, or 5 minutes (300 seconds; 6000 game ticks) in Java Edition.
+**Egg hatching and baby wraptors**
 
-**Egg hatching**
+A [wraptor egg]() will not hatch naturally. Instead, they must have an anvil dropped on them from a minimum of `6` blocks up. Every anvil drop progresses the egg's hatching by `1` cracking stage. This must be done `2` times in order for the egg to hatch. Eggs can be broken faster using a hoe. Breaking a partially cracked egg will yield a [cracked wraptor egg]().
 
-Turtle eggs can be placed on any block in clusters of up to 4; however, they only hatch on sand, red sand, or suspicious sand, above or below water. Eggs can be broken without tools and can also be trampled by living entities falling or walking on them. When a cluster is trampled, the eggs crack and break one at a time. A turtle can walk on turtle eggs without breaking them. Turtle eggs progress toward hatching by cracking. Cracking occurs during random ticks, and an egg hatches once it has cracked 3 times. When a cluster of eggs hatches, all eggs within the block hatch simultaneously. Eggs grow faster at night and typically take 4 to 5 in-game days to hatch. Mining a cluster of turtle eggs with Silk Touch causes it to drop one egg at a time, which the player can collect. Eggs do not preserve the cracking stage when harvested.
+Baby wraptors born from eggs will not despawn naturally. They can be leashed. Baby wraptors have natural regeneration. 
+
+When a hatched wraptor grows up, it will not attack players when sheared fully.
 
 ## Easter eggs 
 
@@ -65,7 +74,7 @@ Turtle eggs can be placed on any block in clusters of up to 4; however, they onl
 | Attribute    | Value |
 | :-------- | :------- |
 | Stackable | Yes (64) |
-| Tool | Any tool |
+| Tool | ![image](https://github.com/user-attachments/assets/869d43f2-e8d1-4050-a657-0c664a4cd8ba) |
 | Block ID | `species:wraptor_egg` |
 
 </div>
