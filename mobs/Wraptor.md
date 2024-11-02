@@ -54,7 +54,7 @@ Bred wraptors will lay a single egg on any block in the `#wraptor_nesting_blocks
 
 **Egg hatching and baby wraptors**
 
-A [wraptor egg]() must be hatched by dropping an anvil on them twice. 
+A [wraptor egg](https://github.com/Peculiar-Room/Species/wiki/Wraptor#wraptor-egg) must be hatched by dropping an anvil on them twice. 
 
 Baby wraptors born from eggs will not despawn naturally. They can be leashed. Baby wraptors have natural regeneration. When a hatched wraptor grows up, it will not attack players when sheared fully.
 
@@ -79,7 +79,7 @@ Wraptors named `suzie` will take on a unique skin.
 
 </div>
 
-A wraptor egg will not hatch naturally. Instead, they must have an anvil dropped on them from a minimum of `6` blocks up. Every anvil drop progresses the egg's hatching by `1` cracking stage. This must be done `2` times in order for the egg to hatch. Eggs can be broken faster using a hoe. Breaking a partially cracked egg will yield a [cracked wraptor egg]().
+A wraptor egg will not hatch naturally. Instead, they must have an anvil dropped on them from a minimum of `6` blocks up. Every anvil drop progresses the egg's hatching by `1` cracking stage. This must be done `2` times in order for the egg to hatch. Eggs can be broken faster using a hoe. Breaking a partially cracked egg will yield a [cracked wraptor egg](https://github.com/Peculiar-Room/Species/wiki/Wraptor#cracked-wraptor-egg).
 
 ### Cracked Wraptor Egg
 <div align="center">
