@@ -13,7 +13,7 @@
 
 </div>
 
-dinosore. Designed by [Noonyeyz](https://github.com/Peculiar-Room/Species/wiki#development). 
+Wraptors are aggressive, primordial reptiles inhabiting the warped forests. They grow vivid plumes of feathers to cover their entire body. They are particular about their plumage, and anything that destroys it will face their fury. Designed by [Noonyeyz](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
 Wraptors are found in flocks of `4` to `6` in warped forests, respawning over time. They can spawn at any light level and on most solid blocks other than warped nether wart blocks.
@@ -54,11 +54,9 @@ Bred wraptors will lay a single egg on any block in the `#wraptor_nesting_blocks
 
 **Egg hatching and baby wraptors**
 
-A [wraptor egg]() will not hatch naturally. Instead, they must have an anvil dropped on them from a minimum of `6` blocks up. Every anvil drop progresses the egg's hatching by `1` cracking stage. This must be done `2` times in order for the egg to hatch. Eggs can be broken faster using a hoe. Breaking a partially cracked egg will yield a [cracked wraptor egg]().
+A [wraptor egg]() must be hatched by dropping an anvil on them twice. 
 
-Baby wraptors born from eggs will not despawn naturally. They can be leashed. Baby wraptors have natural regeneration. 
-
-When a hatched wraptor grows up, it will not attack players when sheared fully.
+Baby wraptors born from eggs will not despawn naturally. They can be leashed. Baby wraptors have natural regeneration. When a hatched wraptor grows up, it will not attack players when sheared fully.
 
 ## Easter eggs 
 
@@ -79,6 +77,7 @@ When a hatched wraptor grows up, it will not attack players when sheared fully.
 
 </div>
 
+A wraptor egg will not hatch naturally. Instead, they must have an anvil dropped on them from a minimum of `6` blocks up. Every anvil drop progresses the egg's hatching by `1` cracking stage. This must be done `2` times in order for the egg to hatch. Eggs can be broken faster using a hoe. Breaking a partially cracked egg will yield a [cracked wraptor egg]().
 
 ### Cracked Wraptor Egg
 <div align="center">
