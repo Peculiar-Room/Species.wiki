@@ -18,6 +18,8 @@ Wraptors are aggressive, primordial reptiles inhabiting the warped forests. They
 ## Spawning
 Wraptors are found in flocks of `4` to `6` in warped forests, respawning over time. They can spawn at any light level and on most solid blocks other than warped nether wart blocks.
 
+Wraptors ( and their [eggs](https://github.com/Peculiar-Room/Species/wiki/Wraptor#wraptor-egg) ) can also be found in the [wraptor coop](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop) structure
+
 ## Drops
 
 ### On Death
