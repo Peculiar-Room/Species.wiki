@@ -97,6 +97,9 @@ A wraptor egg will not hatch naturally. Instead, they must have an anvil dropped
 | Status effects | ![image](https://github.com/user-attachments/assets/f0de282c-1d37-45d6-806b-af7032c2bc4b) Wither Resistance (1:30) |
 | Item ID | `species:cracked_wraptor_egg` |
 
+</div>
+
+When eaten, a cracked wraptor egg restores `5` hunger points and `3.2` saturation points. It also applies a Wither Resistance effect lasting `90` seconds on the player. This will prevent the wither effect being inflicted on the player, and will remove the wither effect if it is already applied. 
 
 ## Advancements
 | Icon   | Advancement | In-game description |
