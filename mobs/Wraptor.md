@@ -13,7 +13,7 @@
 
 </div>
 
-A large, neutral avian found in warped forests, these creatures can be spotted donning glamorous turquoise coats, and with the right care, can prove to be a reliable source of feathers. Beware their tempers, however, as wild Wraptors will burst into a flurry of rage if completely bereaved of their plumage.  Designed by [Noonyeyz](https://github.com/Peculiar-Room/Species/wiki#development). 
+A large, neutral avian found in warped forests, these creatures can be spotted donning glamorous turquoise coats, and with the right care, can prove to be a reliable source of feathers. Beware their tempers, however, as wild Wraptors will burst into a flurry of rage if completely bereaved of their plumage. Designed by [Noonyeyz](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
 Wraptors are found in flocks of `4` to `6` in warped forests, respawning over time. They can spawn at any light level and on most solid blocks other than warped nether wart blocks.
