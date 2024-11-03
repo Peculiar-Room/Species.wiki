@@ -61,7 +61,7 @@ A [wraptor egg](https://github.com/Peculiar-Room/Species/wiki/Wraptor#wraptor-eg
 Baby wraptors born from eggs will not despawn naturally. They can be leashed. Baby wraptors have natural regeneration. When a hatched wraptor grows up, it will not attack players when sheared fully.
 
 ## Easter eggs 
-Wraptors named `suzie` will take on a unique skin. 
+Wraptors named `suzie` or `goth` will take on a unique skin. 
 ![wraptor(14)](https://github.com/user-attachments/assets/c8cca4a7-ef68-47f7-bba5-4e1c50e7190c)
 
 ## Related Features
