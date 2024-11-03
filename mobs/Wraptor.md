@@ -56,9 +56,9 @@ Bred wraptors will lay a single egg on any block in the `#wraptor_nesting_blocks
 
 **Egg hatching and baby wraptors**
 
-A [wraptor egg](https://github.com/Peculiar-Room/Species/wiki/Wraptor#wraptor-egg) must be hatched by dropping an anvil on them twice. 
+A [wraptor egg](https://github.com/Peculiar-Room/Species/wiki/Wraptor#wraptor-egg) must be hatched by dropping two anvils on them from `6` blocks or higher.
 
-Baby wraptors born from eggs will not despawn naturally. They can be leashed. Baby wraptors have natural regeneration. When a hatched wraptor grows up, it will not attack players when sheared fully.
+Baby wraptors born from eggs will not despawn naturally. Baby wraptors have natural regeneration. When a hatched wraptor grows up, it will not attack players when sheared fully, and can be leashed.
 
 ## Easter eggs 
 Wraptors named `suzie` or `goth` will take on a unique skin. 
