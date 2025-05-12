@@ -30,7 +30,6 @@
 
 ## Usage 
 ### Crafting Ingredient
-
 | Name | Crafting Recipe |
 | :--------: | ------- |
 | placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
