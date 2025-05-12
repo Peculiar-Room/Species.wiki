@@ -14,7 +14,9 @@
 
 </div>
 
-## Description 
+## Obtaining
+### Breaking
+###N Natural Generation
 
 ## Crafting
 
