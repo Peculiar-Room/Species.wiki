@@ -16,7 +16,21 @@
 
 </div>
 
-Description 
+## Description 
+
+## Crafting
+
+| Name | Crafting Recipe |
+| :--------: | ------- |
+| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
+
+## Usage 
+
+### Crafting Ingredient
+
+| Name | Crafting Recipe |
+| :--------: | ------- |
+| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
 
 ## Advancements
 | Icon   | Advancement | In-game description |
