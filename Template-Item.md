@@ -17,22 +17,26 @@
 </div>
 
 ## Obtaining
+### Mining 
 ### Crafting
 | Name | Crafting Recipe |
 | :--------: | ------- |
 | placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
+### Smelting 
 ### Generated Loot
 ### Mob Loot
 ### Fishing 
 ### Trading 
 
 ## Usage 
-
 ### Crafting Ingredient
 
 | Name | Crafting Recipe |
 | :--------: | ------- |
 | placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
+### Smelting Ingredient
+### Brewing Ingredient
+### ETC. Ingredient 
 
 ## Advancements
 | Icon   | Advancement | In-game description |
