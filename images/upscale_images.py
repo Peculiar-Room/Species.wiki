@@ -27,9 +27,14 @@ for root, dirs, files in os.walk(input_folder):
 
             # Open the image
             with Image.open(input_image_path) as img:
-                # Ensure the image is in RGB mode (important for upscaling)
-                if img.mode != 'RGB':
+                # If the image has an alpha channel (RGBA), preserve transparency
+                if img.mode == 'RGBA':
+                    # Resize while keeping transparency (RGBA mode)
+                    img = img.convert('RGBA')
+                else:
+                    # Otherwise, convert to RGB (for non-transparent images)
                     img = img.convert('RGB')
+                
                 # Calculate new size
                 new_size = (img.width * scale_factor, img.height * scale_factor)
                 # Upscale the image using nearest-neighbor resampling
