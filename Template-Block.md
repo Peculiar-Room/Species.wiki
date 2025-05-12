@@ -22,7 +22,7 @@ RECIPE
 
 | Name | Crafting Recipe |
 | :--------: | ------- |
-| placeholder | <img src="images/custom/crafting_grid.png" width="16"/> |
+| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
 
 ## Advancements
 | Icon   | Advancement | In-game description |
