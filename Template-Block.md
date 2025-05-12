@@ -8,7 +8,7 @@
 | :-------- | :------- |
 | Mob | [Mob] |
 | Stackable | Yes/No (64) |
-| Tool | <img src="images/custom/tool_pickaxe.png" width="256"/>  | 
+| Tool | <img src="images/custom/tool_pickaxe.png" width="16"/>  | 
 | Block ID | `species:placeholder` |
 
 </div>
