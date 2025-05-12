@@ -1,7 +1,7 @@
 ### Cracked Wraptor Egg
 <div align="center">
 
-| <img src="images/textures/item/logo.png" width="512" /> |
+| <img src="images/textures/item/logo.png" width="512" style="image-rendering: pixelated;" /> |
 | :--------: |
 | ![image](https://github.com/user-attachments/assets/8dfaa2cf-7a80-494d-995e-0845de2a7ca8) |
 
