@@ -1,4 +1,4 @@
-### ITEM NAME
+### BLOCK NAME
 <div align="center">
 
 | <img src="images/upscaled_textures/item/logo.png" width="256"/> |
@@ -7,11 +7,8 @@
 | Attribute    | Value |
 | :-------- | :------- |
 | Mob | [Mob] |
-| Rarity | Common/Rare |
-| Durability | x | 
 | Stackable | Yes/No (64) |
-| Restores | 3 &nbsp;<img src="images/custom/hunger_full.png" width="16"/><img src="images/custom/hunger_half.png" width="16"/> |
-| Status effects | Effect (x:yy) |
+| Tool | <img src="images/custom/tool_pickaxe.png" width="256"/>  | 
 | Block ID | `species:placeholder` |
 
 </div>
