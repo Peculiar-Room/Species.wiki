@@ -16,12 +16,11 @@
 
 ## Obtaining
 ### Breaking
-### Natural Generation
 ### Crafting
-
 | Name | Crafting Recipe |
 | :--------: | ------- |
 | placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
+### Natural Generation
 
 ## Usage 
 
