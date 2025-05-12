@@ -17,8 +17,11 @@
 </div>
 
 ## Obtaining
-### Mob Loot
 ### Crafting
+### Generated Loot
+### Mob Loot
+### Fishing 
+### Trading 
 
 | Name | Crafting Recipe |
 | :--------: | ------- |
