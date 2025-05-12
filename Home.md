@@ -46,6 +46,8 @@ Additionally, each update adds a new music disc - made by a guest musician. Chec
 
 </div>
 
+
+
 ![first_update](images/first_update.png)
 ![image](https://github.com/user-attachments/assets/3704e467-599c-4c7d-ab23-010de26e0316)
 
