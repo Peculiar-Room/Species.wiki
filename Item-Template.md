@@ -9,7 +9,7 @@
 | Species | [Mob] |
 | Rarity | Common/Rare |
 | Stackable | Yes/No (64) |
-| Restores | x  |
+| Restores | x<img src="images/custom/hunger_full.png" width="256"/>  |
 | Status effects | Effect (x:yy) |
 | Item ID | `species:cracked_wraptor_egg` |
 
