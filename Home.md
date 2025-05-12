@@ -10,7 +10,7 @@ Feel free to join the [The Peculiar Room](https://discord.gg/gt74VjsggK) discord
 
 ## Development
 Each update has a specific theme - every mob is made based on this theme. Typically, the update adds 6 new mobs. 
-The core developers ( [Noonyeyz](https://x.com/noonyeyz?s=21&t=05ySud_Q-s3iOg4OW06RUg), [Floofhips](https://x.com/FloofHips?t=1qA5OxbKTOZ1YQK5JDYRuA&s=09), [GLaDOS edition](https://x.com/GladosEdition?t=q0e7lD0h0PnHI3U6YdHziw&s=09), [Ninni](https://x.com/Ninnih_), and [Bornulhu](https://x.com/booyahbornu) ) make the first five mobs. The sixth mob is made by a guest artist, chosen by the developers.
+The core developers make the first five mobs.
 
 | Core Developer | Social | 
 | :-------- | :------- | 
@@ -19,6 +19,8 @@ The core developers ( [Noonyeyz](https://x.com/noonyeyz?s=21&t=05ySud_Q-s3iOg4OW
 | GLaDOS edition | [Twitter](https://x.com/GladosEdition) |
 | Ninni | [Twitter](https://x.com/Ninnih_) |
 | Bornulhu | [Twitter](https://x.com/booyahbornu) |
+
+The sixth mob is made by a guest artist, chosen by the developers.
 
 | Update | Guest Artist   | Social | Mob |
 | :-------- | :-------- | :------- | :------- |
