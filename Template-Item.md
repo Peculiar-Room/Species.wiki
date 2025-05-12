@@ -16,9 +16,9 @@
 
 </div>
 
-## Description 
-
-## Crafting
+## Obtaining
+### Mob Loot
+### Crafting
 
 | Name | Crafting Recipe |
 | :--------: | ------- |
