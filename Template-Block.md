@@ -17,8 +17,7 @@
 ## Obtaining
 ### Breaking
 ### Natural Generation
-
-## Crafting
+### Crafting
 
 | Name | Crafting Recipe |
 | :--------: | ------- |
