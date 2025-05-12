@@ -11,7 +11,9 @@ Feel free to join the [The Peculiar Room](https://discord.gg/gt74VjsggK) discord
 ## Development
 Each update has a specific theme - every mob is made based on this theme. Typically, the update adds 5 or 6 new mobs. 
 The core developers make the first five mobs.
+
 <div align="center">
+
 | Core Developer | Social | 
 | :-------- | :------- | 
 | Noonyeyz | [Twitter](https://x.com/noonyeyz) |
@@ -19,6 +21,7 @@ The core developers make the first five mobs.
 | GLaDOS edition | [Twitter](https://x.com/GladosEdition) |
 | Ninni | [Twitter](https://x.com/Ninnih_) |
 | Bornulhu | [Twitter](https://x.com/booyahbornu) |
+
 </div>
 
 The sixth mob is made by a guest artist, chosen by the developers.
