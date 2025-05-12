@@ -9,7 +9,7 @@ This wiki is made to help people navigate all the features the mod offers. Almos
 Feel free to join the [The Peculiar Room](https://discord.gg/gt74VjsggK) discord server if you have any questions! 
 
 ## Development
-The mod is made as a collaborative effort between multiple core developers and guest artists. Each update has a specific theme - every mob is made based on this theme. Typically, the update adds 5 or 6 new mobs. 
+The mod's updates are made as a collaborative effort between multiple core developers and guest artists. Each update has a specific theme - every mob is made based on this theme. Typically, the update adds 5 or 6 new mobs. 
 The core developers make the first five mobs.
 
 <div align="center">
