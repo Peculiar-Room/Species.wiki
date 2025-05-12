@@ -1,0 +1,35 @@
+### BLOCK NAME
+<div align="center">
+
+| <img src="images/upscaled_textures/item/logo.png" width="256"/> |
+| :-------- |
+
+| Attribute    | Value |
+| :-------- | :------- |
+| Mob | [Mob] |
+| Stackable | Yes/No (64) |
+| Tool | <img src="images/custom/tool_pickaxe.png" width="256"/>  | 
+| Block ID | `species:placeholder` |
+
+</div>
+
+## Description 
+
+## Crafting
+
+| Name | Crafting Recipe |
+| :--------: | ------- |
+| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
+
+## Usage 
+
+### Crafting Ingredient
+
+| Name | Crafting Recipe |
+| :--------: | ------- |
+| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
+
+## Advancements
+| Icon   | Advancement | In-game description |
+| :--------: | ------- | ------- |
+| ![image](https://github.com/user-attachments/assets/1f1d8c51-bdc9-40f0-b86a-e2a5fe0bcab7) | Title | Description |
