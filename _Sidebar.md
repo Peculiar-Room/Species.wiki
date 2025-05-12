@@ -6,7 +6,7 @@
 - [[Birt|Birt]]
 - [[Deepfish|Deepfish]]
 - [[Limpet|Limpet]]
-- [[Roombug|Roombug]]
+- [[Roombug|Stackatick]]
 - [[Wraptor|Wraptor]]
 
 ### v2: Mobs That Time Forgot
