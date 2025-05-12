@@ -1,8 +1,9 @@
 ### BLOCK NAME
 <div align="center">
 
-| <img src="images/upscaled_textures/item/logo.png" width="256"/> |
+| <img src="images/renders/block/placeholder.png" width="256"/> |
 | :-------- |
+| <img src="images/upscaled_textures/item/logo.png" width="256"/> |
 
 | Attribute    | Value |
 | :-------- | :------- |
