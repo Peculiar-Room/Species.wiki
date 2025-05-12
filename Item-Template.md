@@ -1,7 +1,7 @@
 ### ITEM NAME
 <div align="center">
 
-| <img src="images/upscaled_textures/item/logo.png" width="512" style="image-rendering: pixelated;" /> |
+| <img src="images/upscaled_textures/item/logo.png" width="256" style="image-rendering: pixelated;" /> |
 | :-------- |
 
 | Attribute    | Value |
