@@ -20,7 +20,6 @@ Description
 
 RECIPE
 | Name | | Crafting Recipe |
-| :--------: | ------- |
 | placeholder | <img src="images/custom/crafting_grid" width="16"/> |
 
 ## Advancements
