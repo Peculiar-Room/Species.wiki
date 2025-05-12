@@ -16,7 +16,7 @@
 
 ## Obtaining
 ### Breaking
-###N Natural Generation
+### Natural Generation
 
 ## Crafting
 
