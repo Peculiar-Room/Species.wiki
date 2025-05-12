@@ -18,14 +18,13 @@
 
 ## Obtaining
 ### Crafting
+| Name | Crafting Recipe |
+| :--------: | ------- |
+| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
 ### Generated Loot
 ### Mob Loot
 ### Fishing 
 ### Trading 
-
-| Name | Crafting Recipe |
-| :--------: | ------- |
-| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
 
 ## Usage 
 
