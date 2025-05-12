@@ -24,8 +24,10 @@ The core developers make the first five mobs.
 
 </div>
 <br>
+
 The sixth mob is made by a guest artist, chosen by the developers.
 <br>
+
 <div align="center">
 
 | Update | Guest Artist   | Social | Mob |
