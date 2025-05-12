@@ -11,7 +11,7 @@ Feel free to join the [The Peculiar Room](https://discord.gg/gt74VjsggK) discord
 ## Development
 The mod's updates are made as a collaborative effort between multiple core developers and guest artists. Each update has a specific theme - every mob is made based on this theme. Typically, the update adds 5 or 6 new mobs. 
 The core developers make the first five mobs.
-
+<br>
 <div align="center">
 
 | Core Developer | Social | 
@@ -23,9 +23,9 @@ The core developers make the first five mobs.
 | Bornulhu | [Twitter](https://x.com/booyahbornu) |
 
 </div>
-
+<br>
 The sixth mob is made by a guest artist, chosen by the developers.
-
+<br>
 <div align="center">
 
 | Update | Guest Artist   | Social | Mob |
@@ -33,9 +33,9 @@ The sixth mob is made by a guest artist, chosen by the developers.
 | v3 | Yapettoshen | [Twitter](https://x.com/yptsh) | ??? |
 
 </div>
-
+<br>
 Additionally, each update adds a new music disc - made by a guest musician. Check out the [Species OST](https://youtube.com/playlist?list=PLEd0SRSGI4YZNN0DqAPesPPwLdSmGYRZF&si=epQ32YkJZB_PmXS8) on youtube! 
-
+<br>
 <div align="center">
 
 | Update | Guest Musician   | Social | Track |
@@ -46,7 +46,7 @@ Additionally, each update adds a new music disc - made by a guest musician. Chec
 
 </div>
 
-
+<br>
 
 ![first_update](images/first_update.png)
 ![image](https://github.com/user-attachments/assets/3704e467-599c-4c7d-ab23-010de26e0316)
