@@ -11,7 +11,7 @@
 | Stackable | Yes/No (64) |
 | Restores | 3 &nbsp;<img src="images/custom/hunger_full.png" width="16"/><img src="images/custom/hunger_half.png" width="16"/> |
 | Status effects | Effect (x:yy) |
-| Item ID | `species:cracked_wraptor_egg` |
+| Item ID | `species:placeholder` |
 
 </div>
 
