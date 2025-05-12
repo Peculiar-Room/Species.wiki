@@ -16,9 +16,17 @@
 
 </div>
 
-Description 
+## Description 
 
-RECIPE
+## Crafting
+
+| Name | Crafting Recipe |
+| :--------: | ------- |
+| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
+
+## Usage 
+
+### Crafting Ingredient
 
 | Name | Crafting Recipe |
 | :--------: | ------- |
