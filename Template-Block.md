@@ -23,12 +23,13 @@
 ### Natural Generation
 
 ## Usage 
-
 ### Crafting Ingredient
-
 | Name | Crafting Recipe |
 | :--------: | ------- |
 | placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
+### Smelting Ingredient
+### Brewing Ingredient
+### ETC. Ingredient 
 
 ## Advancements
 | Icon   | Advancement | In-game description |
