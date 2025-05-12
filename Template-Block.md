@@ -3,7 +3,7 @@
 
 | <img src="images/renders/block/placeholder.png" width="256"/> |
 | :-------- |
-| <img src="images/upscaled_textures/item/logo.png" width="256"/> |
+| <img src="images/upscaled_textures/item/logo.png" width="32"/> |
 
 | Attribute    | Value |
 | :-------- | :------- |
