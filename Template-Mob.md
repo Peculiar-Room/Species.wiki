@@ -28,7 +28,7 @@ Upon successful [breeding](https://minecraft.wiki/w/Breeding), `x–y` experienc
 | :--------: | :------- | :------- | :------- | :------- | :------- |
 | [<img src="images/custom/potion_base.png" width="16"/> Item](https://minecraft.wiki/w/Potion) | `x%` | `x`-`y` | `x`-`y` | `x`-`y` | `x`-`y` |
 
-- `x`-`y` experience points when killed by a player or tamed wolf
+- `x`-`y` experience points when killed by a player or tamed animal.
 
 ### Custom
 
