@@ -1,5 +1,6 @@
-### BLOCK NAME
 <div align="center">
+
+# BLOCK NAME
 
 | <img src="images/renders/block/placeholder.png" width="256"/> |
 | :--------: |
