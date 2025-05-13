@@ -8,7 +8,7 @@
 
 | Attribute    | Value |
 | --------: | :------- |
-| **Health points** | `10` ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) ) |
+| **Health points** | `3` &nbsp;<img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_half.png" width="16"/> |
 | **Behavior** | Passive <br /> Hostile only if [birt dwelling](https://github.com/Peculiar-Room/Species/wiki/Birt#birt-dwelling) is broken or [birt egg](https://github.com/Peculiar-Room/Species/wiki/Birt#birt-egg ) is harvested |
 | **Mob ID** | `species:birt` |
 
