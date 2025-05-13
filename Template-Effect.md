@@ -36,7 +36,10 @@
 | Being a &nbsp;<img src="images/custom/mob_heads/placeholder.png" width="16"/>&nbsp; Caterpillar | X | x:yy | Applies onto caterpillar when caterpillar is fed |
 
 ## Brewing
-
+| Potion | Reagent, Base | <img src="images/custom/redstone.png" width="16"/> &nbsp; Extended | <img src="images/custom/glowstone_dust.png" width="16"/> &nbsp; Enhanced | Effects |
+| :-------- | ------- | ------- | ------- | ------- |
+| Image | Image | Image | Image | Image | 
+| Potion | Reagent, Base | Potion | Potion | Effects |
 ## Advancements
 | Icon   | Advancement | In-game description |
 | :--------: | ------- | ------- |
