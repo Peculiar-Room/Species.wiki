@@ -1,4 +1,6 @@
-### ITEM NAME
+<div align="center">
+
+# ITEM NAME
 <div align="center">
 
 | <img src="images/upscaled_textures/item/logo.png" width="256"/> |
