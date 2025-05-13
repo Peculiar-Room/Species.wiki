@@ -10,10 +10,10 @@
 | :-------- | :------- |
 | Mob | [<img src="images/custom/mob_heads/placeholder.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) |
 | Rarity | Common/Rare |
-| Durability | x | 
-| Stackable | Yes/No (64) |
-| Restores | 3 &nbsp;<img src="images/custom/hunger_full.png" width="16"/><img src="images/custom/hunger_half.png" width="16"/> |
-| Status effects | Effect (x:yy) |
+| Durability | `x` | 
+| Stackable | Yes/No (`64`) |
+| Restores | `3` &nbsp;<img src="images/custom/hunger_full.png" width="16"/><img src="images/custom/hunger_half.png" width="16"/> |
+| Status effects | Effect (`x:yy`) |
 | Item ID | `species:placeholder` |
 
 </div>
