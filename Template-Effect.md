@@ -1,7 +1,7 @@
 ### ITEM NAME
 <div align="center">
 
-| <img src="images/upscaled_textures/effect/birted.png" width="256"/> |
+| <img src="images/upscaled_textures/mob_effect/birted.png" width="256"/> |
 | :-------- |
 
 | Attribute    | Value |
