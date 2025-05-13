@@ -8,7 +8,7 @@
 | Attribute    | Value |
 | :-------- | :------- |
 | Mob | [Mob] |
-| Sources | See [Causes](https://github.com/Peculiar-Room/Species/wiki/Template-Effect/#causes) |
+| Sources | See [Causes](https://github.com/Peculiar-Room/Species/wiki/Template-Effect#causes) |
 | Effect ID | `species:placeholder` |
 
 </div>
