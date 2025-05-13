@@ -30,8 +30,8 @@
 | <img src="images/custom/potion_lingering.png" width="16"/> &nbsp; Lingering Potion of Placeholder ( extended ) | X | x:yy | placeholder |
 | <img src="images/custom/potion_lingering.png" width="16"/> &nbsp; Lingering Potion of Placeholder II | X | x:yy | placeholder |
 | <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder | X | x:yy | placeholder |
-| <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder ( extended ) | X | x:yy | placeholder |
-| <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder II | X | x:yy | placeholder |
+| [<img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder ( extended )](https://minecraft.wiki/w/Tipped_Arrow) | X | x:yy | placeholder |
+| [<img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder II](https://minecraft.wiki/w/Tipped_Arrow) | X | x:yy | placeholder |
 | [<img src="images/custom/mob_heads/placeholder.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) | X | x:yy | placeholder |
 | Being a [<img src="images/custom/mob_heads/placeholder.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) | X | x:yy | Applies onto caterpillar when caterpillar is fed |
 
