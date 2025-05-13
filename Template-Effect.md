@@ -38,7 +38,13 @@
 ## Brewing
 | Potion || Reagent, Base | <img src="images/custom/redstone.png" width="16"/> &nbsp; Extended | <img src="images/custom/glowstone_dust.png" width="16"/> &nbsp; Enhanced | Effects |
 | :-------- | ------- | ------- | ------- | ------- | ------- |
-| [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) | Image | Reagent, Base| [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder] (xx:yy) (https://minecraft.wiki/w/Potion) | [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder] II (https://minecraft.wiki/w/Potion) | Image | 
+| [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) 
+| Image 
+| Reagent, Base
+| [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder] (xx:yy) (https://minecraft.wiki/w/Potion) 
+| [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder] II (https://minecraft.wiki/w/Potion) 
+| Image 
+| 
 ## Advancements
 | Icon   | Advancement | In-game description |
 | :--------: | ------- | ------- |
