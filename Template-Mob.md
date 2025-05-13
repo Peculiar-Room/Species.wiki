@@ -1,8 +1,10 @@
 <div align="center">
 
-| ![image](https://github.com/user-attachments/assets/0a51d8db-d80b-4475-b2ba-c2bbbd2319b6) | 
+# MOB NAME
+
+| <img src="images/renders/mob/birt.png" width="256"/> | 
 | :--------: |
-| ![image](https://github.com/user-attachments/assets/78b41bce-b4b7-49d7-81a2-65dfee278c56) |
+| <img src="images/custom/spawn_eggs/birt.png" width="256"/> |
 
 | Attribute    | Value |
 | --------: | :------- |
