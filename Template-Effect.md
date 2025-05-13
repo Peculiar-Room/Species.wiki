@@ -1,4 +1,4 @@
-### ITEM NAME
+# EFFECT NAME
 <div align="center">
 
 | <img src="images/upscaled_textures/mob_effect/birtd.png" width="256"/> |
