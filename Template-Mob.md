@@ -1,7 +1,5 @@
 <div align="center">
 
-# MOB NAME
-
 | <img src="images/renders/mob/birt.png" width="512"/> | 
 | :--------: |
 | [<img src="images/custom/spawn_eggs/birt.png" width="64"/>](## 'Placeholder Spawn Egg') |
