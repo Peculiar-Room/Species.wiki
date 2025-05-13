@@ -33,7 +33,7 @@
 | <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder ( extended ) | X | x:yy | placeholder |
 | <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder II | X | x:yy | placeholder |
 | <img src="images/custom/mob_heads/placeholder.png" width="16"/> &nbsp; Caterpillar | X | x:yy | placeholder |
-| Being a &nbsp; <img src="images/custom/mob_heads/placeholder.png" width="16"/> &nbsp; Caterpillar | X | x:yy | Applies when caterpillar is fed |
+| Being a &nbsp;<img src="images/custom/mob_heads/placeholder.png" width="16"/>&nbsp; Caterpillar | X | x:yy | Applies when caterpillar is fed |
 
 ## Brewing
 
