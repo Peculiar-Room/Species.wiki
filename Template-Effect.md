@@ -21,17 +21,17 @@
 | Cause | Potency | Length | Notes |
 | :-------- | ------- | ------- | ------- |
 | [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) | X | x:yy | placeholder |
-| [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) | X | x:yy | placeholder |
-| [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) | X | x:yy | placeholder |
+| [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) ( extended ) | X | x:yy | placeholder |
+| [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) II | X | x:yy | placeholder |
 | [<img src="images/custom/potion_splash.png" width="16"/> Splash Potion of Placeholder](https://minecraft.wiki/w/Splash_Potion) | X | x:yy | placeholder |
-| [<img src="images/custom/potion_splash.png" width="16"/> Splash Potion of Placeholder ( extended )](https://minecraft.wiki/w/Splash_Potion) | X | x:yy | placeholder |
-| [<img src="images/custom/potion_splash.png" width="16"/> Splash Potion of Placeholder II](https://minecraft.wiki/w/Splash_Potion) | X | x:yy | placeholder |
+| [<img src="images/custom/potion_splash.png" width="16"/> Splash Potion of Placeholder](https://minecraft.wiki/w/Splash_Potion) ( extended ) | X | x:yy | placeholder |
+| [<img src="images/custom/potion_splash.png" width="16"/> Splash Potion of Placeholder](https://minecraft.wiki/w/Splash_Potion) II | X | x:yy | placeholder |
 | [<img src="images/custom/potion_lingering.png" width="16"/> Lingering Potion of Placeholder](https://minecraft.wiki/w/Lingering_Potion) | X | x:yy | placeholder |
-| [<img src="images/custom/potion_lingering.png" width="16"/> Lingering Potion of Placeholder ( extended )](https://minecraft.wiki/w/Lingering_Potion) | X | x:yy | placeholder |
-| [<img src="images/custom/potion_lingering.png" width="16"/> Lingering Potion of Placeholder II](https://minecraft.wiki/w/Lingering_Potion) | X | x:yy | placeholder |
+| [<img src="images/custom/potion_lingering.png" width="16"/> Lingering Potion of Placeholder](https://minecraft.wiki/w/Lingering_Potion) ( extended ) | X | x:yy | placeholder |
+| [<img src="images/custom/potion_lingering.png" width="16"/> Lingering Potion of Placeholder](https://minecraft.wiki/w/Lingering_Potion) II | X | x:yy | placeholder |
 | [<img src="images/custom/tipped_arrow.png" width="16"/> Arrow of Placeholder](https://minecraft.wiki/w/Tipped_Arrow) | X | x:yy | placeholder |
-| [<img src="images/custom/tipped_arrow.png" width="16"/> Arrow of Placeholder ( extended )](https://minecraft.wiki/w/Tipped_Arrow) | X | x:yy | placeholder |
-| [<img src="images/custom/tipped_arrow.png" width="16"/> Arrow of Placeholder II](https://minecraft.wiki/w/Tipped_Arrow) | X | x:yy | placeholder |
+| [<img src="images/custom/tipped_arrow.png" width="16"/> Arrow of Placeholder](https://minecraft.wiki/w/Tipped_Arrow) ( extended ) | X | x:yy | placeholder |
+| [<img src="images/custom/tipped_arrow.png" width="16"/> Arrow of Placeholder](https://minecraft.wiki/w/Tipped_Arrow) II | X | x:yy | placeholder |
 | [<img src="images/custom/mob_heads/placeholder.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) | X | x:yy | placeholder |
 | Being a [<img src="images/custom/mob_heads/placeholder.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) | X | x:yy | Applies onto caterpillar when caterpillar is fed |
 
