@@ -8,7 +8,7 @@
 
 | Attribute    | Value |
 | :-------- | :------- |
-| Mob | [Mob] |
+| Mob | [<img src="images/custom/mob_heads/placeholder.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) |
 | Rarity | Common/Rare |
 | Durability | x | 
 | Stackable | Yes/No (64) |

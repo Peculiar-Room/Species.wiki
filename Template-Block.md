@@ -4,13 +4,13 @@
 
 | <img src="images/renders/block/placeholder.png" width="256"/> |
 | :--------: |
-| <img src="images/upscaled_textures/item/logo.png" width="64"/> |
+| [<img src="images/upscaled_textures/item/logo.png" width="64"/>](## "Placeholder Item Name") |
 
 | Attribute    | Value |
 | :-------- | :------- |
-| Mob | [Mob] |
+| Mob | [<img src="images/custom/mob_heads/placeholder.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) |
 | Stackable | Yes/No (64) |
-| Tool | <img src="images/custom/tool_pickaxe.png" width="32"/>  | 
+| Tool | [<img src="images/custom/tool_pickaxe.png" width="32"/>](https://minecraft.wiki/w/Pickaxe)  | 
 | Block ID | `species:placeholder` |
 
 </div>
