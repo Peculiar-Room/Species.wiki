@@ -29,3 +29,8 @@ Desc
 
 ### Custom 1 
 ### Custom 2 
+
+## Advancements
+| Icon   | Advancement | In-game description |
+| :--------: | ------- | ------- |
+| ![image](https://github.com/user-attachments/assets/1f1d8c51-bdc9-40f0-b86a-e2a5fe0bcab7) | Title | Description |
