@@ -19,7 +19,7 @@
 
 ## Causes 
 | Cause | Potency | Length | Notes |
-| :--------: | ------- | ------- | ------- |
+| :-------- | ------- | ------- | ------- |
 | <img src="images/custom/potion_base.png" width="16"/> &nbsp; Potion of Placeholder | X | x:yy | placeholder |
 | <img src="images/custom/potion_base.png" width="16"/> &nbsp; Potion of Placeholder | X | x:yy | placeholder |
 | <img src="images/custom/potion_base.png" width="16"/> &nbsp; Potion of Placeholder | X | x:yy | placeholder |
