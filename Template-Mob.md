@@ -21,8 +21,16 @@ Desc Summary
 </div>
 
 ## Drops
+### Breeding
 
-- `1`-`3` experience points when killed by a player or tamed wolf. Like other baby animals, killing a baby birt yields no experience.
+### On Death
+| Item | Roll Chance | Quantity  (Default) | Quantity (Looting I) | Quantity (Looting II) | Quantity (Looting III) |
+| :--------: | :------- | :------- | :------- | :------- | :------- |
+| [<img src="images/custom/potion_base.png" width="16"/> Item](https://minecraft.wiki/w/Potion) | `x%` | `x`-`y` | `x`-`y` | `x`-`y` | `x`-`y` |
+
+- `x`-`y` experience points when killed by a player or tamed wolf
+
+### Custom
 
 ## Behavior
 Desc 
