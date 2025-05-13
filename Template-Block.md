@@ -4,7 +4,7 @@
 
 | <img src="images/renders/block/placeholder.png" width="256"/> |
 | :--------: |
-| <img src="images/upscaled_textures/item/logo.png" width="64"/> |
+| [<img src="images/upscaled_textures/item/logo.png" width="64"/>](## "Placeholder Item Name") |
 
 | Attribute    | Value |
 | :-------- | :------- |
