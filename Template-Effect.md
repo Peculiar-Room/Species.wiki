@@ -32,7 +32,7 @@
 | <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder | X | x:yy | placeholder |
 | <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder ( extended ) | X | x:yy | placeholder |
 | <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder II | X | x:yy | placeholder |
-| [<img src="images/custom/mob_heads/placeholder.png" width="16"/>&nbsp; Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) | X | x:yy | placeholder |
+| [<img src="images/custom/mob_heads/placeholder.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) | X | x:yy | placeholder |
 | Being a &nbsp;<img src="images/custom/mob_heads/placeholder.png" width="16"/>&nbsp; Caterpillar | X | x:yy | Applies onto caterpillar when caterpillar is fed |
 
 ## Brewing
