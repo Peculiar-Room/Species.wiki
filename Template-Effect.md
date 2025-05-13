@@ -36,10 +36,9 @@
 | Being a [<img src="images/custom/mob_heads/placeholder.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) | X | x:yy | Applies onto caterpillar when caterpillar is fed |
 
 ## Brewing
-| Potion | Reagent, Base | <img src="images/custom/redstone.png" width="16"/> &nbsp; Extended | <img src="images/custom/glowstone_dust.png" width="16"/> &nbsp; Enhanced | Effects |
-| :-------- | ------- | ------- | ------- | ------- |
-| [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) | Image | [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) | [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) | Image | 
-| Potion of Placeholder I/II (xx:yy) | Reagent, Base | Potion of Placeholder I/II (xx:yy) | Potion of Placeholder I/II (xx:yy) | Placeholder |
+| Potion || Reagent, Base | <img src="images/custom/redstone.png" width="16"/> &nbsp; Extended | <img src="images/custom/glowstone_dust.png" width="16"/> &nbsp; Enhanced | Effects |
+| :-------- | ------- | ------- | ------- | ------- | ------- |
+| [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) | Image | | [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) | [<img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder](https://minecraft.wiki/w/Potion) | Image | 
 ## Advancements
 | Icon   | Advancement | In-game description |
 | :--------: | ------- | ------- |
