@@ -8,7 +8,7 @@
 | Attribute    | Value |
 | :-------- | :------- |
 | Mob | [Mob] |
-| Sources | See |
+| Sources | See [Causes](https://github.com/Peculiar-Room/Species/wiki/Template-Effect#causes) |
 | Effect ID | `species:placeholder` |
 
 </div>
@@ -29,7 +29,13 @@
 | <img src="images/custom/potion_lingering.png" width="16"/> &nbsp; Lingering Potion of Placeholder | X | x:yy | placeholder |
 | <img src="images/custom/potion_lingering.png" width="16"/> &nbsp; Lingering Potion of Placeholder ( extended ) | X | x:yy | placeholder |
 | <img src="images/custom/potion_lingering.png" width="16"/> &nbsp; Lingering Potion of Placeholder II | X | x:yy | placeholder |
-| <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Tipped Arrow of Placeholder | X | x:yy | placeholder |
+| <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder | X | x:yy | placeholder |
+| <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder ( extended ) | X | x:yy | placeholder |
+| <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder II | X | x:yy | placeholder |
+| <img src="images/custom/mob_heads/placeholder.png" width="16"/>&nbsp; Caterpillar | X | x:yy | placeholder |
+| Being a &nbsp;<img src="images/custom/mob_heads/placeholder.png" width="16"/>&nbsp; Caterpillar | X | x:yy | Applies onto caterpillar when caterpillar is fed |
+
+## Brewing
 
 ## Advancements
 | Icon   | Advancement | In-game description |
