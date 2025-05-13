@@ -34,6 +34,8 @@
 | <img src="images/custom/tipped_arrow.png" width="16"/> &nbsp; Arrow of Placeholder II | X | x:yy | placeholder |
 | <img src="images/custom/mob_heads/placeholder.png" width="16"/> &nbsp; Caterpillar | X | x:yy | placeholder |
 
+## Brewing
+
 ## Advancements
 | Icon   | Advancement | In-game description |
 | :--------: | ------- | ------- |
