@@ -1,5 +1,6 @@
-### BLOCK NAME
 <div align="center">
+
+# BLOCK NAME
 
 | <img src="images/renders/block/placeholder.png" width="256"/> |
 | :--------: |
@@ -14,21 +15,23 @@
 
 </div>
 
-## Description 
-
-## Crafting
-
+## Obtaining
+### Breaking
+### Crafting
 | Name | Crafting Recipe |
 | :--------: | ------- |
 | placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
+### Natural Generation
 
 ## Usage 
-
 ### Crafting Ingredient
-
 | Name | Crafting Recipe |
 | :--------: | ------- |
 | placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
+### Smelting Ingredient
+### Brewing Ingredient
+### ETC. Ingredient 
+
 
 ## Advancements
 | Icon   | Advancement | In-game description |
