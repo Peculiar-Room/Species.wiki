@@ -1,7 +1,5 @@
 <div align="center">
 
-# EFFECT NAME
-
 | <img src="images/upscaled_textures/mob_effect/birtd.png" width="256"/> |
 | :-------- |
 
