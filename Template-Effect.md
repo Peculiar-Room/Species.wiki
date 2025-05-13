@@ -20,7 +20,7 @@
 ## Causes 
 | Cause | Potency | Length | Notes |
 | :--------: | ------- | ------- | ------- |
-| <img src="images/custom/potion_base.png" width="16"/> Potion of Placeholder | X | x:yy | placeholder |
+| <img src="images/custom/potion_base.png" width="32"/> Potion of Placeholder | X | x:yy | placeholder |
 
 ## Advancements
 | Icon   | Advancement | In-game description |
