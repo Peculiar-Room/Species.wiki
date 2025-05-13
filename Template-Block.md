@@ -10,7 +10,7 @@
 | :-------- | :------- |
 | Mob | [Mob] |
 | Stackable | Yes/No (64) |
-| Tool | <img src="images/custom/tool_pickaxe.png" width="32"/>  | 
+| Tool | [<img src="images/custom/tool_pickaxe.png" width="32"/>](https://minecraft.wiki/w/Axe)  | 
 | Block ID | `species:placeholder` |
 
 </div>
