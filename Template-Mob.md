@@ -20,7 +20,7 @@ Desc Summary
 
 ## Drops
 ### Breeding
-Upon successful [breeding](https://minecraft.wiki/w/Breeding), `x–y` experience points are dropped.
+Upon successful [breeding](https://minecraft.wiki/w/Breeding), `x`–`y` experience points are dropped.
 ### On Death
 | Item | Roll Chance | Quantity  (Default) | Quantity (Looting I) | Quantity (Looting II) | Quantity (Looting III) |
 | :--------: | :------- | :------- | :------- | :------- | :------- |
