@@ -24,7 +24,7 @@ Upon successful [breeding](https://minecraft.wiki/w/Breeding), `x`–`y` experie
 ### On Death
 | Item | Roll Chance | Quantity  (Default) | Quantity (Looting I) | Quantity (Looting II) | Quantity (Looting III) |
 | :--------: | :------- | :------- | :------- | :------- | :------- |
-| [<img src="images/custom/potion_base.png" width="16"/> Item](https://minecraft.wiki/w/Potion) | `x%` | `x`-`y` | `x`-`y` | `x`-`y` | `x`-`y` |
+| [<img src="images/custom/potion_base.png" width="16"/> Item](https://minecraft.wiki/w/Potion) | `x`% | `x`-`y` | `x`-`y` | `x`-`y` | `x`-`y` |
 
 - `x`-`y` experience points when killed by a player or tamed animal.
 
