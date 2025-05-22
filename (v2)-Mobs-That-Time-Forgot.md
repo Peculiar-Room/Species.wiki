@@ -22,6 +22,10 @@ The update focused on the addition of various prehistoric mobs, alongside adding
 * <img src="images/textures/block/bone_spike_up_tip.png" width="24"/> [Bone Spike](https://github.com/Peculiar-Room/Species/wiki/Bone-Spike)
 
 ### <img src="images/renders/mob/cruncher.png" width="48"/> Cruncher
+* <img src="images/custom/spawn_eggs/cruncher.png" width="24"/> [Cruncher](https://github.com/Peculiar-Room/Species/wiki/Cruncher)
+* <img src="images/textures/item/cruncher_egg.png" width="24"/> [Cruncher Egg](https://github.com/Peculiar-Room/Species/wiki/Cruncher-Egg)
+* <img src="images/renders/block/cruncher_pellet.png" width="24"/> [Cruncher Pellet](https://github.com/Peculiar-Room/Species/wiki/Cruncher-Pellet)
+* <img src="images/textures/mob_effect/gut_feeling.png" width="24"/> [Gut Feeling](https://github.com/Peculiar-Room/Species/wiki/Gut-Feeling) (Effect)
 
 ### <img src="images/renders/mob/goober.png" width="48"/> Goober
 
