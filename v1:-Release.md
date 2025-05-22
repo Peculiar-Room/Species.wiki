@@ -5,7 +5,7 @@
 ## Additions
 
 ### Birt
-* [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Birt](birt)
+* [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Birt](https://github.com/Peculiar-Room/Species/wiki/Birt)
 * Birted Birch
 * Birt Dwelling
 * Birt Egg
