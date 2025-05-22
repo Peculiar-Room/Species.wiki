@@ -1,6 +1,7 @@
 <img src="images/first_update.png">
 
-<align=center>
+<div align="center">
+
 _Wraptor, Birt, Limpet, Roombug, Deepfish_
 
 ## Theme
