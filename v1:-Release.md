@@ -16,8 +16,8 @@ Initial Release
 * [Birted Birch](https://github.com/Peculiar-Room/Species/wiki/Birted-Birch)
 * <img src="images/renders/block/birt_dwelling.png" width="24"/> [Birt Dwelling](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling)
 * <img src="images/textures/item/birt_egg.png" width="24"/> [Birt Egg](https://github.com/Peculiar-Room/Species/wiki/Birt-Egg)
-* <img src="images/textures/mob_effect/birtd.png" width="16"/> [Birted](https://github.com/Peculiar-Room/Species/wiki/Birted) (Effect)
-* <img src="images/textures/item/music_disc_dial.png" width="16"/> "[dial](https://github.com/Peculiar-Room/Species/wiki/Dial-(Disc))"
+* <img src="images/textures/mob_effect/birtd.png" width="24"/> [Birted](https://github.com/Peculiar-Room/Species/wiki/Birted) (Effect)
+* <img src="images/textures/item/music_disc_dial.png" width="24"/> "[dial](https://github.com/Peculiar-Room/Species/wiki/Dial-(Disc))"
 
 ### <img src="images/renders/mob/deepfish.png" width="48"/> Deepfish 
 * <img src="images/custom/spawn_eggs/birt.png" width="16"/> [Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish)
