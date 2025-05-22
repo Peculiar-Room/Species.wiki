@@ -11,7 +11,7 @@ Initial Release
 
 ## Additions
 
-### Birt
+### <img src="images/renders/mob/birt.png" width="48"/> Birt
 * <img src="images/renders/mob/birt.png" width="48"/> [Birt](https://github.com/Peculiar-Room/Species/wiki/Birt)
 * [Birted Birch](https://github.com/Peculiar-Room/Species/wiki/Birted-Birch)
 * <img src="images/renders/block/birt_dwelling.png" width="16"/> [Birt Dwelling](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling)
