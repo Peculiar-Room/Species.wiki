@@ -2,7 +2,7 @@
 
 <div align="center">
 
-_Wraptor, Birt, Limpet, Stackatick, Deepfish_
+_Cruncher, Mammutilation, Springling, Treeper, Goober_
 
 </div>
 
