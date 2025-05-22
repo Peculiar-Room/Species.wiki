@@ -22,6 +22,12 @@ The update focused on the addition of various prehistoric flora and fauna, along
 * <img src="images/renders/block/bone_vertebra.png" width="24"/> [Bone Vertebra](https://github.com/Peculiar-Room/Species/wiki/Bone-Vertebra)
 * <img src="images/textures/block/bone_spike_up_tip.png" width="24"/> [Bone Spike](https://github.com/Peculiar-Room/Species/wiki/Bone-Spike)
 
+### <img src="images/renders/mob/bewereager.png" width="48"/> Bewereager
+* <img src="images/custom/spawn_eggs/cruncher.png" width="24"/> [Cruncher](https://github.com/Peculiar-Room/Species/wiki/Cruncher)
+* <img src="images/textures/item/cruncher_egg.png" width="24"/> [Cruncher Egg](https://github.com/Peculiar-Room/Species/wiki/Cruncher-Egg)
+* <img src="images/renders/block/cruncher_pellet.png" width="24"/> [Cruncher Pellet](https://github.com/Peculiar-Room/Species/wiki/Cruncher-Pellet)
+* <img src="images/textures/mob_effect/gut_feeling.png" width="24"/> [Gut Feeling](https://github.com/Peculiar-Room/Species/wiki/Gut-Feeling) (Effect)
+
 ### <img src="images/renders/mob/ghoul.png" width="48"/> Ghoul
 * <img src="images/custom/spawn_eggs/cruncher.png" width="24"/> [Cruncher](https://github.com/Peculiar-Room/Species/wiki/Cruncher)
 * <img src="images/textures/item/cruncher_egg.png" width="24"/> [Cruncher Egg](https://github.com/Peculiar-Room/Species/wiki/Cruncher-Egg)
