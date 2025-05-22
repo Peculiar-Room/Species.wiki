@@ -10,7 +10,7 @@ _Cruncher, Mammutilation, Springling, Treeper, Goober_
 
 This update was the winner of a server-wide vote between three updates: _Mobs That Time Forgot_, _Sands of Desolation_, and _Crafted Creatures_.
 
-The update focused on the addition of various prehistoric mobs, alongside adding a new paleontology-themed expansion to archeology using the new digsites found in the badlands biome. 
+The update focused on the addition of various prehistoric flora and fauna, alongside adding a new paleontology-themed expansion to archeology using the new digsites found in the badlands biome. 
 
 ## Additions
 
