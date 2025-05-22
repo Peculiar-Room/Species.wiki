@@ -5,24 +5,24 @@
 ## Additions
 
 ### Birt
-Birt
-Birted Birch
-Birt Dwelling
-Birt Egg
-"dial"
+* Birt
+* Birted Birch
+* Birt Dwelling
+* Birt Egg
+* "dial"
 
 ### Deepfish
-Deepfish
-Deepfish Bucket
+* Deepfish
+* Deepfish Bucket
 
 ### Roombug
-Roombug
+* Roombug
 
 ### Limpet
-Limpet
+* Limpet
 
 ### Wraptor
-Wraptor
-Wraptor Coop
-Wraptor Egg
-Cracked Wraptor Egg
+* Wraptor
+* Wraptor Coop
+* Wraptor Egg
+* Cracked Wraptor Egg
