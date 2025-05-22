@@ -12,7 +12,7 @@ Initial Release
 ## Additions
 
 ### <img src="images/renders/mob/birt.png" width="48"/> Birt
-* <img src="images/custom/spawn_eggs/birt.png" width="16"/> [Birt](https://github.com/Peculiar-Room/Species/wiki/Birt)
+* <img src="images/custom/spawn_eggs/birt.png" width="24"/> [Birt](https://github.com/Peculiar-Room/Species/wiki/Birt)
 * [Birted Birch](https://github.com/Peculiar-Room/Species/wiki/Birted-Birch)
 * <img src="images/renders/block/birt_dwelling.png" width="16"/> [Birt Dwelling](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling)
 * <img src="images/textures/item/birt_egg.png" width="16"/> [Birt Egg](https://github.com/Peculiar-Room/Species/wiki/Birt-Egg)
