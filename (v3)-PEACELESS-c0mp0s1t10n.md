@@ -16,8 +16,6 @@ The update focuses on adding a variety of new hostile mobs and drops that introd
 
 ### General 
 
-### <img src="images/renders/mob/bewereager.png" width="48"/> Bewereager 
-
 ### <img src="images/renders/mob/ghoul.png" width="48"/> Ghoul
 
 ### <img src="images/renders/mob/hanger_leaf.png" width="48"/> Leaf-Hanger 
