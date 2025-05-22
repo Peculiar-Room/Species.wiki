@@ -13,8 +13,8 @@
 * <img src="images/textures/item/music_disc_dial.png" width="16"/> "[dial](https://github.com/Peculiar-Room/Species/wiki/Dial-(Disc))"
 
 ### Deepfish
-* Deepfish
-* Deepfish Bucket
+* <img src="images/custom/spawn_eggs/birt.png" width="16"/> [Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish)
+* <img src="images/textures/item/deepfish_bucket.png" width="16"/> [Bucket of Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish_Bucket)
 
 ### Roombug
 * Roombug
