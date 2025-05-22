@@ -7,7 +7,7 @@ _Wraptor, Birt, Limpet, Stackatick, Deepfish_
 </div>
 
 ## Theme
-Initial Release 
+Initial release of the mod, including 5 brand-new mobs that influence gameplay in various ways. 
 
 ## Additions
 
