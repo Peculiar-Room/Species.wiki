@@ -28,8 +28,8 @@ The update focused on the addition of various prehistoric flora and fauna, along
 * <img src="images/renders/block/cruncher_pellet.png" width="24"/> [Cruncher Pellet](https://github.com/Peculiar-Room/Species/wiki/Cruncher-Pellet)
 * <img src="images/textures/mob_effect/gut_feeling.png" width="24"/> [Gut Feeling](https://github.com/Peculiar-Room/Species/wiki/Gut-Feeling) (Effect)
 
-### <img src="images/renders/mob/leaf_hanger.png" width="48"/> Leaf-Hanger 
-### <img src="images/renders/mob/cliff_hanger.png" width="48"/> Cliff-Hanger 
+### <img src="images/renders/mob/hanger_leaf.png" width="48"/> Leaf-Hanger 
+### <img src="images/renders/mob/hanger_cliff.png" width="48"/> Cliff-Hanger 
 
 
 ### <img src="images/renders/mob/quake.png" width="48"/> Quake
