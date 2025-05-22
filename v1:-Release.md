@@ -2,7 +2,7 @@
 
 <div align="center">
 
-_Wraptor, Birt, Limpet, Roombug, Deepfish_
+_Wraptor, Birt, Limpet, Stackatick, Deepfish_
 
 </div>
 
@@ -22,11 +22,11 @@ _Wraptor, Birt, Limpet, Roombug, Deepfish_
 * <img src="images/custom/spawn_eggs/birt.png" width="16"/> [Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish)
 * <img src="images/textures/item/deepfish_bucket.png" width="16"/> [Bucket of Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish_Bucket)
 
-### Roombug
-* <img src="images/custom/spawn_eggs/roombug.png" width="16"/> [Roombug](https://github.com/Peculiar-Room/Species/wiki/Roombug)
+### Stackatick
+* <img src="images/custom/spawn_eggs/stackatick.png" width="16"/> [Roombug](https://github.com/Peculiar-Room/Species/wiki/Stackatick)
 
 ### Limpet
-* Limpet
+* <img src="images/custom/spawn_eggs/limpet.png" width="16"/> [Limpet](https://github.com/Peculiar-Room/Species/wiki/Limpet)
 
 ### Wraptor
 * Wraptor
