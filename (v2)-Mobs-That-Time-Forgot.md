@@ -54,5 +54,5 @@ The update focused on the addition of various prehistoric flora and fauna, along
 ### <img src="images/renders/mob/treeper.png" width="48"/> Treeper
 * <img src="images/custom/spawn_eggs/treeper.png" width="24"/> [Treeper](https://github.com/Peculiar-Room/Species/wiki/Treeper)
 * <img src="images/textures/item/ancient_pinecone.png" width="24"/> [Ancient Pinecone](https://github.com/Peculiar-Room/Species/wiki/Ancient_Pinecone)
-### <img src="images/renders/mob/trooper.png" width="48"/>Trooper
+### <img src="images/renders/mob/trooper.png" width="48"/> Trooper
 * <img src="images/custom/spawn_eggs/trooper.png" width="24"/> [Trooper](https://github.com/Peculiar-Room/Species/wiki/Trooper)
