@@ -14,8 +14,8 @@ Initial Release
 ### <img src="images/renders/mob/birt.png" width="48"/> Birt
 * <img src="images/custom/spawn_eggs/birt.png" width="24"/> [Birt](https://github.com/Peculiar-Room/Species/wiki/Birt)
 * [Birted Birch](https://github.com/Peculiar-Room/Species/wiki/Birted-Birch)
-* <img src="images/renders/block/birt_dwelling.png" width="16"/> [Birt Dwelling](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling)
-* <img src="images/textures/item/birt_egg.png" width="16"/> [Birt Egg](https://github.com/Peculiar-Room/Species/wiki/Birt-Egg)
+* <img src="images/renders/block/birt_dwelling.png" width="48"/> [Birt Dwelling](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling)
+* <img src="images/textures/item/birt_egg.png" width="48"/> [Birt Egg](https://github.com/Peculiar-Room/Species/wiki/Birt-Egg)
 * <img src="images/textures/mob_effect/birtd.png" width="16"/> [Birted](https://github.com/Peculiar-Room/Species/wiki/Birted) (Effect)
 * <img src="images/textures/item/music_disc_dial.png" width="16"/> "[dial](https://github.com/Peculiar-Room/Species/wiki/Dial-(Disc))"
 
