@@ -29,7 +29,7 @@ _Wraptor, Birt, Limpet, Stackatick, Deepfish_
 * <img src="images/custom/spawn_eggs/limpet.png" width="16"/> [Limpet](https://github.com/Peculiar-Room/Species/wiki/Limpet)
 
 ### Wraptor
-* Wraptor
-* Wraptor Coop
-* Wraptor Egg
-* Cracked Wraptor Egg
+* <img src="images/custom/spawn_eggs/wraptor.png" width="16"/> [Wraptor](https://github.com/Peculiar-Room/Species/wiki/Wraptor)
+* [Wraptor Coop](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop)
+* <img src="images/textures/item/wraptor_egg.png" width="16"/> [Wraptor Egg](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Egg)
+* <img src="images/textures/item/cracked_wraptor_egg.png" width="16"/> [Cracked Wraptor Egg](https://github.com/Peculiar-Room/Species/wiki/Cracked-Wraptor-Egg)
