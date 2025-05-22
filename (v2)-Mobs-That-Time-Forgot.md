@@ -28,6 +28,16 @@ The update focused on the addition of various prehistoric mobs, alongside adding
 * <img src="images/textures/mob_effect/gut_feeling.png" width="24"/> [Gut Feeling](https://github.com/Peculiar-Room/Species/wiki/Gut-Feeling) (Effect)
 
 ### <img src="images/renders/mob/goober.png" width="48"/> Goober
+* <img src="images/custom/spawn_eggs/goober.png" width="24"/> [Goober](https://github.com/Peculiar-Room/Species/wiki/Goober)
+* <img src="images/textures/item/petrified_egg.png" width="24"/> [Petrified Egg](https://github.com/Peculiar-Room/Species/wiki/Petrified-Egg)
+* <img src="images/renders/block/alphacene_moss.png" width="24"/> [Alphacene Moss](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Moss)
+* <img src="images/renders/block/alphacene_moss_carpet.png" width="24"/> [Alphacene Moss Carpet](https://github.com/Peculiar-Room/Species/wiki/Alphacene_Moss-Carpet)
+* <img src="images/renders/block/alphacene_grass_block.png" width="24"/> [Alphacene Grass Block](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Grass-Block)
+* <img src="images/renders/block/alphacene_grass.png" width="24"/> [Alphacene Grass](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Grass)
+* <img src="images/renders/block/alphacene_tall_grass.png" width="24"/> [Alphacene Tall Grass](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Tall-Grass)
+* <img src="images/renders/block/alphacene_mushroom.png" width="24"/> [Alphacene Mushroom](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Mushroom)
+* <img src="images/renders/block/alphacene_mushroom_block.png" width="24"/> [Alphacene Mushroom Block](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Mushroom-Block)
+* <img src="images/renders/block/alphacene_mushroom_growth.png" width="24"/> [Alphacene Mushroom Growth](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Mushroom-Growth)
 
 ### <img src="images/renders/mob/mammutilation.png" width="48"/> Mammutilation
 
