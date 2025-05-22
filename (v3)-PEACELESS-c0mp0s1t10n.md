@@ -10,7 +10,7 @@ _Quake, Spectre, Hangers, Ghoul, Wicked_
 
 This update was initially disguised as the _Peaceful_ Update - it was revealed to be the _PEACELESS_ Update during Halloween (2024)
 
-The update focuses on adding a variety of new hostile mobs and drops that introduce new weapons, potion effects and tools. (shitty description sorry)
+The update focuses on adding a variety of new hostile mobs and drops that introduce new weapons, potion effects and tools.
 
 ## Additions
 
