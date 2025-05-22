@@ -41,7 +41,11 @@ The update focused on the addition of various prehistoric flora and fauna, along
 * <img src="images/renders/block/alphacene_mushroom_growth.png" width="24"/> [Alphacene Mushroom Growth](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Mushroom-Growth)
 
 ### <img src="images/renders/mob/mammutilation.png" width="48"/> Mammutilation
-
+* <img src="images/custom/spawn_eggs/mammutilation.png" width="24"/> [Mammutilation](https://github.com/Peculiar-Room/Species/wiki/Mammutilation)
+* <img src="images/renders/block/frozen_meat.png" width="24"/> [Frozen Meat](https://github.com/Peculiar-Room/Species/wiki/Frozen-Meat)
+* <img src="images/renders/block/frozen_hair.png" width="24"/> [Frozen Hair](https://github.com/Peculiar-Room/Species/wiki/Frozen-Hair)
+* <img src="images/textures/item/ichor_bottle.png" width="24"/> [Ichor Bottle](https://github.com/Peculiar-Room/Species/wiki/Ichor-Bottle)
+* <img src="images/textures/item/youth_potion.png" width="24"/> [Youth Potion](https://github.com/Peculiar-Room/Species/wiki/Youth-Potion)
 
 ### <img src="images/renders/mob/springling.png" width="48"/> Springling
 
