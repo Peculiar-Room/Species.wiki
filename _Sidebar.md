@@ -2,7 +2,7 @@
 
 ## Mobs
 
-### v1: Release 
+### v1: [[Release|v1:-Release|]]
 - [[Birt|Birt]]
 - [[Deepfish|Deepfish]]
 - [[Limpet|Limpet]]
