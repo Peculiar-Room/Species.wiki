@@ -1,0 +1,58 @@
+<img src="images/second_update.png">
+
+<div align="center">
+
+_Cruncher, Mammutilation, Springling, Treeper, Goober_
+
+</div>
+
+## Theme
+
+This update was the winner of a server-wide vote between three updates: _Mobs That Time Forgot_, _Sands of Desolation_, and _Crafted Creatures_.
+
+The update focused on the addition of various prehistoric flora and fauna, alongside adding a new paleontology-themed expansion to archeology using new digsite structures found in the badlands biome. 
+
+## Additions
+
+### General 
+* [Paleontology Dig Site](https://github.com/Peculiar-Room/Species/wiki/Paleontology-Dig-Site)
+* <img src="images/renders/block/red_suspicious_sand.png" width="24"/> [Red Suspicious Sand](https://github.com/Peculiar-Room/Species/wiki/Red-Suspicious-Sand)
+* <img src="images/textures/item/music_disc_lapidarian.png" width="24"/> "[Lapidarian](https://github.com/Peculiar-Room/Species/wiki/Lapidarian-(Disc))"
+* <img src="images/renders/block/bone_bark.png" width="24"/> [Bone Bark](https://github.com/Peculiar-Room/Species/wiki/Bone-Bark)
+* <img src="images/renders/block/bone_vertebra.png" width="24"/> [Bone Vertebra](https://github.com/Peculiar-Room/Species/wiki/Bone-Vertebra)
+* <img src="images/textures/block/bone_spike_up_tip.png" width="24"/> [Bone Spike](https://github.com/Peculiar-Room/Species/wiki/Bone-Spike)
+
+### <img src="images/renders/mob/cruncher.png" width="48"/> Cruncher
+* <img src="images/custom/spawn_eggs/cruncher.png" width="24"/> [Cruncher](https://github.com/Peculiar-Room/Species/wiki/Cruncher)
+* <img src="images/textures/item/cruncher_egg.png" width="24"/> [Cruncher Egg](https://github.com/Peculiar-Room/Species/wiki/Cruncher-Egg)
+* <img src="images/renders/block/cruncher_pellet.png" width="24"/> [Cruncher Pellet](https://github.com/Peculiar-Room/Species/wiki/Cruncher-Pellet)
+* <img src="images/textures/mob_effect/gut_feeling.png" width="24"/> [Gut Feeling](https://github.com/Peculiar-Room/Species/wiki/Gut-Feeling) (Effect)
+
+### <img src="images/renders/mob/goober.png" width="48"/> Goober
+* <img src="images/custom/spawn_eggs/goober.png" width="24"/> [Goober](https://github.com/Peculiar-Room/Species/wiki/Goober)
+* <img src="images/textures/item/petrified_egg.png" width="24"/> [Petrified Egg](https://github.com/Peculiar-Room/Species/wiki/Petrified-Egg)
+* <img src="images/renders/block/alphacene_moss_block.png" width="24"/> [Alphacene Moss Block](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Moss-Block)
+* <img src="images/renders/block/alphacene_moss_carpet.png" width="24"/> [Alphacene Moss Carpet](https://github.com/Peculiar-Room/Species/wiki/Alphacene_Moss-Carpet)
+* <img src="images/renders/block/alphacene_grass_block.png" width="24"/> [Alphacene Grass Block](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Grass-Block)
+* <img src="images/textures/block/alphacene_grass.png" width="24"/> [Alphacene Grass](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Grass)
+* <img src="images/textures/block/alphacene_tall_grass_top.png" width="24"/> [Alphacene Tall Grass](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Tall-Grass)
+* <img src="images/textures/block/alphacene_mushroom.png" width="24"/> [Alphacene Mushroom](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Mushroom)
+* <img src="images/renders/block/alphacene_mushroom_block.png" width="24"/> [Alphacene Mushroom Block](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Mushroom-Block)
+* <img src="images/renders/block/alphacene_mushroom_growth.png" width="24"/> [Alphacene Mushroom Growth](https://github.com/Peculiar-Room/Species/wiki/Alphacene-Mushroom-Growth)
+
+### <img src="images/renders/mob/mammutilation.png" width="48"/> Mammutilation
+* <img src="images/custom/spawn_eggs/mammutilation.png" width="24"/> [Mammutilation](https://github.com/Peculiar-Room/Species/wiki/Mammutilation)
+* <img src="images/renders/block/frozen_meat.png" width="24"/> [Frozen Meat](https://github.com/Peculiar-Room/Species/wiki/Frozen-Meat)
+* <img src="images/renders/block/frozen_hair.png" width="24"/> [Frozen Hair](https://github.com/Peculiar-Room/Species/wiki/Frozen-Hair)
+* <img src="images/textures/item/ichor_bottle.png" width="24"/> [Ichor Bottle](https://github.com/Peculiar-Room/Species/wiki/Ichor-Bottle)
+* <img src="images/textures/item/youth_potion.png" width="24"/> [Youth Potion](https://github.com/Peculiar-Room/Species/wiki/Youth-Potion)
+
+### <img src="images/renders/mob/springling.png" width="48"/> Springling
+* <img src="images/custom/spawn_eggs/springling.png" width="24"/> [Springling](https://github.com/Peculiar-Room/Species/wiki/Springling)
+* <img src="images/textures/item/springling_egg.png" width="24"/> [Springling Egg](https://github.com/Peculiar-Room/Species/wiki/Springling-Egg)
+
+### <img src="images/renders/mob/treeper.png" width="48"/> Treeper
+* <img src="images/custom/spawn_eggs/treeper.png" width="24"/> [Treeper](https://github.com/Peculiar-Room/Species/wiki/Treeper)
+* <img src="images/textures/item/ancient_pinecone.png" width="24"/> [Ancient Pinecone](https://github.com/Peculiar-Room/Species/wiki/Ancient_Pinecone)
+### <img src="images/renders/mob/trooper_4.png" width="48"/> Trooper
+* <img src="images/custom/spawn_eggs/trooper.png" width="24"/> [Trooper](https://github.com/Peculiar-Room/Species/wiki/Trooper)
