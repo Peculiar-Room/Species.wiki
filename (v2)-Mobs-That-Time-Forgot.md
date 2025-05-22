@@ -17,9 +17,9 @@ The update focused on the addition of various prehistoric mobs, alongside adding
 ### General 
 * [Paleontology Dig Site](https://github.com/Peculiar-Room/Species/wiki/Paleontology-Dig-Site)
 * <img src="images/textures/item/music_disc_lapidarian.png" width="24"/> "[Lapidarian](https://github.com/Peculiar-Room/Species/wiki/Lapidarian-(Disc))"
-* <img src="images/renders/block/bone_bark_dwelling.png" width="24"/> [Bone Bark](https://github.com/Peculiar-Room/Species/wiki/Bone-Bark)
+* <img src="images/renders/block/bone_bark.png" width="24"/> [Bone Bark](https://github.com/Peculiar-Room/Species/wiki/Bone-Bark)
 * <img src="images/renders/block/bone_vertebra.png" width="24"/> [Bone Vertebra](https://github.com/Peculiar-Room/Species/wiki/Bone-Vertebra)
-* <img src="images/textures/block/bone_spike.png" width="24"/> [Bone Spike](https://github.com/Peculiar-Room/Species/wiki/Bone-Spike)
+* <img src="images/textures/block/bone_spike_up_tip.png" width="24"/> [Bone Spike](https://github.com/Peculiar-Room/Species/wiki/Bone-Spike)
 
 ### <img src="images/renders/mob/cruncher.png" width="48"/> Cruncher
 
