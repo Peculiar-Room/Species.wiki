@@ -1,4 +1,4 @@
-(RENDER)
+<img src="images/first_update.png">
 
 ## Theme
 
