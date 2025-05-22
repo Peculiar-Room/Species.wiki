@@ -19,16 +19,20 @@ Initial Release
 * <img src="images/textures/mob_effect/birtd.png" width="16"/> [Birted](https://github.com/Peculiar-Room/Species/wiki/Birted) (Effect)
 * <img src="images/textures/item/music_disc_dial.png" width="16"/> "[dial](https://github.com/Peculiar-Room/Species/wiki/Dial-(Disc))"
 <br>
+
 ### <img src="images/renders/mob/deepfish.png" width="32"/> Deepfish 
 * <img src="images/custom/spawn_eggs/birt.png" width="16"/> [Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish)
 * <img src="images/textures/item/deepfish_bucket.png" width="16"/> [Bucket of Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish_Bucket)
 <br>
+
 ### <img src="images/renders/mob/stackatick.png" width="32"/> Stackatick
 * <img src="images/custom/spawn_eggs/stackatick.png" width="16"/> [Roombug](https://github.com/Peculiar-Room/Species/wiki/Stackatick)
 <br>
+
 ### <img src="images/renders/mob/limpet.png" width="32"/> Limpet
 * <img src="images/custom/spawn_eggs/limpet.png" width="16"/> [Limpet](https://github.com/Peculiar-Room/Species/wiki/Limpet)
 <br>
+
 ### <img src="images/renders/mob/wraptor_stage_0.png" width="32"/> Wraptor 
 * <img src="images/custom/spawn_eggs/wraptor.png" width="16"/> [Wraptor](https://github.com/Peculiar-Room/Species/wiki/Wraptor)
 * [Wraptor Coop](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop)
