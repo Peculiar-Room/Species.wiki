@@ -29,7 +29,7 @@ Initial Release
 ### <img src="images/renders/mob/limpet.png" width="32"/> Limpet
 * <img src="images/custom/spawn_eggs/limpet.png" width="16"/> [Limpet](https://github.com/Peculiar-Room/Species/wiki/Limpet)
 
-### <img src="images/renders/mob/wraptor.png" width="32"/> Wraptor 
+### <img src="images/renders/mob/wraptor_0.png" width="32"/> Wraptor 
 * <img src="images/custom/spawn_eggs/wraptor.png" width="16"/> [Wraptor](https://github.com/Peculiar-Room/Species/wiki/Wraptor)
 * [Wraptor Coop](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop)
 * <img src="images/textures/item/wraptor_egg.png" width="16"/> [Wraptor Egg](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Egg)
