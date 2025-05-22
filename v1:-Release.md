@@ -7,10 +7,11 @@ _Wraptor, Birt, Limpet, Stackatick, Deepfish_
 </div>
 
 ## Theme
+Initial Release 
 
 ## Additions
 
-### Birt - mysterious bird etc etc 
+### Birt
 * <img src="images/custom/spawn_eggs/birt.png" width="16"/> [Birt](https://github.com/Peculiar-Room/Species/wiki/Birt)
 * [Birted Birch](https://github.com/Peculiar-Room/Species/wiki/Birted-Birch)
 * <img src="images/renders/block/birt_dwelling.png" width="16"/> [Birt Dwelling](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling)
@@ -18,17 +19,17 @@ _Wraptor, Birt, Limpet, Stackatick, Deepfish_
 * <img src="images/textures/mob_effect/birtd.png" width="16"/> [Birted](https://github.com/Peculiar-Room/Species/wiki/Birted) (Effect)
 * <img src="images/textures/item/music_disc_dial.png" width="16"/> "[dial](https://github.com/Peculiar-Room/Species/wiki/Dial-(Disc))"
 
-### Deepfish - mysterious fish etc etc 
+### Deepfish 
 * <img src="images/custom/spawn_eggs/birt.png" width="16"/> [Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish)
 * <img src="images/textures/item/deepfish_bucket.png" width="16"/> [Bucket of Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish_Bucket)
 
-### Stackatick - bug with a big ass 
+### Stackatick
 * <img src="images/custom/spawn_eggs/stackatick.png" width="16"/> [Roombug](https://github.com/Peculiar-Room/Species/wiki/Stackatick)
 
-### Limpet - snail with a small ass 
+### Limpet
 * <img src="images/custom/spawn_eggs/limpet.png" width="16"/> [Limpet](https://github.com/Peculiar-Room/Species/wiki/Limpet)
 
-### Wraptor - asshole 
+### Wraptor 
 * <img src="images/custom/spawn_eggs/wraptor.png" width="16"/> [Wraptor](https://github.com/Peculiar-Room/Species/wiki/Wraptor)
 * [Wraptor Coop](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop)
 * <img src="images/textures/item/wraptor_egg.png" width="16"/> [Wraptor Egg](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Egg)
