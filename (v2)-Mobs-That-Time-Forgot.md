@@ -48,5 +48,11 @@ The update focused on the addition of various prehistoric flora and fauna, along
 * <img src="images/textures/item/youth_potion.png" width="24"/> [Youth Potion](https://github.com/Peculiar-Room/Species/wiki/Youth-Potion)
 
 ### <img src="images/renders/mob/springling.png" width="48"/> Springling
+* <img src="images/custom/spawn_eggs/springling.png" width="24"/> [Springling](https://github.com/Peculiar-Room/Species/wiki/Springling)
+* <img src="images/textures/item/springling_egg.png" width="24"/> [Springling Egg](https://github.com/Peculiar-Room/Species/wiki/Springling-Egg)
 
 ### <img src="images/renders/mob/treeper.png" width="48"/> Treeper
+* <img src="images/custom/spawn_eggs/treeper.png" width="24"/> [Treeper](https://github.com/Peculiar-Room/Species/wiki/Treeper)
+* <img src="images/textures/item/ancient_pinecone.png" width="24"/> [Ancient Pinecone](https://github.com/Peculiar-Room/Species/wiki/Ancient_Pinecone)
+### <img src="images/renders/mob/trooper.png" width="48"/>Trooper
+* <img src="images/custom/spawn_eggs/trooper.png" width="24"/> [Trooper](https://github.com/Peculiar-Room/Species/wiki/Trooper)
