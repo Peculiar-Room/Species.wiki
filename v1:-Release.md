@@ -5,7 +5,7 @@
 ## Additions
 
 ### Birt
-* Birt
+* [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Birt](birt)
 * Birted Birch
 * Birt Dwelling
 * Birt Egg
