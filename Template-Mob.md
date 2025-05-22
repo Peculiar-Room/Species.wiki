@@ -2,11 +2,11 @@
 
 | <img src="images/renders/mob/birt.png" width="512"/> | 
 | :--------: |
-| [<img src="images/custom/spawn_eggs/birt.png" width="64"/>](## 'Placeholder Spawn Egg') |
+| [<img src="images/custom/spawn_eggs/birt.png" width="64"/>](## 'Birt Spawn Egg') |
 
 | Attribute    | Value |
 | --------: | :------- |
-| **Health points** | `3` &nbsp;<img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_half.png" width="16"/> |
+| **Health points** | `3` &nbsp;( <img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_half.png" width="16"/> ) |
 | **Behavior** | Passive/Hostile |
 | **Mob ID** | `species:birt` |
 
