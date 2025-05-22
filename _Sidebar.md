@@ -9,7 +9,7 @@
 - [[Stackatick|Stackatick]]
 - [[Wraptor|Wraptor]]
 
-### v2: Mobs That Time Forgot
+### v2: [[Mobs That Time Forgot|v2:-Mobs-That-Time-Forgot]]
 - [[Cruncher|Cruncher]]
 - [[Goober|Goober]]
 - [[Mammutilation|Mammutilation]]
