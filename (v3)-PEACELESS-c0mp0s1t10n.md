@@ -1,8 +1,8 @@
-<img src="images/second_update.png">
+<img src="images/third_update.png">
 
 <div align="center">
 
-_Cruncher, Mammutilation, Springling, Treeper, Goober_
+_Quake, Spectre, Hangers, Ghoul, Wicked_
 
 </div>
 
