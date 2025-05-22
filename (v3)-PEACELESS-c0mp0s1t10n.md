@@ -8,15 +8,13 @@ _Quake, Spectre, Hangers, Ghoul, Wicked_
 
 ## Theme
 
-This update was the winner of a server-wide vote between three updates: _Mobs That Time Forgot_, _Sands of Desolation_, and _Crafted Creatures_.
+This update was initially disguised as the _Peaceful_ Update - It was revealed to be the _PEACELESS_ Update on Halloween (2024)
 
-The update focused on the addition of various prehistoric flora and fauna, alongside adding a new paleontology-themed expansion to archeology using new digsite structures found in the badlands biome. 
+The update focuses on adding a variety of new hostile mobs and drops that introduce new weapons, potion effects and tools. (shitty description sorry)
 
 ## Additions
 
 ### General 
-
-### <img src="images/renders/mob/bewereager.png" width="48"/> Bewereager
 
 ### <img src="images/renders/mob/ghoul.png" width="48"/> Ghoul
 
