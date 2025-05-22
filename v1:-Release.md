@@ -23,7 +23,7 @@ _Wraptor, Birt, Limpet, Roombug, Deepfish_
 * <img src="images/textures/item/deepfish_bucket.png" width="16"/> [Bucket of Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish_Bucket)
 
 ### Roombug
-* Roombug
+* <img src="images/custom/spawn_eggs/roombug.png" width="16"/> [Roombug](https://github.com/Peculiar-Room/Species/wiki/Roombug)
 
 ### Limpet
 * Limpet
