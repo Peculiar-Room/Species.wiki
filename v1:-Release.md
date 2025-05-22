@@ -5,11 +5,12 @@
 ## Additions
 
 ### Birt
-* [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Birt](https://github.com/Peculiar-Room/Species/wiki/Birt)
-* Birted Birch
-* Birt Dwelling
-* Birt Egg
-* "dial"
+* <img src="images/custom/spawn_eggs/birt.png" width="16"/> [Birt](https://github.com/Peculiar-Room/Species/wiki/Birt)
+* [Birted Birch](https://github.com/Peculiar-Room/Species/wiki/Birted-Birch)
+* <img src="images/renders/block/birt_dwelling.png" width="16"/> [Birt Dwelling](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling)
+* <img src="images/textures/item/birt_egg.png" width="16"/> [Birt Egg](https://github.com/Peculiar-Room/Species/wiki/Birt-Egg)
+* <img src="images/textures/mob_effect/birted.png" width="16"/> [Birted (Effect)](https://github.com/Peculiar-Room/Species/wiki/Birted)
+* <img src="images/textures/item/dial.png" width="16"/> "[dial](https://github.com/Peculiar-Room/Species/wiki/Disc-Dial)"
 
 ### Deepfish
 * Deepfish
