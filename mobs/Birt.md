@@ -6,7 +6,7 @@
 
 | Attribute    | Value |
 | --------: | :------- |
-| **Health points** | `10` &nbsp;( <img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/> |
+| **Health points** | `10` &nbsp;( <img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/> ) |
 | **Behavior** | Neutral |
 | **Mob ID** | `species:birt` |
 
