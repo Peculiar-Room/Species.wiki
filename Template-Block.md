@@ -6,7 +6,7 @@
 
 | Attribute    | Value |
 | :-------- | :------- |
-| Mob | [<img src="images/custom/mob_heads/placeholder.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) |
+| Mob | [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) |
 | Stackable | Yes/No (`64`) |
 | Tool | [<img src="images/custom/tool_pickaxe.png" width="32"/>](https://minecraft.wiki/w/Pickaxe)  | 
 | Block ID | `species:placeholder` |
