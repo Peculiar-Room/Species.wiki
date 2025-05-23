@@ -2,7 +2,6 @@
 
 | <img src="images/renders/block/birt_dwelling.png" width="256"/> |
 | :--------: |
-| [<img src="images/renders/block/birt_dwelling.png" width="64"/>](## "Birt Dwelling") |
 
 | Attribute    | Value |
 | :-------- | :------- |
