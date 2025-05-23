@@ -5,7 +5,7 @@
 
 | Attribute    | Value |
 | :-------- | :------- |
-| Mob | [<img src="images/custom/mob_heads/placeholder.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) |
+| Mob | [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) |
 | Sources | See [Causes](https://github.com/Peculiar-Room/Species/wiki/Template-Effect#causes) |
 | Effect ID | `species:placeholder` |
 
