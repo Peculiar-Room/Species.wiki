@@ -26,7 +26,7 @@ Upon successful [breeding](https://minecraft.wiki/w/Breeding), `x`–`y` experie
 | :--------: | :------- | :------- | :------- | :------- | :------- |
 | [<img src="images/custom/potion_base.png" width="16"/> Item](https://minecraft.wiki/w/Potion) | `x`% | `x`-`y` | `x`-`y` | `x`-`y` | `x`-`y` |
 
-- `x`-`y` experience points when killed by a player or tamed animal.
+- `x`-`y` experience points when killed by a player or tamed animal. Like other baby animals, killing a baby [plaechodler] yields no experience.
 
 ### Custom
 
