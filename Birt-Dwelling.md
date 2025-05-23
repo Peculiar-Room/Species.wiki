@@ -6,7 +6,7 @@
 | Attribute    | Value |
 | :-------- | :------- |
 | Mob | [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Birt](https://github.com/Peculiar-Room/Species/wiki/Birt) |
-| Stackable | Yes (`64`) without birts inside / No with birt(s) inside |
+| Stackable | Yes (`64`) without birt(s) inside / No with birt(s) inside |
 | Tool | [<img src="images/custom/tool_axe.png" width="32"/>](https://minecraft.wiki/w/Axe)  | 
 | Block ID | `species:birt_dwelling` |
 
