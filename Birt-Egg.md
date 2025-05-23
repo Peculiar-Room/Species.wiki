@@ -6,7 +6,7 @@
 
 | Attribute    | Value |
 | :-------- | :------- |
-| Mob | [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Caterpillar](https://github.com/Peculiar-Room/Species/wiki/Birt) |
+| Mob | [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Birt](https://github.com/Peculiar-Room/Species/wiki/Birt) |
 | Rarity | Common |
 | Stackable | Yes (`16`) |
 | Item ID | `species:birt_egg` |
