@@ -43,9 +43,9 @@ Sounds that are considered as loud sounds are explosions, playing goat horns, pl
 ## 
 <div align="center">
 
-|                                                               Related Features                                                               | 
-|:--------------------------------------------------------------------------------------------------------------------------------------------:|
-| [[Birt Dwelling](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling)](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling) |
+|                                                       Related Features                                                       | 
+|:----------------------------------------------------------------------------------------------------------------------------:|
+| [![Birt Dwelling](images/game/renders/block/birt_dwelling.png)](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling) |
 
 
 </div>
