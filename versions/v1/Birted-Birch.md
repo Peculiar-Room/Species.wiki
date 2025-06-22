@@ -6,7 +6,7 @@ Birted birches are unique birch trees that can spawn in any biome tagged `#birt_
 
 ## Related Mob
 
-| [![Birt](images/game/renders/mob/birt.png)](https://github.com/Peculiar-Room/Species/wiki/Birt) |
-|:-----------------------------------------------------------------------------------------------:|
+| [<img src="images/game/renders/mob/birt.png" alt="Birt" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Birt) |
+|:--------------------------------------------------------------------------------------------------------------------------:|
 
 </div>

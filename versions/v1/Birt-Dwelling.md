@@ -35,7 +35,7 @@ A single birt egg will be spawned every-day within a birt dwelling, per birt  in
 
 ## Related Mob
 
-| [![Birt](images/game/renders/mob/birt.png)](https://github.com/Peculiar-Room/Species/wiki/Birt) |
-|:-----------------------------------------------------------------------------------------------:|
+| [<img src="images/game/renders/mob/birt.png" alt="Birt" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Birt) |
+|:--------------------------------------------------------------------------------------------------------------------------:|
 
 </div>

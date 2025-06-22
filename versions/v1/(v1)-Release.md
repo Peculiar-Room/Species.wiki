@@ -18,7 +18,7 @@ Initial release of the mod, including 5 brand-new mobs that influence gameplay i
 * <img src="images/game/textures/mob_effect/birtd.png" width="24"/> [Birted](https://github.com/Peculiar-Room/Species/wiki/Birted) (Effect)
 * <img src="images/game/textures/item/music_disc_dial.png" width="24"/> "[Music Disc Dial](https://github.com/Peculiar-Room/Species/wiki/Music-Disc-Dial)"
 * [Birted Birch](https://github.com/Peculiar-Room/Species/wiki/Birted-Birch)
-* 
+
 ### <img src="images/game/renders/mob/deepfish.png" width="48"/> Deepfish 
 * <img src="images/game/custom/spawn_eggs/birt.png" width="24"/> [Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish)
 * <img src="images/game/textures/item/deepfish_bucket.png" width="24"/> [Bucket of Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish_Bucket)
