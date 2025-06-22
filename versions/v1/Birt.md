@@ -24,13 +24,13 @@ Naturally generated [birt dwellings](https://github.com/Peculiar-Room/Species/wi
 ## Behavior
 Birts hover a few blocks off the ground, and they often land on the ground. Despite having babies, birts cannot be bred - the only way to spawn a baby birt is by throwing a [birt egg](https://github.com/Peculiar-Room/Species/wiki/birt-egg).
 
-Birts have a unique way of communicating - when two birts are near each other, their antennae and eyes may vibrate and flash, alongside their entire bodies. After a few seconds of flashing, the birt will send a signal to the other birt in the interaction. This behavior has no affect on the player. 
+Birts have a unique way of communicating - when two birts are near each other, their antennae may rotate, and flash alongside their entire bodies. After a few seconds of flashing, the birt will send a signal to the other birt in the interaction. This behavior has no effect on the player. 
 
 ### Housing
 
 Birts can enter and leave birt dwellings. Up to `3` birts can fit in a dwelling. Birts return to their nests at day, and only leave at night. Birts will attempt to come back to their dwellings when they are more than `22` blocks away, however they are able to venture further in order to pursue a target.
 
-Every morning, a birt egg is spawned per birt in a nest. These eggs can be harvested by right clicking the dwelling. 
+Every morning, a birt egg is spawned per birt in a nest. These eggs can be harvested by right-clicking the dwelling. 
 
 ### Attacking
 Birts will attack any players that destroy birt dwellings that they are inside or nearby. They will also attack any players that harvest eggs from their birt dwellings.

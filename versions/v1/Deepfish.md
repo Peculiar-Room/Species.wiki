@@ -33,6 +33,9 @@ Deepfish can be collected using a bucket. Deepfish placed down from a bucket wil
 
 Deepfish will suffocate and die outside of water. 
 
+## Despawning
+Deepfish can despawn at a range of 40 blocks or more from the player, and instantly despawn more than 64 blocks away, except when spawned using a bucket of deepfish.
+
 ## Advancements
 | Icon   | Advancement | In-game description |
 | :--------: | ------- | ------- |
