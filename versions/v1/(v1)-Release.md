@@ -18,8 +18,8 @@ Initial release of the mod, including 5 brand-new mobs that influence gameplay i
 
 ### Deepfish 
 
-| [<img src="images/game/renders/mob/deepfish.png" alt="Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish) | [<img src="images/game/upscaled_textures/item/deepfish_bucket.png" alt="Deepfish Bucket" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish-Bucket) |
-|----------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| [<img src="images/game/renders/mob/deepfish.png" alt="Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish) | [<img src="images/game/upscaled_textures/item/deepfish_bucket.png" alt="Bucket Of Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Bucket-Of-Deepfish) |
+|----------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 
 ### Stackatick/Roombug
 * <img src="images/game/custom/spawn_eggs/stackatick.png" width="24"/> [Stackatick/Roombug](https://github.com/Peculiar-Room/Species/wiki/Stackatick)
