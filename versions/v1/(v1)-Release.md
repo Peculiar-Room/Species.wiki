@@ -1,6 +1,6 @@
 <table align="center">
   <tr>
-    <td align="center"><img src="images/updates/first_update.png" alt="Update" width="300"/></td>
+    <td align="center"><img src="images/updates/first_update.png" alt="Update"/></td>
   </tr>
   <tr>
     <td align="center"><em>Wraptor, Birt, Limpet, Stackatick, Deepfish</em></td>
