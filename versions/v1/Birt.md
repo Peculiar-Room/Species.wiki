@@ -1,12 +1,12 @@
 <div align="center">
 
-| <img src="images/renders/mob/birt.png" width="512"/> | 
-| :--------: |
-| [<img src="images/custom/spawn_eggs/birt.png" width="64"/>](## 'Birt Spawn Egg') |
+|                 <img src="images/game/renders/mob/birt.png" width="512"/>                  | 
+|:-------------------------------------------------------------------------------------:|
+| [<img src="images/game/custom/spawn_eggs/birt.png" width="64"/>](## 'Birt Spawn Egg') |
 
 | Attribute    | Value |
 | --------: | :------- |
-| **Health points** | `10` &nbsp;( <img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/><img src="images/custom/heart_full.png" width="16"/> ) |
+| **Health points** | `10` &nbsp;( <img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/> ) |
 | **Behavior** | Neutral |
 | **Mob ID** | `species:birt` |
 
@@ -50,7 +50,7 @@ Birted birches are unique birch trees that can spawn in any biome tagged `#birt_
 
 <div align="center">
 
-![image](https://github.com/user-attachments/assets/5e98602d-70f4-4136-9d75-b0d892b74c8c)
+![birted_birch](images/game/renders/generation/birted_birch.png)
 
 </div>
 
@@ -58,15 +58,15 @@ Birted birches are unique birch trees that can spawn in any biome tagged `#birt_
 
 <div align="center">
 
-| ![birt_dwelling](https://github.com/user-attachments/assets/c5f768b2-9afc-4f6d-a947-75a708a1c338) |
-| :--------: |
-| ![image](https://github.com/user-attachments/assets/b8b0106f-8e5b-4cf2-b64f-c2fbbaf06263) |
+|                        ![birt_dwelling](images/game/renders/block/birt_dwelling.gif)                        |
+|:-----------------------------------------------------------------------------------------------------------:|
+| ![birt_dwelling_inventory](https://github.com/user-attachments/assets/b8b0106f-8e5b-4cf2-b64f-c2fbbaf06263) |
 
-| Attribute    | Value |
-| :-------- | :------- |
+| Attribute    | Value                                                       |
+| :-------- |:------------------------------------------------------------|
 | Stackable | Yes (64) without birts inside <br /> No with birt(s) inside |
-| Tool | ![image](https://minecraft.wiki/images/SlotSprite_Axe_Required.png?051ff) |
-| Block ID | `species:birt_dwelling` |
+| Tool | ![axe](images/game/custom/tool_axe.png)                     |
+| Block ID | `species:birt_dwelling`                                     |
 
 </div>
 
@@ -75,7 +75,7 @@ Birt dwellings can spawn on birted birches. Naturally generated birt dwellings c
 Birt dwellings can also be crafted with birt eggs and a birch log. 
 | Ingredients    | Crafting recipe |
 | :-------- | :-------: |
-| Birt Eggs <br /> + Birch Log | ![image](https://github.com/user-attachments/assets/478a6197-6d6d-4e70-9970-d757629c868f) |
+| Birt Eggs <br /> + Birch Log | ![crafting](images/game/recipe/birt_dwelling.png) |
 
 Up to `3` birts can fit in a dwelling. If a birt dwelling is broken with a tool not enchanted with silk touch, it drops itself and any birts inside emerge angry at the player. Nearby birts will also become angry and attack. If a silk touch tool is used, the birt dwelling drops itself and any birts inside remain inside, and any birts nearby do not become angry.
 
@@ -84,9 +84,9 @@ A single birt egg will be spawned every-day within a birt dwelling, per birt  in
 ### Birt Egg
 <div align="center">
 
-| ![image](https://github.com/user-attachments/assets/58026e43-a623-4dd9-a148-dbd8c51722c9) | 
-| :--------: |
-| ![image](https://github.com/user-attachments/assets/9a463e81-0e27-4fe8-9897-2253174f8d28) |
+|                      ![birt_egg](images/game/upscaled_textures/item/birt_egg.png)                      | 
+|:------------------------------------------------------------------------------------------------------:|
+| ![birt_egg_inventory](https://github.com/user-attachments/assets/9a463e81-0e27-4fe8-9897-2253174f8d28) |
 
 | Attribute    | Value |
 | :-------- | :------- |
@@ -112,9 +112,9 @@ A mob or player hit by a birt egg without the birted effect already applied will
 ### dial
 <div align="center">
 
-| ![image](https://github.com/user-attachments/assets/2f1cf896-b147-4bb7-b40f-93ff734d0975) | 
-| :--------: |
-| ![image](https://github.com/user-attachments/assets/ffd78f2c-0ae1-408e-9ca3-1624334a1a56) |
+|                  ![dial](images/game/upscaled_textures/item/music_disc_dial.png)                   | 
+|:--------------------------------------------------------------------------------------------------:|
+| ![dial_inventory](https://github.com/user-attachments/assets/ffd78f2c-0ae1-408e-9ca3-1624334a1a56) |
 
 | Attribute    | Value |
 | :-------- | :------- |
