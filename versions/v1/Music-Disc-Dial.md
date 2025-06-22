@@ -1,9 +1,8 @@
 ### dial
 <div align="center">
 
-| ![dial](images/game/upscaled_textures/item/music_disc_dial.png) | 
-|:---------------------------------------------------------------:|
-|         ![dial_inventory](images/game/display/dial.png)         |
+|                  ![dial](images/game/upscaled_textures/item/music_disc_dial.png)                   | 
+|:--------------------------------------------------------------------------------------------------:|
 
 | Attribute    | Value |
 | :-------- | :------- |

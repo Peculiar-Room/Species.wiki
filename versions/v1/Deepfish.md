@@ -1,8 +1,8 @@
 <div align="center">
 
-| ![**Deepfish**](https://github.com/user-attachments/assets/c0941e09-9a31-4199-a089-c531ad621308) | 
-| :--------: |
-|![image](https://github.com/user-attachments/assets/a9aef079-6755-4276-a27b-e51e466efaad) |
+| ![**Deepfish**](images/game/renders/mob/deepfish.png) | 
+|:-----------------------------------------------------:|
+| ![image](images/game/custom/spawn_eggs/deepfish.png)  |
 
 | Attribute    | Value |
 | --------: | :------- |
