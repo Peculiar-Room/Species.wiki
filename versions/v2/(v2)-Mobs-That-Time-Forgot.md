@@ -1,10 +1,14 @@
-<img src="images/second_update.png">
-
-<div align="center">
-
-_Cruncher, Mammutilation, Springling, Treeper, Goober_
-
-</div>
+<table align="center">
+  <tr>
+    <td align="center"><img src="images/updates/second_update.png" alt="Update"/></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Cruncher, Mammutilation, Springling, Treeper, Goober</em></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/game/upscaled_textures/item/advancements/v2.png" alt="Icon" width="100"/></td>
+  </tr>
+</table>
 
 ## Theme
 
