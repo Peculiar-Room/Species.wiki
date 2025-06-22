@@ -42,7 +42,7 @@ Deepfish will suffocate and die outside of water.
 
 ## Related Features
 
-| [<img src="images/game/upscaled_textures/ite/deepfish_bucket.png" alt="Deepfish Bucket" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish-Bucket) |
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| [<img src="images/game/upscaled_textures/item/deepfish_bucket.png" alt="Deepfish Bucket" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish-Bucket) |
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 
 </div>

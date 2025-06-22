@@ -1,12 +1,12 @@
 
 <div align="center">
 
-| <img src="images/upscaled_textures/item/deepfish_bucket.png" width="256"/> |
-|:---------------------------------------------------------------------------|
+| <img src="images/game/upscaled_textures/item/deepfish_bucket.png" width="256"/> |
+|:--------------------------------------------------------------------------------|
 
 | Attribute    | Value                                                                                                                            |
 | :-------- |:---------------------------------------------------------------------------------------------------------------------------------|
-| Mob | [<img src="images/custom/spawn_eggs/deepfish.png" width="16"/> Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish) |
+| Mob | [<img src="images/game/custom/spawn_eggs/deepfish.png" width="16"/> Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish) |
 | Rarity | Common                                                                                                                           |
 | Stackable | No                                                                                                                               |
 | Item ID | `species:deepfish_bucket`                                                                                                        |
