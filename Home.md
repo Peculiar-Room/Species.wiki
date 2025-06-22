@@ -42,15 +42,15 @@ Additionally, each update adds a new music disc - made by a guest musician. Chec
 <br>
 <div align="center">
 
-| Update | Guest Musician   | Social | Track |
-| :------- | :------- | :------- | :------- |
-| v1 | bunten | [bluesky](https://bsky.app/profile/bunten.bsky.social) | ![image](https://github.com/user-attachments/assets/7049131a-55c7-4e4c-9c2d-c68646d28f49) dial |
-| v2 | Exclaim! | [YouTube](https://www.youtube.com/@ExclaimInc) | ![image](https://github.com/user-attachments/assets/4099600b-747d-40e6-bb33-01c39424bf2f) Lapidarian |
-| v3 | ??? | ??? | ??? |
+| Update | Guest Musician   | Social | Track                                                               | Links                                                                                                                                                                                                     |
+| :------- | :------- | :------- |:--------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| v1 | bunten | [bluesky](https://bsky.app/profile/bunten.bsky.social) | ![image](images/textures/item/music_disc_dial.png) dial             | [Youtube](https://www.youtube.com/watch?v=DsO5ozCmKtU&list=RDDsO5ozCmKtU&start_radio=1) - [Soundcloud](https://soundcloud.com/lunarbunten/dial) - [Bandcamp](https://lunarbunten.bandcamp.com/track/dial) |
+| v2 | Exclaim! | [YouTube](https://www.youtube.com/@ExclaimInc) | ![image](images/textures/item/music_disc_lapidarian.png) Lapidarian | [Youtube](https://www.youtube.com/watch?v=wwGdVb-goRE&list=PLEd0SRSGI4YZNN0DqAPesPPwLdSmGYRZF&index=2)                                                                                                                                                                                               |
+| v3 | ??? | ??? | ???                                                                 |                                                                                                                                                                                                           |
 
 </div>
 
 <br>
 
 ![first_update](images/first_update.png)
-![image](https://github.com/user-attachments/assets/3704e467-599c-4c7d-ab23-010de26e0316)
+![image](images/second_update.png)
