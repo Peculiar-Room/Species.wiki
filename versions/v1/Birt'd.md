@@ -24,9 +24,9 @@ A mob or player hit by a birt egg without the Birt'd effect already applied will
 
 <div align="center">
 
-## Related Features
+## Related Mob
 
-| [<img src="images/game/renders/mob/birt.png" alt="Birt" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Birt) |   |
-|:--------------------------------------------------------------------------------------------------------------------------:|---|
+| [<img src="images/game/renders/mob/birt.png" alt="Birt" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Birt) |
+|:--------------------------------------------------------------------------------------------------------------------------:|
 
 </div>

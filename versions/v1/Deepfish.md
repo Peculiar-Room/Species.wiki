@@ -37,3 +37,12 @@ Deepfish will suffocate and die outside of water.
 | Icon   | Advancement | In-game description |
 | :--------: | ------- | ------- |
 | ![image](https://github.com/user-attachments/assets/18365667-3eba-4032-b274-b41a6e6659d9) | Song of the deep | Catch a Deepfish in a bucket |
+
+<div align="center">
+
+## Related Features
+
+| [<img src="images/game/upscaled_textures/ite/deepfish_bucket.png" alt="Deepfish Bucket" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish-Bucket) |
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+
+</div>
