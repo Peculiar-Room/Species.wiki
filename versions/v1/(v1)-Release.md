@@ -1,10 +1,9 @@
-
 <div align="center">
 
 | <img src="images/updates/first_update.png">                                                |
 |--------------------------------------------------------------------------------------------|
 | _Wraptor, Birt, Limpet, Stackatick, Deepfish_                                              |
-| <img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Icon" width="200"/> |
+| <img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Icon" width="100"/> |
 
 
 </div>
