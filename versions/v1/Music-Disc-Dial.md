@@ -19,9 +19,9 @@ The disc 'dial' can be crafted using disc 5 fragments and a birt egg.
 | :-------- |:-------------------------------------:|
 | Birt Egg <br /> + Disc Fragments | ![image](images/game/recipe/dial.png) |
 
-## Related Mob
+## Related Features
 
-| [<img src="images/game/renders/mob/birt.png" alt="Birt" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Birt) |
-|:--------------------------------------------------------------------------------------------------------------------------:|
+| [<img src="images/game/renders/mob/birt.png" alt="Birt" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Birt)  | [<img src="images/game/renders/block/birt_dwelling.png" alt="Birt Dwelling" width="100" />](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling) | [<img src="images/game/upscaled_textures/item/birt_egg.png" alt="Birt Egg" width="100" />](https://github.com/Peculiar-Room/Species/wiki/Birt-Egg) | [<img src="images/game/renders/generation/birted_birch.png" alt="Birted Birch" width="100" />](https://github.com/Peculiar-Room/Species/wiki/Birted-Birch) | [<img src="images/game/upscaled_textures/mob_effect/birtd.png" alt="Birt'd" width="100" />](https://github.com/Peculiar-Room/Species/wiki/Birt'd) |
+|---|:--------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------:|
 
 </div>

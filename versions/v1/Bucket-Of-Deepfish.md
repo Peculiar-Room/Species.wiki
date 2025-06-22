@@ -39,9 +39,9 @@ If a bucket of deepfish is inside a [dispenser](https://minecraft.wiki/w/Dispens
 
 <div align="center">
 
-## Related Mob
+## Related Features
 
-| [<img src="images/game/renders/mob/deepfish.png" alt="Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish) |
-|:--------------------------------------------------------------------------------------------------------------------------------------:|
+| [<img src="images/game/renders/mob/deepfish.png" alt="Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish) | [<img src="images/game/upscaled_textures/item/deepfish_bucket.png" alt="Bucket Of Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Bucket-Of-Deepfish) |
+|----------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 
 </div> Title | Description |
