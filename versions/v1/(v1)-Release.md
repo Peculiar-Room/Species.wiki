@@ -13,6 +13,8 @@ Initial release of the mod, including 5 brand-new mobs that influence gameplay i
 
 ## Additions
 
+<div align="center">
+
 ### Birt
 
 | [<img src="images/game/renders/mob/birt.png" alt="Birt" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Birt)  | [<img src="images/game/renders/block/birt_dwelling.png" alt="Birt Dwelling" width="100" />](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling) | [<img src="images/game/upscaled_textures/item/birt_egg.png" alt="Birt Egg" width="100" />](https://github.com/Peculiar-Room/Species/wiki/Birt-Egg) | [<img src="images/game/upscaled_textures/item/music_disc_dial.png" alt="Dial" width="100" />](https://github.com/Peculiar-Room/Species/wiki/Music-Disc-Dial) | [<img src="images/game/renders/generation/birted_birch.png" alt="Birted Birch" width="100" />](https://github.com/Peculiar-Room/Species/wiki/Birted-Birch) | [<img src="images/game/upscaled_textures/mob_effect/birtd.png" alt="Birt'd" width="100" />](https://github.com/Peculiar-Room/Species/wiki/Birt'd) |
@@ -32,3 +34,5 @@ Initial release of the mod, including 5 brand-new mobs that influence gameplay i
 ### Wraptor 
 | [<img src="images/game/renders/mob/wraptor_stage_0.png" alt="Wraptor" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor) | [<img src="images/game/upscaled_textures/item/wraptor_egg.png" alt="Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Egg) | [<img src="images/game/upscaled_textures/item/cracked_wraptor_egg.png" alt="Cracked Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Cracked-Wraptor-Egg) | [<img src="images/game/renders/generation/wraptor_coop.png" alt="Wraptor Coop" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop) |
 |---------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------:|
+
+</div>
