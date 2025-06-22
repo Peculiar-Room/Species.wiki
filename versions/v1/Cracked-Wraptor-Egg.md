@@ -4,13 +4,13 @@
 | ![image](https://github.com/user-attachments/assets/73a6d842-2d8f-4bca-b1da-5bafa629993a) |
 | :--------: |
 
-| Attribute          | Value |
-|:-------------------| :------- |
-|       **Version** | [<img src="images/game/textures/item/advancements/v1.png" alt="Update One" width="100" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                                                                                                                     |
-| **Stackable**      | Yes (64) |
+| Attribute          | Value                                                                                                                                                                                                                                                                                                                                                                    |
+|:-------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|       **Version** | [<img src="images/game/textures/item/advancements/v1.png" alt="Update One" width="24" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                                                                                                                                                                                |
+| **Stackable**      | Yes (64)                                                                                                                                                                                                                                                                                                                                                                 |
 | **Restores**       | 7 (![image](https://github.com/user-attachments/assets/a83c0194-f255-4296-a097-4d6c76c78d71)![image](https://github.com/user-attachments/assets/d68e39b2-bbe2-406c-b929-0f5928872f94)![image](https://github.com/user-attachments/assets/d68e39b2-bbe2-406c-b929-0f5928872f94)![image](https://github.com/user-attachments/assets/d68e39b2-bbe2-406c-b929-0f5928872f94)) |
-| **Status effects** | ![image](https://github.com/user-attachments/assets/f0de282c-1d37-45d6-806b-af7032c2bc4b) Wither Resistance (1:30) |
-| **Item ID**        | `species:cracked_wraptor_egg` |
+| **Status effects** | ![image](https://github.com/user-attachments/assets/f0de282c-1d37-45d6-806b-af7032c2bc4b) Wither Resistance (1:30)                                                                                                                                                                                                                                                       |
+| **Item ID**        | `species:cracked_wraptor_egg`                                                                                                                                                                                                                                                                                                                                            |
 
 </div>
 

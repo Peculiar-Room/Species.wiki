@@ -5,12 +5,12 @@
 |                        ![birt_dwelling](images/game/renders/block/birt_dwelling.gif)                        |
 |:-----------------------------------------------------------------------------------------------------------:|
 
-| Attribute        | Value                                                       |
-|:-----------------|:------------------------------------------------------------|
-|   **Version**    | [<img src="images/game/textures/item/advancements/v1.png" alt="Update One" width="100" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                                                                                                                     |
-| **Stackable**    | Yes (64) without birts inside <br /> No with birt(s) inside |
-| **Tool**         | ![axe](images/game/custom/tool_axe.png)                     |
-| **Block ID**     | `species:birt_dwelling`                                     |
+| Attribute        | Value                                                                                                                                                     |
+|:-----------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
+|   **Version**    | [<img src="images/game/textures/item/advancements/v1.png" alt="Update One" width="24" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release) |
+| **Stackable**    | Yes (64) without birts inside <br /> No with birt(s) inside                                                                                               |
+| **Tool**         | ![axe](images/game/custom/tool_axe.png)                                                                                                                   |
+| **Block ID**     | `species:birt_dwelling`                                                                                                                                   |
 
 </div>
 

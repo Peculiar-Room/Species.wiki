@@ -3,11 +3,11 @@
 |                      ![birt_egg](images/game/upscaled_textures/item/birt_egg.png)                      | 
 |:------------------------------------------------------------------------------------------------------:|
 
-| Attribute     | Value |
-|:--------------| :------- |
-|       **Version** | [<img src="images/game/textures/item/advancements/v1.png" alt="Update One" width="100" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                                                                                                                     |
-| **Stackable** | Yes (16) |
-| **Item ID**   | `species:birt_egg` |
+| Attribute     | Value                                                                                                                                                     |
+|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
+|       **Version** | [<img src="images/game/textures/item/advancements/v1.png" alt="Update One" width="24" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release) |
+| **Stackable** | Yes (16)                                                                                                                                                  |
+| **Item ID**   | `species:birt_egg`                                                                                                                                        |
 
 </div>
 
