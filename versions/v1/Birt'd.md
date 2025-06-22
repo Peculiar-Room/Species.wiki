@@ -1,13 +1,12 @@
 <div align="center">
 
-| <img src="images/upscaled_textures/mob_effect/birtd.png" width="256"/> |
-| :-------- |
+| <img src="images/game/upscaled_textures/mob_effect/birtd.png" width="256"/> |
+|:----------------------------------------------------------------------------|
 
-| Attribute    | Value |
-| :-------- | :------- |
-| Mob | [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Birt](https://github.com/Peculiar-Room/Species/wiki/Birt) |
-| Sources | See [Causes](https://github.com/Peculiar-Room/Species/wiki/Birted#causes) |
-| Effect ID | `species:birted` |
+| Attribute           | Value |
+|:--------------------| :------- |
+| Effect ID           | `species:birted` |
+| In-game description | Prevents all movement and spawns birt particles above the head of the affected entity. |
 
 </div>
 
