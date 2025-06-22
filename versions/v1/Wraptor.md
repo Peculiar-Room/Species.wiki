@@ -68,49 +68,18 @@ A [wraptor egg](https://github.com/Peculiar-Room/Species/wiki/Wraptor#wraptor-eg
 
 Baby wraptors born from eggs will not despawn naturally. Baby wraptors have natural regeneration. When a hatched wraptor grows up, it will not attack players when sheared fully, and can be leashed.
 
-## Easter eggs 
-Wraptors named `suzie` or `goth` will take on a unique skin. 
-* from version 3.0 onwards the naming requirements will be either `susie` or `goth`
-
-![wraptor](images/game/renders/mob/wraptor_susie.gif)
-
-## Related Features
-### Wraptor Egg
-<div align="center">
-
-| ![wraptor egg](https://github.com/user-attachments/assets/0af89dc2-1975-439d-8f03-5f8fc79709fb) |
-| :--------: |
-| ![image](https://github.com/user-attachments/assets/6c87debd-6346-4767-b8b2-bcd7d098b757) |
-
-| Attribute    | Value |
-| :-------- | :------- |
-| Stackable | Yes (64) |
-| Tool | ![image](https://github.com/user-attachments/assets/869d43f2-e8d1-4050-a657-0c664a4cd8ba) |
-| Block ID | `species:wraptor_egg` |
-
-</div>
-
-A wraptor egg will not hatch naturally. Instead, they must have an anvil dropped on them from a minimum of `6` blocks up. Every anvil drop progresses the egg's hatching by `1` cracking stage. This must be done `2` times in order for the egg to hatch. Eggs can be broken faster using a hoe. Breaking a partially cracked egg will yield a [cracked wraptor egg](https://github.com/Peculiar-Room/Species/wiki/Wraptor#cracked-wraptor-egg).
-
-### Cracked Wraptor Egg
-<div align="center">
-
-| ![image](https://github.com/user-attachments/assets/73a6d842-2d8f-4bca-b1da-5bafa629993a) |
-| :--------: |
-
-| Attribute    | Value |
-| :-------- | :------- |
-| Stackable | Yes (64) |
-| Restores | 7 (![image](https://github.com/user-attachments/assets/a83c0194-f255-4296-a097-4d6c76c78d71)![image](https://github.com/user-attachments/assets/d68e39b2-bbe2-406c-b929-0f5928872f94)![image](https://github.com/user-attachments/assets/d68e39b2-bbe2-406c-b929-0f5928872f94)![image](https://github.com/user-attachments/assets/d68e39b2-bbe2-406c-b929-0f5928872f94)) |
-| Status effects | ![image](https://github.com/user-attachments/assets/f0de282c-1d37-45d6-806b-af7032c2bc4b) Wither Resistance (1:30) |
-| Item ID | `species:cracked_wraptor_egg` |
-
-</div>
-
-When eaten, a cracked wraptor egg restores `5` hunger points and `3.2` saturation points. It also applies a Wither Resistance effect lasting `90` seconds on the player. This will prevent the wither effect being inflicted on the player, and will remove the wither effect if it is already applied. 
 
 ## Advancements
 | Icon   | Advancement | In-game description |
 | :--------: | ------- | ------- |
 | ![image](https://github.com/user-attachments/assets/1f1d8c51-bdc9-40f0-b86a-e2a5fe0bcab7) | Clever Girl | Shear a Wraptor completely and face the consequences |
 | ![image](https://github.com/user-attachments/assets/a4693fd0-04a7-42f7-9c61-006d24fda546) | Tough Love | Hatch a Wraptor Egg using an Anvil |
+
+## Related Features
+
+
+## Easter eggs
+Wraptors named `suzie` or `goth` will take on a unique skin.
+* from version 3.0 onwards the naming requirements will be either `susie` or `goth`
+
+![wraptor](images/game/renders/mob/wraptor_susie.gif)
