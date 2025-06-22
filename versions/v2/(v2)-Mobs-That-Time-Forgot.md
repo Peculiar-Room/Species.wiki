@@ -18,6 +18,8 @@ The update focuses on the addition of various prehistoric flora and fauna, along
 
 ## Additions
 
+<div align="center">
+
 ### General 
 * [Paleontology Dig Site](https://github.com/Peculiar-Room/Species/wiki/Paleontology-Dig-Site)
 * <img src="images/renders/block/red_suspicious_sand.png" width="24"/> [Red Suspicious Sand](https://github.com/Peculiar-Room/Species/wiki/Red-Suspicious-Sand)
@@ -60,3 +62,5 @@ The update focuses on the addition of various prehistoric flora and fauna, along
 * <img src="images/textures/item/ancient_pinecone.png" width="24"/> [Ancient Pinecone](https://github.com/Peculiar-Room/Species/wiki/Ancient_Pinecone)
 ### <img src="images/renders/mob/trooper_4.png" width="48"/> Trooper
 * <img src="images/custom/spawn_eggs/trooper.png" width="24"/> [Trooper](https://github.com/Peculiar-Room/Species/wiki/Trooper)
+
+</div>
