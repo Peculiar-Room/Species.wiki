@@ -6,7 +6,7 @@
 
 | Attribute     | Value                                                                                                                                                     |
 |:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
-|       **Version** | [<img src="images/game/textures/item/advancements/v1.png" alt="Update One" width="24" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release) |
+|       **Version** | [<img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Update One" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                                                                                                           |
 | **Mob**       | [<img src="images/game/custom/spawn_eggs/deepfish.png" width="16"/> Deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish)                     |
 | **Rarity**    | Common                                                                                                                                                    |
 | **Stackable** | No                                                                                                                                                        |

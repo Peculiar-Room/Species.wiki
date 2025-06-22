@@ -5,7 +5,7 @@
 
 | Attribute               | Value                                                                                                                                                     |
 |:------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
-|    **Version**          | [<img src="images/game/textures/item/advancements/v1.png" alt="Update One" width="24" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release) |
+|    **Version**          | [<img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Update One" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                                                                                                           |
 | **Effect ID**           | `species:birted`                                                                                                                                          |
 | **In-game description** | Prevents all movement and spawns birt particles above the head of the affected entity.                                                                    |
 

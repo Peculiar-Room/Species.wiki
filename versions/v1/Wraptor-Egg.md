@@ -7,7 +7,7 @@
 
 | Attribute     | Value                                                                                                                                                     |
 |:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
-|       **Version** | [<img src="images/game/textures/item/advancements/v1.png" alt="Update One" width="24" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release) |
+|       **Version** | [<img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Update One" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                                                                                                           |
 | **Stackable** | Yes (64)                                                                                                                                                  |
 | **Tool**      | ![image](https://github.com/user-attachments/assets/869d43f2-e8d1-4050-a657-0c664a4cd8ba)                                                                 |
 | **Block ID**  | `species:wraptor_egg`                                                                                                                                     |
