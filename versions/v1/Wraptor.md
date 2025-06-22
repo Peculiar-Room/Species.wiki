@@ -34,6 +34,7 @@ Wraptors ( and their [eggs](https://github.com/Peculiar-Room/Species/wiki/Wrapto
 ### Shearing
 Each time they are sheared, wraptors give `2`-`7` feathers and do not take any damage. 
 This is not affected by Fortune or Looting.
+* from version 3.0 onwards wraptor will give `1`-`4` feathers
 
 ### Breeding
 Upon successful breeding, `1`–`7` experience points is dropped.
@@ -44,8 +45,13 @@ Wraptors attack wither skeletons. Subsequently, wither skeletons are afraid of w
 
 When in the overworld or the end, wraptors begin to shiver. A few seconds after shivering, they will gradually lose their feathers, one stage at a time. They will not grow back unless the wraptor is returned to the nether. 
 
+### Despawning
+Naturally spawned wraptors will despawn over time, you can prevent this by simply interacting them successfully once, like feeding them in order to breed them or shearing them.
+
 ### Shearing 
 Wraptors have `4` stages of feathers. Each stage can be sheared once to drop feathers. After being completely sheared, a pair of hidden wings will be revealed, and the wraptor will roar and attack the player that sheared it. Wraptors that have been hatched from eggs will not attack players when sheared fully. 
+
+* from version 3.0 onwards wraptor will have `5` stages of feathers
 
 `150` seconds (`450` ticks) after being sheared, wraptors will begin to regrow their feathers, one stage at a time. 
 
@@ -75,7 +81,6 @@ Wraptors named `suzie` or `goth` will take on a unique skin.
 | ![wraptor egg](https://github.com/user-attachments/assets/0af89dc2-1975-439d-8f03-5f8fc79709fb) |
 | :--------: |
 | ![image](https://github.com/user-attachments/assets/6c87debd-6346-4767-b8b2-bcd7d098b757) |
-| ![image](https://github.com/user-attachments/assets/1a9b810a-1a37-4ba1-88be-6c5dae256722) |
 
 | Attribute    | Value |
 | :-------- | :------- |
@@ -92,7 +97,6 @@ A wraptor egg will not hatch naturally. Instead, they must have an anvil dropped
 
 | ![image](https://github.com/user-attachments/assets/73a6d842-2d8f-4bca-b1da-5bafa629993a) |
 | :--------: |
-| ![image](https://github.com/user-attachments/assets/8dfaa2cf-7a80-494d-995e-0845de2a7ca8) |
 
 | Attribute    | Value |
 | :-------- | :------- |
