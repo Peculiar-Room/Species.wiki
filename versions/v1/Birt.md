@@ -40,12 +40,12 @@ Certain loud sounds can intefere with a birts antenna. This interference turns a
 
 Sounds that are considered as loud sounds are explosions, playing goat horns, playing a music disc on a jukebox, or ringing a bell.
 
-## 
+## Related Features
 <div align="center">
 
-|                                                       Related Features                                                       | 
-|:----------------------------------------------------------------------------------------------------------------------------:|
-| [![Birt Dwelling](images/game/renders/block/birt_dwelling.png)](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling) |
 
+| [![Birt Dwelling](images/game/renders/block/birt_dwelling.png)](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling) | [![Birt Egg](images/game/upscaled_textures/birt_egg.png)](https://github.com/Peculiar-Room/Species/wiki/Birt-Egg) | [![Dial](images/game/upscaled_textures/music_disc_dial.png)](https://github.com/Peculiar-Room/Species/wiki/Birt-Dial) |
+|:-----------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------:|
+| [**Birt Dwelling**](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling)   |                      [**Birt Egg**](https://github.com/Peculiar-Room/Species/wiki/Birt-Egg)                       |                   [**Music Disc Dial**](https://github.com/Peculiar-Room/Species/wiki/Birt-Dial)                    
 
 </div>
