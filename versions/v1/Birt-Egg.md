@@ -31,3 +31,12 @@ A mob or player hit by a birt egg without the birted effect already applied will
 | Icon   | Advancement | In-game description |
 | :--------: | ------- | ------- |
 | ![image](https://github.com/user-attachments/assets/83a58361-ce93-4d6a-a222-d9d3dd622cf1) | Birt is the word | Throw a birt egg at a warden and live to tell the tale |
+
+<div align="center">
+
+## Related Mob
+
+| [![Birt](images/game/renders/mob/birt.png)](https://github.com/Peculiar-Room/Species/wiki/Birt) |
+|:-----------------------------------------------------------------------------------------------:|
+
+</div>

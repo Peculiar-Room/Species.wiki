@@ -20,4 +20,9 @@ The disc 'dial' can be crafted using disc 5 fragments and a birt egg.
 | :-------- | :-------: |
 | Birt Egg <br /> + Disc Fragments | ![image](https://github.com/user-attachments/assets/10e77390-79e5-4e59-9493-baef1d6b5169) |
 
+## Related Mob
+
+| [![Birt](images/game/renders/mob/birt.png)](https://github.com/Peculiar-Room/Species/wiki/Birt) |
+|:-----------------------------------------------------------------------------------------------:|
+
 </div>
