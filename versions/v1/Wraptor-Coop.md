@@ -1,1 +1,11 @@
 WIP
+
+
+<div align="center">
+
+## Related Features
+
+| [<img src="images/game/renders/mob/wraptor_stage_0.png" alt="Wraptor" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor) | [<img src="images/game/upscaled_textures/item/wraptor_egg.png" alt="Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Egg) | [<img src="images/game/upscaled_textures/item/cracked_wraptor_egg.png" alt="Cracked Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Cracked-Wraptor-Egg) |
+|---------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+
+</div>

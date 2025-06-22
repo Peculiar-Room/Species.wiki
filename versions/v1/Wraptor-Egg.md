@@ -20,3 +20,13 @@ A wraptor egg will not hatch naturally. Instead, they must have an anvil dropped
 | Icon   | Advancement | In-game description |
 | :--------: | ------- | ------- |
 | ![image](https://github.com/user-attachments/assets/a4693fd0-04a7-42f7-9c61-006d24fda546) | Tough Love | Hatch a Wraptor Egg using an Anvil |
+
+
+<div align="center">
+
+## Related Features
+
+| [<img src="images/game/renders/mob/wraptor_stage_0.png" alt="Wraptor" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor) | [<img src="images/game/upscaled_textures/item/cracked_wraptor_egg.png" alt="Cracked Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Cracked-Wraptor-Egg) | [<img src="images/game/renders/generation/wraptor_coop.png" alt="Wraptor Coop" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop) |
+|---------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------:|
+
+</div>

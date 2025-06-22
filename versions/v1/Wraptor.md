@@ -75,8 +75,14 @@ Baby wraptors born from eggs will not despawn naturally. Baby wraptors have natu
 | ![image](https://github.com/user-attachments/assets/1f1d8c51-bdc9-40f0-b86a-e2a5fe0bcab7) | Clever Girl | Shear a Wraptor completely and face the consequences |
 | ![image](https://github.com/user-attachments/assets/a4693fd0-04a7-42f7-9c61-006d24fda546) | Tough Love | Hatch a Wraptor Egg using an Anvil |
 
+<div align="center">
+
 ## Related Features
 
+| [<img src="images/game/upscaled_textures/item/wraptor_egg.png" alt="Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Egg) | [<img src="images/game/upscaled_textures/item/cracked_wraptor_egg.png" alt="Cracked Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Cracked-Wraptor-Egg) | [<img src="images/game/renders/generation/wraptor_coop.png" alt="Wraptor Coop" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop) |
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------:|
+
+</div>
 
 ## Easter eggs
 Wraptors named `suzie` or `goth` will take on a unique skin.

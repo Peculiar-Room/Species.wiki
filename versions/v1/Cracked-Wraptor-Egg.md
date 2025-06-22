@@ -14,3 +14,13 @@
 </div>
 
 When eaten, a cracked wraptor egg restores `5` hunger points and `3.2` saturation points. It also applies a Wither Resistance effect lasting `90` seconds on the player. This will prevent the wither effect being inflicted on the player, and will remove the wither effect if it is already applied. 
+
+
+<div align="center">
+
+## Related Features
+
+| [<img src="images/game/renders/mob/wraptor_stage_0.png" alt="Wraptor" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor) | [<img src="images/game/upscaled_textures/item/wraptor_egg.png" alt="Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Egg) | [<img src="images/game/renders/generation/wraptor_coop.png" alt="Wraptor Coop" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop) |
+|---------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------:|
+
+</div>
