@@ -12,6 +12,8 @@
 
 </div>
 
+* Birts and some birt related items and particles will be redone in version 3.0, the wiki here is displaying the new designs
+
 Birts are not-quite-birds that flock in birch forests. They often gather and plot in their nests, and are able to communicate with each other over long distances using a long antenna on the top of their heads. Their eggs are extremely tough and can concuss mobs or players if thrown at them. Designed by [Floofhips](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
@@ -39,6 +41,11 @@ Birts will attack any players that destroy birt dwellings that they are inside o
 Certain loud sounds can intefere with a birts antenna. This interference turns aggravated birts passive. Loud sounds played within `16` blocks of a birt will pacify them. Loud sounds played within `8` blocks of a dwelling also allow the player to collect eggs from a dwelling without aggravating them. 
 
 Sounds that are considered as loud sounds are explosions, playing goat horns, playing a music disc on a jukebox, or ringing a bell.
+
+## Advancements
+|                          Icon                           | Advancement | In-game description |
+|:-------------------------------------------------------:| ------- | ------- |
+| ![image](images/game/advancements/birt_is_the_word.png) | Birt is the word | Throw a birt egg at a warden and live to tell the tale |
 
 <div align="center">
 

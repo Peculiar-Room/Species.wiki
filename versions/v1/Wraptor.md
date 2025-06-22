@@ -1,17 +1,19 @@
 <div align="center">
 
-| ![wraptor(4)](https://github.com/user-attachments/assets/0678ed61-7549-4db1-810d-39ed1fb4e0d3) | 
-| :--------: |
-| ![image](https://github.com/user-attachments/assets/57ab6ca7-c921-42c1-b616-10a517a8502f) |
+|     ![wraptor](images/game/renders/mob/wraptor.gif)     | 
+|:-------------------------------------------------------:|
+| ![spawn_egg](images/game/custom/spawn_eggs/wraptor.png) |
 
-| Attribute    | Value |
-| --------: | :------- |
-| **Health points** | `18` ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) x `9` ) |
-| **Behavior** | Neutral |
-| **Attack Strength** | Easy: 3 (![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Half_Heart_%28icon%29.png?cb16e)) <br /> Normal: 5 (![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Half_Heart_%28icon%29.png?cb16e)) <br /> Hard: 7 (![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Half_Heart_%28icon%29.png?cb16e)) <br /> |
-| **Mob ID** | `species:wraptor` |
+| Attribute    | Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| --------: |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Health points** | `18` ( ![image](images/game/custom/heart_full.png) x `9` )                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Behavior** | Neutral                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| **Attack Strength** | Easy: 3 (![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_half.png)) <br /> Normal: 5 (![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_half.png)) <br /> Hard: 7 (![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_half.png)) <br /> |
+| **Mob ID** | `species:wraptor`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
 </div>
+
+* Wraptors will be remodelled in version 3.0, the wiki here is displaying the new designs
 
 A large, neutral avian found in warped forests, these creatures can be spotted donning glamorous turquoise coats, and with the right care, can prove to be a reliable source of feathers. Beware their tempers, however, as wild Wraptors will burst into a flurry of rage if completely bereaved of their plumage. Designed by [Noonyeyz](https://github.com/Peculiar-Room/Species/wiki#development). 
 
@@ -62,7 +64,9 @@ Baby wraptors born from eggs will not despawn naturally. Baby wraptors have natu
 
 ## Easter eggs 
 Wraptors named `suzie` or `goth` will take on a unique skin. 
-![wraptor(14)](https://github.com/user-attachments/assets/c8cca4a7-ef68-47f7-bba5-4e1c50e7190c)
+* from version 3.0 onwards the naming requirements will be either `susie` or `goth`
+
+![wraptor](images/game/renders/mob/wraptor_susie.gif)
 
 ## Related Features
 ### Wraptor Egg

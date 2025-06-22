@@ -37,9 +37,9 @@ Deepfish will suffocate and die outside of water.
 Deepfish can despawn at a range of 40 blocks or more from the player, and instantly despawn more than 64 blocks away, except when spawned using a bucket of deepfish.
 
 ## Advancements
-| Icon   | Advancement | In-game description |
-| :--------: | ------- | ------- |
-| ![image](https://github.com/user-attachments/assets/18365667-3eba-4032-b274-b41a6e6659d9) | Song of the deep | Catch a Deepfish in a bucket |
+|                          Icon                          | Advancement | In-game description |
+|:------------------------------------------------------:| ------- | ------- |
+| ![icon](images/game/advancements/song_of_the_deep.png) | Song of the deep | Catch a Deepfish in a bucket |
 
 <div align="center">
 
