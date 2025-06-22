@@ -10,15 +10,12 @@
 | **Behavior** | Neutral |
 | **Mob ID** | `species:birt` |
 
-
 </div>
 
 Birts are not-quite-birds that flock in birch forests. They often gather and plot in their nests, and are able to communicate with each other over long distances using a long antenna on the top of their heads. Their eggs are extremely tough and can concuss mobs or players if thrown at them. Designed by [Floofhips](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
 Naturally generated [birt dwellings](https://github.com/Peculiar-Room/Species/wiki/birt-dwelling) generate with `2` to `3` birts in them. Birt dwellings can generate on [birted birches](https://github.com/Peculiar-Room/Species/wiki/birted-birch)
-
-</div>
 
 ## Drops
 
@@ -43,14 +40,12 @@ Certain loud sounds can intefere with a birts antenna. This interference turns a
 
 Sounds that are considered as loud sounds are explosions, playing goat horns, playing a music disc on a jukebox, or ringing a bell.
 
-## Related Features
-
-### Birted Birch
-Birted birches are unique birch trees that can spawn in any biome tagged `#birt_tree_spawns_in`. By default, this includes the forest, flower forest, birch forest and old growth birch forest. Birted birches can have `2` to `3` birt dwellings on them.
-
+## 
 <div align="center">
 
-![birted_birch](images/game/renders/generation/birted_birch.png)
+|                                                               Related Features                                                               | 
+|:--------------------------------------------------------------------------------------------------------------------------------------------:|
+| [[Birt Dwelling](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling)](https://github.com/Peculiar-Room/Species/wiki/Birt-Dwelling) |
+
 
 </div>
-
