@@ -1,40 +1,33 @@
 
+### Birt Egg
 <div align="center">
 
-| <img src="images/upscaled_textures/item/birt_egg.png" width="256"/> |
-| :-------- |
+|                      ![birt_egg](images/game/upscaled_textures/item/birt_egg.png)                      | 
+|:------------------------------------------------------------------------------------------------------:|
+| ![birt_egg_inventory](https://github.com/user-attachments/assets/9a463e81-0e27-4fe8-9897-2253174f8d28) |
 
 | Attribute    | Value |
 | :-------- | :------- |
-| Mob | [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Birt](https://github.com/Peculiar-Room/Species/wiki/Birt) |
-| Rarity | Common |
-| Stackable | Yes (`16`) |
+| Stackable | Yes (16) |
 | Item ID | `species:birt_egg` |
 
 </div>
 
-## Obtaining
-### Mining 
-### Crafting
-| Name | Crafting Recipe |
-| :--------: | ------- |
-| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
-### Smelting 
-### Generated Loot
-### Mob Loot
-### Fishing 
-### Trading 
+**Spawning Birts**
 
-## Usage 
-### Crafting Ingredient
-| Name | Crafting Recipe |
-| :--------: | ------- |
-| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
-### Smelting Ingredient
-### Brewing Ingredient
-### ETC. Ingredient 
+When thrown by a dispenser or by pressing the use button, a birt egg has a `1⁄8` (`12.5%`) chance of spawning a baby birt. If this occurs, there is a `1⁄32` (`3.125%`) chance of spawning three additional baby birts (on average, `1` out of every `256` eggs spawns `4` birts). In other words, whenever an egg is thrown, there is a `31⁄256` chance of spawning `1` birt and a `1⁄256` chance of spawning `4` birts.
+
+**Combat**
+
+Players or dispensers are able to throw birt eggs as projectiles and deal damage to other mobs or players. They deal `2` hp on impact, and also apply a new effect 'Birted' for `3` seconds ( `60` ticks ).
+
+**Birted**
+
+Birted is an effect that prevents mobs or players from jumping or walking. It also prevents them from receiving knockback. A circle of moving birt particles will spawn around the afflicted mob or player.
+
+A mob or player hit by a birt egg without the birted effect already applied will play a custom 'stunning' sound. 
 
 ## Advancements
 | Icon   | Advancement | In-game description |
 | :--------: | ------- | ------- |
-| ![image](https://github.com/user-attachments/assets/1f1d8c51-bdc9-40f0-b86a-e2a5fe0bcab7) | Title | Description |
+| ![image](https://github.com/user-attachments/assets/83a58361-ce93-4d6a-a222-d9d3dd622cf1) | Birt is the word | Throw a birt egg at a warden and live to tell the tale |

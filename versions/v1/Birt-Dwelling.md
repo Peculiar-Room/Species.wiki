@@ -1,36 +1,27 @@
 <div align="center">
 
-| <img src="images/renders/block/birt_dwelling.png" width="256"/> |
-| :--------: |
+### Birt Dwelling
 
-| Attribute    | Value |
-| :-------- | :------- |
-| Mob | [<img src="images/custom/spawn_eggs/birt.png" width="16"/> Birt](https://github.com/Peculiar-Room/Species/wiki/Birt) |
-| Stackable | Yes (`64`) without birt(s) inside / No with birt(s) inside |
-| Tool | [<img src="images/custom/tool_axe.png" width="32"/>](https://minecraft.wiki/w/Axe)  | 
-| Block ID | `species:birt_dwelling` |
+<img src="images/game/renders/block/birt_dwelling.gif" alt="birt_dwelling" />
+<br />
+<img src="https://github.com/user-attachments/assets/b8b0106f-8e5b-4cf2-b64f-c2fbbaf06263" alt="birt_dwelling_inventory" />
+
+| Attribute    | Value                                                       |
+| :-------- |:------------------------------------------------------------|
+| Stackable | Yes (64) without birts inside <br /> No with birt(s) inside |
+| Tool | ![axe](images/game/custom/tool_axe.png)                     |
+| Block ID | `species:birt_dwelling`                                     |
 
 </div>
 
-## Obtaining
-### Breaking
-### Crafting
-| Name | Crafting Recipe |
-| :--------: | ------- |
-| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
-### Natural Generation
+Birt dwellings can spawn on birted birches. Naturally generated birt dwellings can have `2` to `3` birts inside them.
 
-## Usage 
-### Crafting Ingredient
-| Name | Crafting Recipe |
-| :--------: | ------- |
-| placeholder | <img src="images/custom/crafting_grid.png" width="256"/> |
-### Smelting Ingredient
-### Brewing Ingredient
-### ETC. Ingredient 
+Birt dwellings can also be crafted with birt eggs and a birch log.
 
+| Ingredients    | Crafting recipe |
+| :------------- | :-------------: |
+| Birt Eggs <br /> + Birch Log | ![crafting](images/game/recipe/birt_dwelling.png) |
 
-## Advancements
-| Icon   | Advancement | In-game description |
-| :--------: | ------- | ------- |
-| ![image](https://github.com/user-attachments/assets/1f1d8c51-bdc9-40f0-b86a-e2a5fe0bcab7) | Title | Description |
+Up to `3` birts can fit in a dwelling. If a birt dwelling is broken with a tool not enchanted with silk touch, it drops itself and any birts inside emerge angry at the player. Nearby birts will also become angry and attack. If a silk touch tool is used, the birt dwelling drops itself and any birts inside remain inside, and nearby birts do not become angry.
+
+A single birt egg will spawn every day within a birt dwelling, per birt inside. Up to `5` eggs can be stored within one dwelling. These eggs can be harvested by right-clicking the birt dwelling. Doing so aggravates the birts inside. To harvest eggs without aggravating the birts, the player must make [loud sounds](https://github.com/Peculiar-Room/Species/wiki/Birt#loud-sounds) within `8` blocks of the dwelling.
