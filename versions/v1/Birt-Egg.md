@@ -17,7 +17,7 @@ When thrown by a dispenser or by pressing the use button, a birt egg has a `1⁄
 
 ### Combat
 
-Players or dispensers are able to throw birt eggs as projectiles and deal damage to other mobs or players. They deal `2` hp on impact, and also apply a new effect [Birt'd](github.com/Peculiar-Room/Species/wiki/Birt'd) for `3` seconds ( `60` ticks ).
+Players or dispensers are able to throw birt eggs as projectiles and deal damage to other mobs or players. They deal `2` hp on impact, and also apply a new effect [Birt'd](https://github.com/Peculiar-Room/Species/wiki/Birt'd) for `3` seconds ( `60` ticks ).
 
 ## Advancements
 | Icon   | Advancement | In-game description |
