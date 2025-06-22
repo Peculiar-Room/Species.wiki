@@ -4,7 +4,6 @@
 
 |                        ![birt_dwelling](images/game/renders/block/birt_dwelling.gif)                        |
 |:-----------------------------------------------------------------------------------------------------------:|
-| ![birt_dwelling_inventory](https://github.com/user-attachments/assets/b8b0106f-8e5b-4cf2-b64f-c2fbbaf06263) |
 
 | Attribute    | Value                                                       |
 | :-------- |:------------------------------------------------------------|

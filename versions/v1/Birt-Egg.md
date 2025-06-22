@@ -2,7 +2,6 @@
 
 |                      ![birt_egg](images/game/upscaled_textures/item/birt_egg.png)                      | 
 |:------------------------------------------------------------------------------------------------------:|
-| ![birt_egg_inventory](https://github.com/user-attachments/assets/9a463e81-0e27-4fe8-9897-2253174f8d28) |
 
 | Attribute    | Value |
 | :-------- | :------- |
