@@ -13,6 +13,11 @@
 </div>
 
 The disc 'dial' can be crafted using disc 5 fragments and a birt egg.
+
+<div align="center">
+
 | Ingredients    | Crafting recipe |
 | :-------- | :-------: |
 | Birt Egg <br /> + Disc Fragments | ![image](https://github.com/user-attachments/assets/10e77390-79e5-4e59-9493-baef1d6b5169) |
+
+</div>
