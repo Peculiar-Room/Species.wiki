@@ -1,4 +1,7 @@
-<img src="images/updates/first_update.png">
+
+| <img src="images/updates/first_update.png">                        |
+|--------------------------------------------------------------------|
+| <img src="images/game/upscaled_textures/item/advancements/v1.png"> |
 
 <div align="center">
 
