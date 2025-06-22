@@ -1,12 +1,14 @@
-<div align="center">
-
-| <img src="images/updates/first_update.png">                                                |
-|--------------------------------------------------------------------------------------------|
-| _Wraptor, Birt, Limpet, Stackatick, Deepfish_                                              |
-| <img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Icon" width="100"/> |
-
-
-</div>
+<table align="center">
+  <tr>
+    <td align="center"><img src="images/updates/first_update.png" alt="Update" width="300"/></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Wraptor, Birt, Limpet, Stackatick, Deepfish</em></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Icon" width="100"/></td>
+  </tr>
+</table>
 
 ## Theme
 Initial release of the mod, including 5 brand-new mobs that influence gameplay in various ways. 
