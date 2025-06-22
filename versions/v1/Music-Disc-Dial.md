@@ -4,10 +4,11 @@
 |                  ![dial](images/game/upscaled_textures/item/music_disc_dial.png)                   | 
 |:--------------------------------------------------------------------------------------------------:|
 
-| Attribute    | Value |
-| :-------- | :------- |
-| Stackable | No |
-| Item ID | `species:music_disc_dial` |
+| Attribute     | Value |
+|:--------------| :------- |
+|       **Version** | [<img src="images/game/textures/item/advancements/v1.png" alt="Update One" width="100" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                                                                                                                     |
+| **Stackable** | No |
+| **Item ID**   | `species:music_disc_dial` |
 
 </div>
 

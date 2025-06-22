@@ -4,11 +4,12 @@
 |:-------------------------------------------------------------------------------------:|
 | [<img src="images/game/custom/spawn_eggs/birt.png" width="64"/>](## 'Birt Spawn Egg') |
 
-| Attribute    | Value |
-| --------: | :------- |
-| **Health points** | `10` &nbsp;( <img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/> ) |
-| **Behavior** | Neutral |
-| **Mob ID** | `species:birt` |
+|         Attribute | Value                                                                                                                                                                                                                                                                                                          |
+|------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|       **Version** | [<img src="images/game/textures/item/advancements/v1.png" alt="Update One" width="100" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                                                                                                                     |
+| **Health points** | `10` &nbsp;( <img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/><img src="images/game/custom/heart_full.png" width="16"/> )   |
+|      **Behavior** | Neutral                                                                                                                                                                                                                                                                                                        |
+|        **Mob ID** | `species:birt`                                                                                                                                                                                                                                                                                                 |
 
 </div>
 
