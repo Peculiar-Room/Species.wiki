@@ -63,4 +63,32 @@ The update focuses on the addition of various prehistoric flora and fauna, along
 ### <img src="images/renders/mob/trooper_4.png" width="48"/> Trooper
 * <img src="images/custom/spawn_eggs/trooper.png" width="24"/> [Trooper](https://github.com/Peculiar-Room/Species/wiki/Trooper)
 
+## Additions
+
+<div align="center">
+
+### Cruncher
+| [<img src="images/game/renders/mob/cruncher.png" alt="Cruncher" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Cruncher)  | [<img src="images/game/renders/block/cruncher_egg.png" alt="Cruncher Egg" width="100" />](https://github.com/Peculiar-Room/Species/wiki/Cruncher-Egg) | [<img src="images/game/renders/block/cruncher_pellet.png" alt="Cruncher Pellet" width="64" />](https://github.com/Peculiar-Room/Species/wiki/Cruncher-Pellet) [<img src="images/game/upscaled_textures/mob_effect/gut_feeling.png" alt="Gut Feeling" width="64" />](https://github.com/Peculiar-Room/Species/wiki/Gut-Feeling) |
+|---|:--------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+
+### Deepfish 
+
+| [<img src="images/game/renders/mob/deepfish.png" alt="Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish) | [<img src="images/game/upscaled_textures/item/deepfish_bucket.png" alt="Bucket Of Deepfish" width="64"/>](https://github.com/Peculiar-Room/Species/wiki/Bucket-Of-Deepfish) |
+|----------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+
+### Stackatick/Roombug
+
+| [<img src="images/game/renders/mob/stackatick.png" alt="Stackatick" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Stackatick) |
+|----------------------------------------------------------------------------------------------------------------------------------------------|
+
+### Limpet
+
+| [<img src="images/game/renders/mob/limpet.png" alt="Limpet" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Limpet) |
+|----------------------------------------------------------------------------------------------------------------------------------|
+
+### Wraptor 
+
+| [<img src="images/game/renders/mob/wraptor_stage_0.png" alt="Wraptor" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor) | [<img src="images/game/upscaled_textures/item/wraptor_egg.png" alt="Wraptor Egg" width="64"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Egg) | [<img src="images/game/upscaled_textures/item/cracked_wraptor_egg.png" alt="Cracked Wraptor Egg" width="64"/>](https://github.com/Peculiar-Room/Species/wiki/Cracked-Wraptor-Egg) | [<img src="images/game/renders/generation/wraptor_coop.png" alt="Wraptor Coop" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop) |
+|---------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------:|
+
 </div>
