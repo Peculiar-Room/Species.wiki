@@ -1,6 +1,6 @@
 <div align="center">
 
-|         <img src="images/game/renders/block/trooper.gif" width="512"/>          |
+|         <img src="images/game/renders/block/trooper.gif" width="256"/>          |
 |:-------------------------------------------------------------------------------:|
 | <img src="images/game/upscaled_textures/item/ancient_pinecone.png" width="64"/> |
 
