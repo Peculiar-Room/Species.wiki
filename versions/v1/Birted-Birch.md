@@ -1,8 +1,8 @@
 
 <div align="center">
 
-| ![birted_birch](images/game/renders/generation/birted_birch.png) |
-|:-----------------------------------------------------------------|
+| <img src="images/game/renders/generation/birted_birch.png" width="256"/> |
+|:-------------------------------------------------------------------------|
 
 </div>
 
