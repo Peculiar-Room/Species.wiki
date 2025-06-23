@@ -14,7 +14,7 @@
 </div>
 
 ## Obtaining
-A wraptor egg can 
+A wraptor egg can be obtained from [breeding two wraptors](https://github.com/Peculiar-Room/Species/wiki/Wraptor#Breeding-1).
 
 ## Breaking & Hatching
 A wraptor egg will not hatch naturally. Instead, they must have an anvil dropped on them from a minimum of `6` blocks up. Every anvil drop progresses the egg's hatching by `1` cracking stage. This must be done `2` times in order for the egg to hatch.

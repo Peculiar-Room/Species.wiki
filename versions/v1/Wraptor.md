@@ -61,6 +61,7 @@ Wraptors have `4` stages of feathers. Each stage can be sheared once to drop fea
 A wraptor will lay a single egg after breeding. Feeding two wraptors any item from the `#wraptor_breed_items` tag will result in them entering love mode. By default, the tag contains only shroomlights. 
 
 **Egg laying**
+
 Bred wraptors will lay a single egg on any block in the `#wraptor_nesting_blocks` tag. By default, the tag contains magma blocks, warped wart blocks, warped nylium, soul soil and soul sand. 
 
 **Egg hatching and baby wraptors**
