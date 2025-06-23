@@ -50,15 +50,15 @@ Fortune affects the amount of items dropped.
 
 The appropriate tool depends on the ore block specified in the limpet ore data file.
 
-| Item                                                                                                   | Quantity  (Default) | Quantity (Fortune I) | Quantity (Fortune II) | Quantity (Fortune III) | Tool                                                                                                      
-|:-------------------------------------------------------------------------------------------------------|:--------------------|:---------------------|:----------------------|:-----------------------|:----------------------------------------------------------------------------------------------------------|
-| ![image](https://github.com/user-attachments/assets/8d215805-f0fc-4541-a9f1-32af3967cace) Emerald      | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](https://github.com/user-attachments/assets/a96b1c30-212d-4ca4-bdbf-d0935839f330) Iron or higher  |
-| ![image](https://github.com/user-attachments/assets/379c0493-ea4f-4a08-864a-3004cffd9cb1) Coal         | `12` to `24`        | `14` to `28`         | `16` to `31`          | `17` to `35`           | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher  |
-| ![image](https://github.com/user-attachments/assets/bf2f5cec-8ec8-402c-a280-e3b8a8ece054) Lapis Lazuli | `8` to `16`         | `9` to `18`          | `10` to `21`          | `12` to `23`           | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher  |
-| ![image](https://github.com/user-attachments/assets/e3d3e2e7-e8dc-4cec-b7fc-5082e2565274) Amethyst     | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](https://github.com/user-attachments/assets/e1516b2f-9c2d-4996-b32b-f55656890e54) Wood or higher  |
-| ![image](https://github.com/user-attachments/assets/4056313d-d252-40c1-b14e-7f1ed4ff931c) Diamond      | `3` to `6`          | `3` to `7`           | `4` to `8`            | `4` to `9`             | ![image](https://github.com/user-attachments/assets/a96b1c30-212d-4ca4-bdbf-d0935839f330) Iron or higher  |
-| ![image]() Spinel                                                                                      | `3` to `6`          | `3` to `7`           | `4` to `8`            | `4` to `9`             | ![image]() Stone or higher                                                                                |
-| ![image]() Uranium                                                                                     | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](https://github.com/user-attachments/assets/a96b1c30-212d-4ca4-bdbf-d0935839f330) Iron or higher  |
+| Item                                                                                                        | Quantity  (Default) | Quantity (Fortune I) | Quantity (Fortune II) | Quantity (Fortune III) | Tool                                                                   
+|:------------------------------------------------------------------------------------------------------------|:--------------------|:---------------------|:----------------------|:-----------------------|:-----------------------------------------------------------------------|
+| ![image](images/game/custom/vanilla/emerald.png) Emerald                                                    | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](images/game/custom/vanilla/iron_pickaxe.png) Iron or higher   |
+| ![image](images/game/custom/vanilla/coal.png) Coal                                                          | `12` to `24`        | `14` to `28`         | `16` to `31`          | `17` to `35`           | ![image](images/game/custom/vanilla/wood_pickaxe.png) Wood or higher   |
+| ![image](images/game/custom/vanilla/lapis_lazuli.png) Lapis Lazuli                                          | `8` to `16`         | `9` to `18`          | `10` to `21`          | `12` to `23`           | ![image](images/game/custom/vanilla/wood_pickaxe.png) Wood or higher   |
+| ![image](images/game/custom/vanilla/amethyst.png) Amethyst                                                  | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](images/game/custom/vanilla/wood_pickaxe.png) Wood or higher   |
+| ![image](images/game/custom/vanilla/diamond.png) Diamond                                                    | `3` to `6`          | `3` to `7`           | `4` to `8`            | `4` to `9`             | ![image](images/game/custom/vanilla/iron_pickaxe.png) Iron or higher   |
+| ![image](images/game/custom/limpet_ores/spinel.png) Spinel                                                  | `3` to `6`          | `3` to `7`           | `4` to `8`            | `4` to `9`             | ![image](images/game/custom/vanilla/stone_pickaxe.png) Stone or higher |
+| ![image](images/game/custom/limpet_ores/uranium.png) Uranium                                                | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](images/game/custom/vanilla/iron_pickaxe.png) Iron or higher   |
 
 ## Behavior
 A limpet with a shell will resist all non-pickaxe attacks up to `12` hp. Limpets are capable of hiding in their shells, and they will do so when hit. Limpets that are hiding in their shell can be walked on, similar to a shulker.
@@ -67,21 +67,23 @@ When a player holds a pickaxe in their hand, a limpet will sit in place and quiv
 
 Limpet shells have `3` breaking stages, after which the shell will completely break, leaving the limpet exposed and dropping its respective minerals. A partially broken shell can be repaired with its respective minerals. A limpet that has been repaired will not despawn. 
 
-| Limpet Type   | Repair  Mineral | 
-| -------- | ------- | 
-| ![image](https://github.com/user-attachments/assets/f05e03c0-37bc-4172-b54e-0f482a17869e) None | ![image](https://github.com/user-attachments/assets/32465601-d0d3-490e-b417-61afa7f3e6bc) Bonemeal |
-| ![image](https://i.imgur.com/cOWBtY2.png) Emerald | ![image](https://github.com/user-attachments/assets/8d215805-f0fc-4541-a9f1-32af3967cace) Emerald |
-| ![image](https://i.imgur.com/wleXY2u.png) Coal | ![image](https://github.com/user-attachments/assets/379c0493-ea4f-4a08-864a-3004cffd9cb1) Coal |
-| ![image](https://i.imgur.com/f1xvvZl.png) Lapis Lazuli | ![image](https://github.com/user-attachments/assets/bf2f5cec-8ec8-402c-a280-e3b8a8ece054) Lapis Lazuli | 
-| ![image](https://github.com/user-attachments/assets/b4bb70cc-c749-4bb6-a017-4cc819f9f521) Amethyst |![image](https://github.com/user-attachments/assets/e3d3e2e7-e8dc-4cec-b7fc-5082e2565274) Amethyst| 
-| ![image](https://github.com/user-attachments/assets/4fc1c291-c580-44be-9776-4ee9ba6a6585) Diamond |  ![image](https://github.com/user-attachments/assets/4056313d-d252-40c1-b14e-7f1ed4ff931c) Diamond | 
+| Limpet Type                                                     | Repair  Mineral                                                    | 
+|-----------------------------------------------------------------|--------------------------------------------------------------------| 
+| ![image](images/game/custom/limpet_ores/none.png) None          | ![image](images/game/custom/vanilla/bone_meal.png) Bonemeal        |
+| ![image](images/game/custom/limpet_ores/emerald.png) Emerald    | ![image](images/game/custom/vanilla/emerald.png) Emerald           |
+| ![image](images/game/custom/limpet_ores/coal.png) Coal          | ![image](images/game/custom/vanilla/coal.png) Coal                 |
+| ![image](images/game/custom/limpet_ores/lapis.png) Lapis Lazuli | ![image](images/game/custom/vanilla/lapis_lazuli.png) Lapis Lazuli | 
+| ![image](images/game/custom/limpet_ores/amethyst.png) Amethyst  | ![image](images/game/custom/vanilla/amethyst.png) Amethyst         | 
+| ![image](images/game/custom/limpet_ores/diamond.png) Diamond    | ![image](images/game/custom/vanilla/diamond.png) Diamond           | 
+| ![image](images/game/custom/limpet_ores/spinel.png) Spinel      | ![image](images/game/custom/other_mods/spinel.png) Spinel          | 
+| ![image](images/game/custom/limpet_ores/uranium.png) Uranium    | ![image](images/game/custom/other_mods/uranium.png) Uranium        | 
 
 Using a silk touch pickaxe on the limpet will remove only the minerals, leaving the shell intact. It will also grant the player an advancement.
 
 ## Advancements
-| Icon   | Advancement | In-game description |
-| :--------: | ------- | ------- |
-| ![image](https://github.com/user-attachments/assets/cfaa487b-e847-475c-973a-782963319187) | The Conchequences of Hiding | Break the Shell of a Limpet using Silk Touch |
+|                                Icon                                | Advancement | In-game description |
+|:------------------------------------------------------------------:| ------- | ------- |
+| ![image](images/game/advancements/the_conchequences_of_hiding.png) | The Conchequences of Hiding | Break the Shell of a Limpet using Silk Touch |
 
 
 ### Easter eggs
