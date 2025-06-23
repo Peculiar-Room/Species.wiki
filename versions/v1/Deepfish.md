@@ -1,8 +1,8 @@
 <div align="center">
 
-|                 <img src="images/game/renders/mob/deepfish.png" width="512"/>                 | 
-|:---------------------------------------------------------------------------------------------:|
-| [<img src="images/game/custom/spawn_eggs/deepfish.png" width="64"/>](## 'Deepfish Spawn Egg') |
+|                <img src="images/game/renders/mob/deepfish.png" width="512"/>                | 
+|:-------------------------------------------------------------------------------------------:|
+|             <img src="images/game/custom/spawn_eggs/deepfish.png" width="64"/>              |
 
 | Attribute    | Value                                                                                                                                                     |
 | --------: |:----------------------------------------------------------------------------------------------------------------------------------------------------------|

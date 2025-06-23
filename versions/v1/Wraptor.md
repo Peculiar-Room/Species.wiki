@@ -1,8 +1,8 @@
 <div align="center">
 
-|                <img src="images/game/renders/mob/wraptor.gif" width="512"/>                 | 
-|:-------------------------------------------------------------------------------------------:|
-| [<img src="images/game/custom/spawn_eggs/wraptor.png" width="64"/>](## 'Wraptor Spawn Egg') |
+|    <img src="images/game/renders/mob/wraptor.gif" width="512"/>    | 
+|:------------------------------------------------------------------:|
+| <img src="images/game/custom/spawn_eggs/wraptor.png" width="64"/>  |
 
 | Attribute    | Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | --------: |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -71,10 +71,10 @@ Baby wraptors born from eggs will not despawn naturally. Baby wraptors have natu
 
 
 ## Advancements
-| Icon   | Advancement | In-game description |
-| :--------: | ------- | ------- |
-| ![image](https://github.com/user-attachments/assets/1f1d8c51-bdc9-40f0-b86a-e2a5fe0bcab7) | Clever Girl | Shear a Wraptor completely and face the consequences |
-| ![image](https://github.com/user-attachments/assets/a4693fd0-04a7-42f7-9c61-006d24fda546) | Tough Love | Hatch a Wraptor Egg using an Anvil |
+|                        Icon                        | Advancement | In-game description |
+|:--------------------------------------------------:| ------- | ------- |
+| ![image](images/game/advancements/clever_girl.png) | Clever Girl | Shear a Wraptor completely and face the consequences |
+| ![image](images/game/advancements/tough_love.png)  | Tough Love | Hatch a Wraptor Egg using an Anvil |
 
 <div align="center">
 

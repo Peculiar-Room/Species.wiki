@@ -8,10 +8,8 @@
 - [[Limpet|Limpet]]
 - [[Stackatick|Stackatick]]
 - [[Wraptor|Wraptor]]
-- [[Wraptor Coop|Wraptor Coop]]
 
 ### v2: [[Mobs That Time Forgot|(v2)-Mobs-That-Time-Forgot]]
-- [[Paleontology Digsite|Paleontology Digsite]]
 - [[Cruncher|Cruncher]]
 - [[Goober|Goober]]
 - [[Mammutilation|Mammutilation]]
