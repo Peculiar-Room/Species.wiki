@@ -34,7 +34,7 @@ Breaking a partially cracked egg will yield a [cracked wraptor egg](https://gith
 
 ## Related Features
 
-| [<img src="images/game/renders/mob/wraptor_stage_0.png" alt="Wraptor" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor) | [<img src="images/game/upscaled_textures/item/cracked_wraptor_egg.png" alt="Cracked Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Cracked-Wraptor-Egg) | [<img src="images/game/renders/generation/wraptor_coop.png" alt="Wraptor Coop" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop) |
+| [<img src="images/game/renders/mob/wraptor_stage_0.png" alt="Wraptor" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor) | [<img src="images/game/upscaled_textures/item/cracked_wraptor_egg.png" alt="Cracked Wraptor Egg" width="64"/>](https://github.com/Peculiar-Room/Species/wiki/Cracked-Wraptor-Egg) | [<img src="images/game/renders/generation/wraptor_coop.png" alt="Wraptor Coop" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop) |
 |---------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------:|
 
 </div>

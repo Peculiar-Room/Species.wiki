@@ -24,7 +24,7 @@ Initial release of the mod, including 5 brand-new mobs that influence gameplay i
 
 ### Deepfish 
 
-| [<img src="images/game/renders/mob/deepfish.png" alt="Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish) | [<img src="images/game/upscaled_textures/item/deepfish_bucket.png" alt="Bucket Of Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Bucket-Of-Deepfish) |
+| [<img src="images/game/renders/mob/deepfish.png" alt="Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish) | [<img src="images/game/upscaled_textures/item/deepfish_bucket.png" alt="Bucket Of Deepfish" width="64"/>](https://github.com/Peculiar-Room/Species/wiki/Bucket-Of-Deepfish) |
 |----------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 
 ### Stackatick/Roombug
@@ -39,7 +39,7 @@ Initial release of the mod, including 5 brand-new mobs that influence gameplay i
 
 ### Wraptor 
 
-| [<img src="images/game/renders/mob/wraptor_stage_0.png" alt="Wraptor" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor) | [<img src="images/game/upscaled_textures/item/wraptor_egg.png" alt="Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Egg) | [<img src="images/game/upscaled_textures/item/cracked_wraptor_egg.png" alt="Cracked Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Cracked-Wraptor-Egg) | [<img src="images/game/renders/generation/wraptor_coop.png" alt="Wraptor Coop" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop) |
+| [<img src="images/game/renders/mob/wraptor_stage_0.png" alt="Wraptor" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor) | [<img src="images/game/upscaled_textures/item/wraptor_egg.png" alt="Wraptor Egg" width="64"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Egg) | [<img src="images/game/upscaled_textures/item/cracked_wraptor_egg.png" alt="Cracked Wraptor Egg" width="64"/>](https://github.com/Peculiar-Room/Species/wiki/Cracked-Wraptor-Egg) | [<img src="images/game/renders/generation/wraptor_coop.png" alt="Wraptor Coop" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop) |
 |---------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------:|
 
 </div>

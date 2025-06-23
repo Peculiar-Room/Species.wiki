@@ -46,7 +46,7 @@ Deepfish can despawn at a range of 40 blocks or more from the player, and instan
 
 ## Related Features
 
-| [<img src="images/game/upscaled_textures/item/deepfish_bucket.png" alt="Bucket Of Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Bucket-Of-Deepfish) |
+| [<img src="images/game/upscaled_textures/item/deepfish_bucket.png" alt="Bucket Of Deepfish" width="64"/>](https://github.com/Peculiar-Room/Species/wiki/Bucket-Of-Deepfish) |
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 
 </div>
