@@ -4,12 +4,12 @@
 |:--------------------------------------------------------------------------:|
 | <img src="images/game/upscaled_textures/item/wraptor_egg.png" width="64"/> |
 
-| Attribute     | Value                                                                                                                                                              |
-|:--------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|       **Version** | [<img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Update One" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release) |
-| **Stackable** | Yes (64)                                                                                                                                                           |
-| **Tool**         | ![axe](images/game/custom/tool_hoe.png)                                                                                                                            |
-| **Block ID**  | `species:wraptor_egg`                                                                                                                                              |
+| Attribute         | Value                                                                                                                                                              |
+|:------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Version**       | [<img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Update One" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release) |
+| **Stackable**     | Yes (64)                                                                                                                                                           |
+| **Tool**          | ![hoe](images/game/custom/tool_hoe.png)                                                                                                                            |
+| **Block ID**      | `species:wraptor_egg`                                                                                                                                              |
 
 </div>
 
