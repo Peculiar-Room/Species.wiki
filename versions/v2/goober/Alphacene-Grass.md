@@ -12,7 +12,14 @@
 | **Block ID**  | `species:alphacene_grass`                                                                                                                                                        |
 
 </div>
+Alphacene grass is the predecessor of overworld grass, and once covered the overworld.
 
+## Obtaining
+### Breaking
+Alphacene grass can be replaced by right-clicking on it with a block. 
+Unlike regular grass, it doesn't require shears or silk touch to be collected.
+
+### Goober Goo Conversion
 
 <div align="center">
 
