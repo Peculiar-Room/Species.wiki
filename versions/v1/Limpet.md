@@ -108,6 +108,8 @@ they follow this template:
 {
   "id": "species:nether_quartz",
   //Name, this is used for texture lookup.
+  //For example this limpet's texture would be 
+  //"assets/species/textures/entity/limpet/ores/nether_quartz.png"
   "item": "minecraft:quartz", 
   //The item it will drop.
   "block": "minecraft:nether_quartz_ore", 
@@ -125,7 +127,7 @@ they follow this template:
   "location": "minecraft:nether_wastes"
   //This can be either a biome or a biome tag (indicated by the # sign)
   //remember that the location must also be in the #limpet_spawns tag and
-  //it mustn't be in the #without_limpet_spawns tag.
+  //mustn't be in the #without_limpet_spawns tag.
 }
 ```
 
