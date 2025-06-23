@@ -45,8 +45,8 @@ Stackaticks can be tamed using honeycomb. Note that the amount of honeycombs req
 
 Tamed stackaticks can be healed by feeding them honey bottles.
 
-### Dyeing
-Tamed Stackaticks can be dyed by shift right-clicking them with any dye, and their patterning can be washed off by right-clicking them with a water bucket.
+### Breeding
+Feeding two stackaticks any item from the `#stackatick_breed_items` tag will result in them entering love mode. By default, the tag contains only honeycomb blocks.
 
 ### Movement
 Tamed stackaticks will follow the player around, and if the player leaves a radius of `12` blocks around them, they will attempt to teleport. Note that stackaticks will need extra room to teleport due to the possibilty of carrying a bigger mob on top of them.
@@ -66,6 +66,7 @@ Sleeping stackaticks will display 'z' particles and make snoring noises unless t
 
 Stackatick shells are shaped in such a way that allows for them to be dropped on each other to make a tower.
 
+<img src="images/game/renders/mob/stackatick_sleep.png" width="512"/>
 
 ### Transporting mobs
 A stackatick that's on the ground and in its sleeping state will allow certain mobs nearby to mount it, 
@@ -74,7 +75,7 @@ The list of mobs that can mount a stackatick is determined by various criteria.
 
 In order to mount a stackatick, any mob must;
 - Not be a stackatick
-- Have a horizontal hitbox smaller than the stackatick
+- Have a horizontal hitbox smaller than 2 blocks
 - Be a living entity
 - Not be a aquatic mob
 
@@ -84,9 +85,10 @@ making them useful to transport mobs around your world.
 
 A mob can be dismounted from a stackatick by shift right-clicking the mob itself.
 
+### Dyeing
+Tamed Stackaticks can be dyed by shift right-clicking them with any dye, and their patterning can be washed off by right-clicking them with a water bucket.
 
-### Breeding
-Feeding two stackaticks any item from the `#stackatick_breed_items` tag will result in them entering love mode. By default, the tag contains only honeycomb blocks.
+<img src="images/game/renders/mob/stackatick_dyed.gif" width="512"/>
 
 
 ## Easter eggs
