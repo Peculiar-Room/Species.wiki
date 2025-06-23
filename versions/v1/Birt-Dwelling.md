@@ -2,7 +2,7 @@
 
 ### Birt Dwelling
 
-| <img src="images/game/renders/block/birt_dwelling.gif" width="256"/> |
+| <img src="images/game/renders/block/birt_dwelling.gif" width="512"/> |
 |:--------------------------------------------------------------------:|
 
 | Attribute        | Value                                                                                                                                                     |
