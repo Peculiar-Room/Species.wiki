@@ -1,7 +1,8 @@
 <div align="center">
 
-| <img src="images/game/upscaled_textures/block/alphacene_mushroom.png" width="256"/> |
-|:-----------------------------------------------------------------------------------:|
+|   <img src="images/game/renders/block/alphacene_mushroom.png" width="512"/>        |
+|:----------------------------------------------------------------------------------:|
+| <img src="images/game/upscaled_textures/block/alphacene_mushroom.png" width="64"/> |
 
 | Attribute     | Value                                                                                                                                                                            |
 |:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
