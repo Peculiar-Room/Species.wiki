@@ -98,6 +98,39 @@ Using a silk touch pickaxe on the limpet will remove only the minerals, leaving 
 | ![image](images/game/advancements/the_conchequences_of_hiding.png) | The Conchequences of Hiding | Break the Shell of a Limpet using Silk Touch |
 
 
+## Json Formatting
+Limpet ores are completely data driven and customizable with datapacks, 
+to add your own ore you have to make a `.json` file in the `gameplay/limpet_ores` folder of your datapack
+
+they follow this template:
+
+```json5
+{
+  "id": "species:nether_quartz",
+  //Name, this is used for texture lookup.
+  "item": "minecraft:quartz", 
+  //The item it will drop.
+  "block": "minecraft:nether_quartz_ore", 
+  //The block it will refer to when playing sounds 
+  //or looking for the appropriate tool.
+  "maxCount": 6,
+  //The maximum amount of item dropped, 
+  //usually it drops around 3/4 of this
+  "spawnWeight": 50,
+  //Spawning weight
+  "maxSpawnHeight": 64,
+  //Maximum Y level at which it can spawn
+  "minSpawnHeight": -32,
+  //Minimum Y level at which it can spawn
+  "location": "minecraft:nether_wastes"
+  //This can be either a biome or a biome tag (indicated by the # sign)
+  //remember that the location must also be in the #limpet_spawns tag and
+  //it mustn't be in the #without_limpet_spawns tag.
+}
+```
+
+
+
 ### Easter eggs
 Limpets named `Gary` will take on a unique skin.
 
