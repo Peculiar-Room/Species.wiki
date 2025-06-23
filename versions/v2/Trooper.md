@@ -7,7 +7,7 @@
 |         Attribute | Value                                                                                                                                                                                                                            |
 |------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |       **Version** | [<img src="images/game/upscaled_textures/item/advancements/v2.png" alt="Update Two" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v2%29-Mobs-That-Time-Forgot)                                                 |
-| **Health points** | `10` ( ![image](../../images/game/custom/heart_full.png)![image](../../images/game/custom/heart_full.png)![image](../../images/game/custom/heart_full.png)![image](../../images/game/custom/heart_full.png)![image](../../images/game/custom/heart_full.png) ) |
+| **Health points** | `10` ( ![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png) ) |
 |      **Behavior** | Neutral                                                                                                                                                                                                                          |
 |        **Mob ID** | `species:trooper`                                                                                                                                                                                                                |
 
