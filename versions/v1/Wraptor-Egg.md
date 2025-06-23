@@ -1,8 +1,8 @@
 <div align="center">
 
-|                  ![wraptor egg](images/game/renders/block/wraptor_egg.gif)                   |
-|:--------------------------------------------------------------------------------------------:|
-|          <img src="images/game/upscaled_textures/item/wraptor_egg.png" width="64"/>          |
+|    <img src="images/game/renders/block/wraptor_egg.gif" width="512"/>      |
+|:--------------------------------------------------------------------------:|
+| <img src="images/game/upscaled_textures/item/wraptor_egg.png" width="64"/> |
 
 | Attribute     | Value                                                                                                                                                              |
 |:--------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
