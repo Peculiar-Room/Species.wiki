@@ -26,7 +26,7 @@ Treepers only spawn on blocks tagged with `#species:treeper_spawnable_on` which 
 
 
 ## Drops
-Treepers don't drop anything on death.
+Treepers do not drop any items or experience upon death.
 
 ### Striking
 Uprooted treepers can be struck with axes, this has a cooldown of `2` to `7`
@@ -49,7 +49,7 @@ Treepers can only be damaged in certain cases, such as:
 - if the damage type is in the `#minecraft:is_fire` tag
 - if the damage type is in the `#minecraft:is_lightning` tag
 - if the damage type is in the `#minecraft:bypasses_invulnerability` tag
-- if the entity dealing damage is a quake
+- if the entity dealing damage is a [quake](https://github.com/Peculiar-Room/Species/Quake)
 
 ### Planting & Uprooting
 Treepers plant themselves during the day and uproot during the night.
