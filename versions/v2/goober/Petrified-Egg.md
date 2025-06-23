@@ -1,6 +1,6 @@
 <div align="center">
 
-|     <img src="images/game/renders/block/petrified_egg.gif" width="256"/>     |
+|     <img src="images/game/renders/block/petrified_egg.gif" width="512"/>     |
 |:----------------------------------------------------------------------------:|
 | <img src="images/game/upscaled_textures/item/petrified_egg.png" width="64"/> |
 
@@ -16,7 +16,7 @@
 
 <div align="center">
 
-<img src="images/game/renders/block/petrified_egg_heated.gif" width="128"/>
+<img src="images/game/renders/block/petrified_egg_heated.gif" width="256"/>
 
 </div>
 
