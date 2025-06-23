@@ -25,10 +25,14 @@ Breaking a partially cracked egg will yield a [cracked wraptor egg](https://gith
 
 
 ## Advancements
+
+<div align="center">
+
 |                              Icon                               | Advancement | In-game description |
 |:---------------------------------------------------------------:| ------- | ------- |
 | <img src="images/game/advancements/tough_love.png" width="64"/> | Tough Love | Hatch a Wraptor Egg using an Anvil |
 
+</div>
 
 <div align="center">
 

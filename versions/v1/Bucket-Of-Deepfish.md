@@ -34,10 +34,14 @@ If a bucket of deepfish is named a certain name through an anvil, the deepfish i
 If a bucket of deepfish is inside a dispenser, the dispenser spawns the deepfish and water block in front of it upon activation, leaving an empty bucket inside. Dispensers cannot pick up deepfish with water buckets (the bucket is emptied).
 
 ## Advancements
+
+<div align="center">
+
 |                                 Icon                                  | Advancement | In-game description |
 |:---------------------------------------------------------------------:| ------- | ------- |
 | <img src="images/game/advancements/song_of_the_deep.png" width="64"/> | Song of the deep | Catch a Deepfish in a bucket |
 
+</div>
 <div align="center">
 
 ## Related Features
@@ -45,4 +49,4 @@ If a bucket of deepfish is inside a dispenser, the dispenser spawns the deepfish
 | [<img src="images/game/renders/mob/deepfish.png" alt="Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish) |
 |----------------------------------------------------------------------------------------------------------------------------------------|
 
-</div> Title | Description |
+</div>
