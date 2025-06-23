@@ -1,7 +1,8 @@
 <div align="center">
 
-| <img src="images/game/upscaled_textures/item/cruncher_egg.png" width="256"/> |
+|    <img src="images/game/renders/block/petrified_egg.png" width="256"/>      |
 |:----------------------------------------------------------------------------:|
+| <img src="images/game/upscaled_textures/item/petrified_egg.png" width="64"/> |
 
 | Attribute     | Value                                                                                                                                                                            |
 |:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

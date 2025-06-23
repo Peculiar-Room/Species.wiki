@@ -1,14 +1,14 @@
 <div align="center">
 
-| <img src="images/game/renders/block/bone_vertebra.png" width="256"/> |
-|:--------------------------------------------------------------------:|
+| <img src="images/game/renders/block/alphacene_mushroom_growth.png" width="256"/> |
+|:--------------------------------------------------------------------------------:|
 
 | Attribute     | Value                                                                                                                                                                            |
 |:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Version**   | [<img src="images/game/upscaled_textures/item/advancements/v2.png" alt="Update Two" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v2%29-Mobs-That-Time-Forgot) |
 | **Stackable** | Yes (64)                                                                                                                                                                         |
-| **Tool**      | ![pickaxe](images/game/custom/tool_pickaxe.png)                                                                                                                                  |
-| **Block ID**  | `species:bone_vertebra`                                                                                                                                                          |
+| **Tool**      | ![axe](images/game/custom/axe.png)                                                                                                                                               |
+| **Block ID**  | `species:alphacene_mushroom_growth`                                                                                                                                              |
 
 </div>
 
