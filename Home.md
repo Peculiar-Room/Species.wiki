@@ -8,6 +8,15 @@ This wiki is made to help people navigate all the features the mod offers. Almos
 
 Feel free to join the [The Peculiar Room](https://discord.gg/gt74VjsggK) discord server if you have any questions! 
 
+<div align="center">
+
+## Versions
+
+| [<img src="images/game/upscaled_textures/item/advancements/v1.png" alt="v1" width="64"/>](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release) | [<img src="images/game/upscaled_textures/item/advancements/v2.png" alt="v2" width="64"/>](https://github.com/Peculiar-Room/Species/wiki/%28v2%29-Mobs-That-Time-Forgot) | [<img src="images/game/upscaled_textures/item/advancements/v3.png" alt="v3" width="64"/>](https://github.com/Peculiar-Room/Species/wiki/Peaceless-Teaser) |
+|-------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+</div>
+
 ## Development
 The mod's updates are made as a collaborative effort between multiple core developers and guest artists. Each update has a specific theme - every mob is made based on this theme. Typically, the update adds 5 or 6 new mobs. 
 The core developers make the first five mobs.
