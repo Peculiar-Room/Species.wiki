@@ -3,11 +3,11 @@
 | <img src="images/game/upscaled_textures/mob_effect/gut_feeling.png" width="256"/> |
 |:----------------------------------------------------------------------------------|
 
-| Attribute               | Value                                                                                                                                                                            |
-|:------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Version**   | [<img src="images/game/upscaled_textures/item/advancements/v2.png" alt="Update Two" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v2%29-Mobs-That-Time-Forgot) |
-| **Effect ID**           | `species:gut_feeling`                                                                                                                                                            |
-| **In-game description** | Prevents all movement and spawns birt particles above the head of the affected entity.                                                                                           |
+| Attribute                 | Value                                                                                                                                                                            |
+|:--------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Version**               | [<img src="images/game/upscaled_textures/item/advancements/v2.png" alt="Update Two" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v2%29-Mobs-That-Time-Forgot) |
+| **Effect ID**             | `species:gut_feeling`                                                                                                                                                            |
+| **In-game description**   | Makes affected entities' stomachs rumble and wrench, making them feel almost as if a boss was planning to attack.                                                                |
 
 </div>
 
