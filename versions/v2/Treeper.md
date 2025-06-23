@@ -7,7 +7,7 @@
 |         Attribute | Value                                                                                                                                                                            |
 |------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |       **Version** | [<img src="images/game/upscaled_textures/item/advancements/v2.png" alt="Update Two" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v2%29-Mobs-That-Time-Forgot) |
-| **Health points** | `60` ( ![image](../../images/game/custom/heart_full.png) x `30` )                                                                                                                      |
+| **Health points** | `60` ( ![image](images/game/custom/heart_full.png) x `30` )                                                                                                                      |
 |      **Behavior** | Passive                                                                                                                                                                          |
 |        **Mob ID** | `species:treeper`                                                                                                                                                                |
 
@@ -59,7 +59,7 @@ They can be stood on and blocks can be placed directly on them.
 
 <div align="center">
 
-<img src="../../images/game/renders/mob/treeper_sleep.png" width="256"/>
+<img src="images/game/renders/mob/treeper_sleep.png" width="256"/>
 
 </div>
 
@@ -82,5 +82,9 @@ By default `#species:burns_treeper` contains `#minecraft:creeper_igniters`, whic
 <div align="center">
 
 ## Related Features
+
+|                                                                             Ancient Pinecone                                                                              |                                                                Trooper                                                                |
+|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------:|
+| [<img src="images/game/upscaled_textures/item/ancient_pinecone.png" alt="Ancient Pinecone" width="64" />](https://github.com/Peculiar-Room/Species/wiki/Ancient-Pinecone) | [<img src="images/game/renders/mob/trooper_4.png" alt="Trooper" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Trooper) |
 
 </div>

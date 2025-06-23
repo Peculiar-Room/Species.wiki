@@ -7,7 +7,7 @@
 |         Attribute | Value                                                                                                                                                                                                                            |
 |------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |       **Version** | [<img src="images/game/upscaled_textures/item/advancements/v2.png" alt="Update Two" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v2%29-Mobs-That-Time-Forgot)                                                 |
-| **Health points** | `10` ( ![image](../../images/game/custom/heart_full.png)![image](../../images/game/custom/heart_full.png)![image](../../images/game/custom/heart_full.png)![image](../../images/game/custom/heart_full.png)![image](../../images/game/custom/heart_full.png) ) |
+| **Health points** | `10` ( ![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png) ) |
 |      **Behavior** | Neutral                                                                                                                                                                                                                          |
 |        **Mob ID** | `species:trooper`                                                                                                                                                                                                                |
 
@@ -41,5 +41,9 @@ Designed by [Ninni](https://github.com/Peculiar-Room/Species/wiki#development).
 <div align="center">
 
 ## Related Features
+
+| Treeper                                                                                                                             |                                                                             Ancient Pinecone                                                                              |
+|-------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| [<img src="images/game/renders/mob/treeper.png" alt="Treeper" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Treeper) | [<img src="images/game/upscaled_textures/item/ancient_pinecone.png" alt="Ancient Pinecone" width="64" />](https://github.com/Peculiar-Room/Species/wiki/Ancient-Pinecone) |
 
 </div>
