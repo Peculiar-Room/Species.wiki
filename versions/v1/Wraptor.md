@@ -1,8 +1,8 @@
 <div align="center">
 
-|     ![wraptor](images/game/renders/mob/wraptor.gif)     | 
-|:-------------------------------------------------------:|
-| ![spawn_egg](images/game/custom/spawn_eggs/wraptor.png) |
+| <img src="images/game/renders/mob/wraptor.gif" width="512"/> | 
+|:------------------------------------------------------------:|
+|   ![spawn_egg](images/game/custom/spawn_eggs/wraptor.png)    |
 
 | Attribute    | Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | --------: |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -89,4 +89,4 @@ Baby wraptors born from eggs will not despawn naturally. Baby wraptors have natu
 Wraptors named `suzie` or `goth` will take on a unique skin.
 * from version 3.0 onwards the naming requirements will be either `susie` or `goth`
 
-![wraptor](images/game/renders/mob/wraptor_susie.gif)
+<img src="images/game/renders/mob/wraptor_susie.gif" width="512"/>

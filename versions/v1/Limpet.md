@@ -1,6 +1,6 @@
 <div align="center">
 
-|                     ![limpetgif](images/game/renders/mob/limpet.gif)                      | 
+|                <img src="images/game/renders/mob/limpet.gif" width="512"/>                | 
 |:-----------------------------------------------------------------------------------------:|
 | [<img src="images/game/custom/spawn_eggs/limpet.png" width="64"/>](## 'Limpet Spawn Egg') |
 
@@ -64,12 +64,12 @@ Limpet shells have `3` breaking stages, after which the shell will completely br
 
 Using a silk touch pickaxe on the limpet will remove only the minerals, leaving the shell intact. It will also grant the player an advancement.
 
-### Easter eggs
-Limpets named `Gary` will take on a unique skin. 
-![limpet(18)](images/game/renders/mob/limpet_gary.gif)
-
-
 ## Advancements
 | Icon   | Advancement | In-game description |
 | :--------: | ------- | ------- |
 | ![image](https://github.com/user-attachments/assets/cfaa487b-e847-475c-973a-782963319187) | The Conchequences of Hiding | Break the Shell of a Limpet using Silk Touch |
+
+
+### Easter eggs
+Limpets named `Gary` will take on a unique skin.
+<img src="images/game/renders/mob/limpet_gary.gif" width="512"/>

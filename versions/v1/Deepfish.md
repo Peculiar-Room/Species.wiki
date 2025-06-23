@@ -1,8 +1,8 @@
 <div align="center">
 
-| ![**Deepfish**](images/game/renders/mob/deepfish.png) | 
-|:-----------------------------------------------------:|
-| ![image](images/game/custom/spawn_eggs/deepfish.png)  |
+| <img src="images/game/renders/mob/deepfish.png" width="512"/> | 
+|:-------------------------------------------------------------:|
+|     ![image](images/game/custom/spawn_eggs/deepfish.png)      |
 
 | Attribute    | Value                                                                                                                                                     |
 | --------: |:----------------------------------------------------------------------------------------------------------------------------------------------------------|
