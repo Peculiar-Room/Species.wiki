@@ -7,7 +7,7 @@
 |         Attribute | Value                                                                                                                                                                            |
 |------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |       **Version** | [<img src="images/game/upscaled_textures/item/advancements/v2.png" alt="Update Two" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v2%29-Mobs-That-Time-Forgot) |
-| **Health points** | `60` ( ![image](images/game/custom/heart_full.png) x `30` )                                                                                                                      |
+| **Health points** | `60` ( ![image](../../images/game/custom/heart_full.png) x `30` )                                                                                                                      |
 |      **Behavior** | Passive                                                                                                                                                                          |
 |        **Mob ID** | `species:treeper`                                                                                                                                                                |
 
@@ -59,7 +59,7 @@ They can be stood on and blocks can be placed directly on them.
 
 <div align="center">
 
-<img src="images/game/renders/mob/treeper_sleep.png" width="256"/>
+<img src="../../images/game/renders/mob/treeper_sleep.png" width="256"/>
 
 </div>
 
