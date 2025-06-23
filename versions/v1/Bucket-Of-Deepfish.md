@@ -18,12 +18,12 @@ A bucket of deepfish, internally known as a deepfish bucket, is a deepfish insid
 
 
 ## Obtaining
-A bucket of deepfish can be obtained by using a [water bucket](https://minecraft.wiki/w/Water_Bucket) on a [deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish). Once a water bucket is used, the deepfish is picked up along with the water source block.
+A bucket of deepfish can be obtained by using a water bucket on a [deepfish](https://github.com/Peculiar-Room/Species/wiki/Deepfish). Once a water bucket is used, the deepfish is picked up along with the water source block.
 
 
 ## Usage
 
-Pressing use with a bucket of deepfish places a [water](https://minecraft.wiki/w/Water) source block, and spawns the deepfish back into the world, leaving an [empty bucket](https://minecraft.wiki/w/Bucket) in the [player](https://minecraft.wiki/w/Player)'s [inventory](https://minecraft.wiki/w/Inventory). Placing a bucket of deepfish in [the Nether](https://minecraft.wiki/w/The_Nether) causes the same [particles](https://minecraft.wiki/w/Particles) to appear that generate when a normal water bucket is placed in the Nether, and the deepfish is spawned alone.
+Pressing use with a bucket of deepfish places a water source block, and spawns the deepfish back into the world, leaving an empty bucket in the player's inventory. Placing a bucket of deepfish in the Nether causes the same particles to appear that generate when a normal water bucket is placed in the Nether, and the deepfish is spawned alone.
 
 deepfish caught in buckets then released do not despawn, unlike mobs that spawn naturally in their aquatic environments.
 
@@ -31,7 +31,7 @@ If a bucket of deepfish is named a certain name through an anvil, the deepfish i
 
 ### Only from version 3.0 onwards
 
-If a bucket of deepfish is inside a [dispenser](https://minecraft.wiki/w/Dispenser), the dispenser spawns the deepfish and water block in front of it upon activation, leaving an empty bucket inside. Dispensers cannot pick up deepfish with water buckets (the bucket is emptied).
+If a bucket of deepfish is inside a dispenser, the dispenser spawns the deepfish and water block in front of it upon activation, leaving an empty bucket inside. Dispensers cannot pick up deepfish with water buckets (the bucket is emptied).
 
 ## Advancements
 |                          Icon                          | Advancement | In-game description |
