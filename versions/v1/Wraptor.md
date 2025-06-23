@@ -89,4 +89,8 @@ Baby wraptors born from eggs will not despawn naturally. Baby wraptors have natu
 Wraptors named `suzie` or `goth` will take on a unique skin.
 * from version 3.0 onwards the naming requirements will be either `susie` or `goth`
 
+<div align="center">
+
 <img src="images/game/renders/mob/wraptor_susie.gif" width="256"/>
+
+</div>
