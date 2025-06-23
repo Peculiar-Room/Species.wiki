@@ -1,8 +1,8 @@
 <div align="center">
 
-| ![roombug(2)](https://github.com/user-attachments/assets/128f02a5-eb9b-4fec-92c9-ed9135f9fda5) | 
-| :--------: |
-| ![image](https://github.com/user-attachments/assets/49b5eebc-012f-4b89-8a7f-897859710cca) |
+|                  <img src="images/game/renders/mob/stackatick.png" width="512"/>                  | 
+|:-------------------------------------------------------------------------------------------------:|
+| [<img src="images/game/custom/spawn_eggs/stackatick.png" width="64"/>](## 'Stackatick Spawn Egg') |
 
 | Attribute    | Value |
 | --------: | :------- |
