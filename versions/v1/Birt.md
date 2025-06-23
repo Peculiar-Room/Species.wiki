@@ -44,9 +44,9 @@ Certain loud sounds can intefere with a birts antenna. This interference turns a
 Sounds that are considered as loud sounds are explosions, playing goat horns, playing a music disc on a jukebox, or ringing a bell.
 
 ## Advancements
-|                          Icon                           | Advancement | In-game description |
-|:-------------------------------------------------------:| ------- | ------- |
-| ![image](images/game/advancements/birt_is_the_word.png) | Birt is the word | Throw a birt egg at a warden and live to tell the tale |
+|                     Icon                                              | Advancement | In-game description |
+|:---------------------------------------------------------------------:| ------- | ------- |
+| <img src="images/game/advancements/birt_is_the_word.png" width="64"/> | Birt is the word | Throw a birt egg at a warden and live to tell the tale |
 
 <div align="center">
 

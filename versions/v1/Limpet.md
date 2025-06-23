@@ -95,7 +95,7 @@ Using a silk touch pickaxe on the limpet will remove only the minerals, leaving 
 ## Advancements
 |                                       Icon                                       | Advancement                 | In-game description |
 |:--------------------------------------------------------------------------------:|-----------------------------| ------- |
-|                ![image](images/game/advancements/gold_digger.png)                | Gold Digger                 | Break the Shell of a Limpet to collect its Gem |
+|         <img src="images/game/advancements/gold_digger.png" width="64"/>         | Gold Digger                 | Break the Shell of a Limpet to collect its Gem |
 | <img src="images/game/advancements/the_conchequences_of_hiding.png" width="64"/> | The Conchequences of Hiding | Preserve a Limpet's Shell by breaking it with Silk Touch |
 
 

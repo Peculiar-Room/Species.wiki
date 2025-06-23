@@ -71,10 +71,10 @@ Baby wraptors born from eggs will not despawn naturally. Baby wraptors have natu
 
 
 ## Advancements
-|                        Icon                        | Advancement | In-game description |
-|:--------------------------------------------------:| ------- | ------- |
-| ![image](images/game/advancements/clever_girl.png) | Clever Girl | Shear a Wraptor completely and face the consequences |
-| ![image](images/game/advancements/tough_love.png)  | Tough Love | Hatch a Wraptor Egg using an Anvil |
+|                               Icon                               | Advancement | In-game description |
+|:----------------------------------------------------------------:| ------- | ------- |
+| <img src="images/game/advancements/clever_girl.png" width="64"/> | Clever Girl | Shear a Wraptor completely and face the consequences |
+| <img src="images/game/advancements/tough_love.png" width="64"/>  | Tough Love | Hatch a Wraptor Egg using an Anvil |
 
 <div align="center">
 
