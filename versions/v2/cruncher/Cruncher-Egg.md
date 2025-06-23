@@ -1,8 +1,8 @@
 <div align="center">
 
-|     <img src="images/game/renders/block/cruncher_egg.png" width="512"/>      |
-|:----------------------------------------------------------------------------:|
-| <img src="images/game/upscaled_textures/item/cruncher_egg.png" width="256"/> |
+|     <img src="images/game/renders/block/cruncher_egg.png" width="512"/>     |
+|:---------------------------------------------------------------------------:|
+| <img src="images/game/upscaled_textures/item/cruncher_egg.png" width="64"/> |
 
 | Attribute     | Value                                                                                                                                                                            |
 |:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -13,6 +13,11 @@
 
 </div>
 
+<div align="center">
+
+<img src="images/game/renders/block/cruncher_egg_cracked.png" width="512"/>
+
+</div>
 
 ## Advancements
 
