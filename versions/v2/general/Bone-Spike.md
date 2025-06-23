@@ -1,7 +1,8 @@
 <div align="center">
 
-| <img src="images/game/upscaled_textures/block/bone_spike_up_tip.png" width="256"/> |
-|:----------------------------------------------------------------------------------:|
+|         <img src="images/game/renders/block/bone_spike.png" width="512"/>         |
+|:---------------------------------------------------------------------------------:|
+| <img src="images/game/upscaled_textures/block/bone_spike_up_tip.png" width="64"/> |
 
 | Attribute     | Value                                                                                                                                                                            |
 |:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -10,6 +11,11 @@
 | **Tool**      | ![pickaxe](images/game/custom/tool_pickaxe.png)                                                                                                                                  |
 | **Block ID**  | `species:bone_spike`                                                                                                                                                             |
 
+</div>
+
+<div align="center">
+<img src="images/game/renders/block/bone_spike_up.png" width="256"/>
+<img src="images/game/renders/block/bone_spike_down.png" width="256"/>
 </div>
 
 
