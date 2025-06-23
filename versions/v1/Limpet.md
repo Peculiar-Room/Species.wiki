@@ -24,6 +24,8 @@ They require a light level of `0`, and a skylight of `0` in order to spawn.
 
 Limpet type depends on various spawning conditions. 
 
+<div align="center">
+
 | Limpet Type                                                     | Y-Level                                                                                                   | Biome                                                                                                                                                                                                           |                             Spawn Weight                             | Mod Exclusive                                                                              |
 |:----------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------:|--------------------------------------------------------------------------------------------|
 | ![image](images/game/custom/limpet_ores/emerald.png) Emerald    | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> `16` to `30`                                   | [`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br /> ANY                    |               `80`<br />`30`<br />`20`<br />`5`<br />                | No                                                                                         |
@@ -33,6 +35,8 @@ Limpet type depends on various spawning conditions.
 | ![image](images/game/custom/limpet_ores/diamond.png) Diamond    | Below `16`                                                                                                | ANY                                                                                                                                                                                                             |                                 `35`                                 | No                                                                                         |
 | ![image](images/game/custom/limpet_ores/spinel.png) Spinel      | `-32` to `64`                                                                                             | ANY                                                                                                                                                                                                             |                                 `50`                                 | Yes, ([Caverns & Chasms](https://www.curseforge.com/minecraft/mc-mods/caverns-and-chasms)) |
 | ![image](images/game/custom/limpet_ores/uranium.png) Uranium    | ANY                                                                                                       | `alexscaves:toxic_caves`                                                                                                                                                                                        |                                 `10`                                 | Yes,  ([Alex's Caves](https://www.curseforge.com/minecraft/mc-mods/alexs-caves))           |
+
+</div>
 
 `#species:limpet_spawns` by default comprehends all the overworld biomes and toxic caves from Alex's Caves.
 
@@ -50,6 +54,8 @@ Fortune affects the amount of items dropped.
 
 The appropriate tool depends on the ore block specified in the limpet ore data file.
 
+<div align="center">
+
 | Item                                                               | Quantity  (Default) | Quantity (Fortune I) | Quantity (Fortune II) | Quantity (Fortune III) | Tool                                                                   
 |:-------------------------------------------------------------------|:--------------------|:---------------------|:----------------------|:-----------------------|:-----------------------------------------------------------------------|
 | ![image](images/game/custom/vanilla/emerald.png) Emerald           | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](images/game/custom/vanilla/iron_pickaxe.png) Iron or higher   |
@@ -60,12 +66,16 @@ The appropriate tool depends on the ore block specified in the limpet ore data f
 | ![image](images/game/custom/other_mods/spinel.png) Spinel          | `3` to `6`          | `3` to `7`           | `4` to `8`            | `4` to `9`             | ![image](images/game/custom/vanilla/stone_pickaxe.png) Stone or higher |
 | ![image](images/game/custom/other_mods/uranium.png) Uranium       | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](images/game/custom/vanilla/iron_pickaxe.png) Iron or higher   |
 
+</div>
+
 ## Behavior
 A limpet with a shell will resist all non-pickaxe attacks up to `12` hp. Limpets are capable of hiding in their shells, and they will do so when hit. Limpets that are hiding in their shell can be walked on, similar to a shulker.
 
 When a player holds a pickaxe in their hand, a limpet will sit in place and quiver, while making whimpering noises. Striking them breaks their shell by a stage and initiates a chase, where the limpet will attempt to run away from the player. The pickaxe will enter a `4` second cooldown ( `80` ticks ) for every successful hit in survival mode.
 
 Limpet shells have `3` breaking stages, after which the shell will completely break, leaving the limpet exposed and dropping its respective minerals. A partially broken shell can be repaired with its respective minerals. A limpet that has been repaired will not despawn. 
+
+<div align="center">
 
 | Limpet Type                                                      | Repair  Mineral                                                    | 
 |------------------------------------------------------------------|--------------------------------------------------------------------| 
@@ -78,6 +88,8 @@ Limpet shells have `3` breaking stages, after which the shell will completely br
 | ![image](images/game/custom/limpet_ores/spinel.png) Spinel       | ![image](images/game/custom/other_mods/spinel.png) Spinel          | 
 | ![image](images/game/custom/limpet_ores/uranium.png) Uranium     | ![image](images/game/custom/other_mods/uranium.png) Uranium        | 
 
+</div>
+
 Using a silk touch pickaxe on the limpet will remove only the minerals, leaving the shell intact. It will also grant the player an advancement.
 
 ## Advancements
@@ -88,4 +100,9 @@ Using a silk touch pickaxe on the limpet will remove only the minerals, leaving 
 
 ### Easter eggs
 Limpets named `Gary` will take on a unique skin.
+
+<div align="center">
+
 <img src="images/game/renders/mob/limpet_gary.gif" width="512"/>
+
+</div>
