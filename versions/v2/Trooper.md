@@ -42,4 +42,8 @@ Designed by [Ninni](https://github.com/Peculiar-Room/Species/wiki#development).
 
 ## Related Features
 
+| Treeper                                                                                                                             |                                                                             Ancient Pinecone                                                                              |
+|-------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| [<img src="images/game/renders/mob/treeper.png" alt="Treeper" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Treeper) | [<img src="images/game/upscaled_textures/item/ancient_pinecone.png" alt="Ancient Pinecone" width="64" />](https://github.com/Peculiar-Room/Species/wiki/Ancient-Pinecone) |
+
 </div>

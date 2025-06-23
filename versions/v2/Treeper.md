@@ -83,4 +83,8 @@ By default `#species:burns_treeper` contains `#minecraft:creeper_igniters`, whic
 
 ## Related Features
 
+|                                                                             Ancient Pinecone                                                                              |                                                                Trooper                                                                |
+|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------:|
+| [<img src="images/game/upscaled_textures/item/ancient_pinecone.png" alt="Ancient Pinecone" width="64" />](https://github.com/Peculiar-Room/Species/wiki/Ancient-Pinecone) | [<img src="images/game/renders/mob/trooper_4.png" alt="Trooper" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Trooper) |
+
 </div>

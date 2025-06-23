@@ -36,4 +36,8 @@
 
 ## Related Features
 
+| Treeper                                                                                                                             |                                                                Trooper                                                                |
+|-------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------:|
+| [<img src="images/game/renders/mob/treeper.png" alt="Treeper" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Treeper) | [<img src="images/game/renders/mob/trooper_4.png" alt="Trooper" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Trooper) |
+
 </div>
