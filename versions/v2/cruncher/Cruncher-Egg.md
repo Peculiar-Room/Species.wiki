@@ -15,7 +15,7 @@
 
 <div align="center">
 
-<img src="images/game/renders/block/cruncher_egg_cracked.png" width="512"/>
+<img src="images/game/renders/block/cruncher_egg_cracked.png" width="256"/>
 
 </div>
 
