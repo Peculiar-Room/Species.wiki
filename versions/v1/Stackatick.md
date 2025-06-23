@@ -4,67 +4,90 @@
 |:-------------------------------------------------------------------------------------------------:|
 | [<img src="images/game/custom/spawn_eggs/stackatick.png" width="64"/>](## 'Stackatick Spawn Egg') |
 
-| Attribute    | Value |
-| --------: | :------- |
-|       **Version** | [<img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Update One" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                                                                                                           |
-| **Health points** | `15` ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) x `7.5` ) |
-| **Behavior** | Passive |
-| **Mob ID** | `species:roombug` |
+| Attribute    | Value                                                                                                                                                              |
+| --------: |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|       **Version** | [<img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Update One" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release) |
+| **Health points** | `15` ( ![image](images/game/custom/heart_full.png) x `7.5` )                                                                                                       |
+| **Behavior** | Passive                                                                                                                                                            |
+| **Mob ID** | `species:stackatick`                                                                                                                                               |
 
 </div>
 
-Roombugs are large, lazy arthropods found lounging around in hot biomes. Their thick shells allow them to withstand heavy loads, and they can easily carry other mobs on top of them. Their trust can be gained using their affinity for honey. Designed by [Ninni](https://github.com/Peculiar-Room/Species/wiki#development). 
+* From version 3.0 onwards, roombugs will be replaced by stackaticks. This page will be on par with the 3.0 changes, but as a disclaimer, Roombugs in 2.0 cannot be controlled when ridden, cannot be bred, cannot be dyed, cannot be made quiet, cannot be stacked and do not fit to the block grid when sleeping
+
+Stackaticks are lazy arthropods found lounging around in hot biomes. Their thick shells resemble pottery and allow them to withstand heavy loads, so they can easily carry other mobs on top of them. Their trust can be gained using their affinity for honey. Once trusted they make a quirky little companion... Or a nice chair. Designed by [Ninni](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
-Roombugs spawn naturally in the overworld in biomes tagged `#roombug_spawns`. They spawn in small groups with `1` to `3` individuals.
+Stackaticks spawn naturally in the overworld in biomes tagged `#stackatick_spawns`. They spawn in small groups with `1` to `3` individuals.
 
-By default, `#roombug_spawns` comprehends `#minecraft:is_badlands` and `#minecraft:is_savanna` which (combined) includes the savanna, savanna plateau, windswept savanna, badlands, eroded badlands, and wooded badlands
+By default, `#stackatick_spawns` comprehends `#minecraft:is_badlands` and `#minecraft:is_savanna` which (combined) includes the savanna, savanna plateau, windswept savanna, badlands, eroded badlands, and wooded badlands
 
-Roombugs require a well-lit grass block to spawn on. The light level must be `8` or higher, provided by either sky-light or block-light. 
+Stackaticks require a well-lit grass block to spawn on. The light level must be `8` or higher, provided by either sky-light or block-light. 
 
 ## Drops
 
 - `1`-`3` experience points when killed by a player or tamed wolf.
 
+### Breeding
+Upon successful breeding, `1`–`7` experience points is dropped.
+
 ## Behavior
-Roombugs generally wander aimlessly. If harmed, the roombug flees for a few seconds. Roombugs are considered arthropods and take increased damage from the `Bane of Arthropods` enchantment.
+Stackaticks generally wander aimlessly, they follow players if they're holding any item from the `#stackatick_tempt_items` tag, which includes both `#stackatick_breed_items` and `#stackatick_tame_items`, so by default honeycomb and honeycomb blocks
 
-Roombugs can be stood on, similar to shulkers.
+If harmed, the stackatick flees for a few seconds.
 
-Unlike other animals, roombugs cannot be bred. 
+Stackaticks are considered arthropods and take increased damage from the `Bane of Arthropods` enchantment.
+
+Stackaticks can be stood on, similar to shulkers.
 
 ### Taming
-Roombugs can be tamed using honeycomb. Note that the amount of honeycombs required is random: Each has a `1⁄3` chance of taming the roombug.
+Stackaticks can be tamed using honeycomb. Note that the amount of honeycombs required is random: Each has a `1⁄3` chance of taming the stackatick.
 
-Tamed roombugs can be healed by feeding them honey bottles.
+Tamed stackaticks can be healed by feeding them honey bottles.
+
+### Dyeing
+Tamed Stackaticks can be dyed by shift right-clicking them with any dye, and their patterning can be washed off by right-clicking them with a water bucket.
 
 ### Movement
-Tamed rombugs will follow the player around, and if the player leaves a radius of `12` blocks around them, they will attempt to teleport. Note that roombugs will need extra room to teleport due to their size or the size of the mob on top of them. 
+Tamed stackaticks will follow the player around, and if the player leaves a radius of `12` blocks around them, they will attempt to teleport. Note that stackaticks will need extra room to teleport due to the possibilty of carrying a bigger mob on top of them.
 
-A tamed roombug can be made to 'sleep' by shift right-clicking it. This will send the roombug into sleep mode, and the roombug will begin to sleep while displaying 'z' particles and making snoring noises. In this state, other mobs can mount the roombug. Players may also mount a tamed roombug by right-clicking them, but their movement cannot be controlled.
+Players may also mount a stackatick by right-clicking them, but their movement can only be controlled if tamed.
 
-Shift right-clicking a sleeping roombug will command it to wake up.
+Stackaticks themselves are not fast, but controlling them can be an easy way to position them correctly to then make themsleep.
+
+
+### Sleep 
+A tamed stackatick can be made to 'sleep' by shift right-clicking it, and can be told to 'wake up' by shift right-clicking it again.
+
+When set to sleep, a stackatick will close its eyes and retreat its legs and antennas inside its body, fitting precisely in a 1 block space. 
+This can be useful if the player plans to incorporate them in builds.
+
+Sleeping stackaticks will display 'z' particles and make snoring noises unless they are dyed or standing on any block from the `#stackatick_is_comfy_on` tag, which by default includes all wool, wool carpets and beds.
+
+Stackatick shells are shaped in such a way that allows for them to be dropped on each other to make a tower.
+
 
 ### Transporting mobs
-A roombug in its sleeping state will allow certain mobs nearby to mount it, similar to a boat or minecart. The list of mobs that can mount a roombug is determined by various criteria. 
+A stackatick that's on the ground and in its sleeping state will allow certain mobs nearby to mount it, 
+similar to a boat or minecart.
+The list of mobs that can mount a stackatick is determined by various criteria. 
 
-In order to mount a roombug, any mob must;
-- Not be a roombug
-- Have a horizontal hitbox smaller than the roombug
+In order to mount a stackatick, any mob must;
+- Not be a stackatick
+- Have a horizontal hitbox smaller than the stackatick
 - Be a living entity
 - Not be a aquatic mob
 
+Stackaticks will keep the mob on their back even if they are commanded to wake up.
+They can walk around and even teleport along with them, 
+making them useful to transport mobs around your world.
+
+A mob can be dismounted from a stackatick by shift right-clicking the mob itself.
 
 
-Roombugs will keep the mob on their back even if they are commanded to wake up. They can walk around and even teleport with the mob on their back, making them useful to transport mobs around your world.
+### Breeding
+Feeding two stackaticks any item from the `#stackatick_breed_items` tag will result in them entering love mode. By default, the tag contains only honeycomb blocks.
 
-A mob can be dismounted from a roombug by shift right clicking the mob itself.
-
-<div align="center">
-
-![image](https://github.com/user-attachments/assets/e6ae2c05-d67c-49c8-b08c-7fa8c89a41b8)
-
-</div>
 
 ## Easter eggs
-Roombugs named `goofy aah`, `goofy ahh` or `goofy ah` have a unique silly stepping sound. 
+Stackaticks named `goofy aah`, `goofy ahh` or `goofy ah` have a unique silly stepping sound. 

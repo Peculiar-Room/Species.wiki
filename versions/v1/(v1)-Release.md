@@ -28,7 +28,9 @@ Initial release of the mod, including 5 brand-new mobs that influence gameplay i
 |----------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 
 ### Stackatick/Roombug
-* <img src="images/game/custom/spawn_eggs/stackatick.png" width="24"/> [Stackatick/Roombug](https://github.com/Peculiar-Room/Species/wiki/Stackatick)
+
+| [<img src="images/game/renders/mob/stackatick.png" alt="Stackatick" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Stackatick) |
+|----------------------------------------------------------------------------------------------------------------------------------------------|
 
 ### Limpet
 
