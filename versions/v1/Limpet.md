@@ -55,7 +55,7 @@ The appropriate tool depends on the ore block specified in the limpet ore data f
 | ![image](images/game/custom/vanilla/emerald.png) Emerald                                                    | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](images/game/custom/vanilla/iron_pickaxe.png) Iron or higher   |
 | ![image](images/game/custom/vanilla/coal.png) Coal                                                          | `12` to `24`        | `14` to `28`         | `16` to `31`          | `17` to `35`           | ![image](images/game/custom/vanilla/wood_pickaxe.png) Wood or higher   |
 | ![image](images/game/custom/vanilla/lapis_lazuli.png) Lapis Lazuli                                          | `8` to `16`         | `9` to `18`          | `10` to `21`          | `12` to `23`           | ![image](images/game/custom/vanilla/wood_pickaxe.png) Wood or higher   |
-| ![image](images/game/custom/vanilla/amethyst.png) Amethyst                                                  | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](images/game/custom/vanilla/wood_pickaxe.png) Wood or higher   |
+| ![image](images/game/custom/vanilla/amethyst_shard.png) Amethyst                                                  | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](images/game/custom/vanilla/wood_pickaxe.png) Wood or higher   |
 | ![image](images/game/custom/vanilla/diamond.png) Diamond                                                    | `3` to `6`          | `3` to `7`           | `4` to `8`            | `4` to `9`             | ![image](images/game/custom/vanilla/iron_pickaxe.png) Iron or higher   |
 | ![image](images/game/custom/limpet_ores/spinel.png) Spinel                                                  | `3` to `6`          | `3` to `7`           | `4` to `8`            | `4` to `9`             | ![image](images/game/custom/vanilla/stone_pickaxe.png) Stone or higher |
 | ![image](images/game/custom/limpet_ores/uranium.png) Uranium                                                | `4` to `8`          | `5` to `9`           | `5` to `10`           | `6` to `12`            | ![image](images/game/custom/vanilla/iron_pickaxe.png) Iron or higher   |
@@ -67,16 +67,16 @@ When a player holds a pickaxe in their hand, a limpet will sit in place and quiv
 
 Limpet shells have `3` breaking stages, after which the shell will completely break, leaving the limpet exposed and dropping its respective minerals. A partially broken shell can be repaired with its respective minerals. A limpet that has been repaired will not despawn. 
 
-| Limpet Type                                                     | Repair  Mineral                                                    | 
-|-----------------------------------------------------------------|--------------------------------------------------------------------| 
-| ![image](images/game/custom/limpet_ores/none.png) None          | ![image](images/game/custom/vanilla/bone_meal.png) Bonemeal        |
-| ![image](images/game/custom/limpet_ores/emerald.png) Emerald    | ![image](images/game/custom/vanilla/emerald.png) Emerald           |
-| ![image](images/game/custom/limpet_ores/coal.png) Coal          | ![image](images/game/custom/vanilla/coal.png) Coal                 |
-| ![image](images/game/custom/limpet_ores/lapis.png) Lapis Lazuli | ![image](images/game/custom/vanilla/lapis_lazuli.png) Lapis Lazuli | 
-| ![image](images/game/custom/limpet_ores/amethyst.png) Amethyst  | ![image](images/game/custom/vanilla/amethyst.png) Amethyst         | 
-| ![image](images/game/custom/limpet_ores/diamond.png) Diamond    | ![image](images/game/custom/vanilla/diamond.png) Diamond           | 
-| ![image](images/game/custom/limpet_ores/spinel.png) Spinel      | ![image](images/game/custom/other_mods/spinel.png) Spinel          | 
-| ![image](images/game/custom/limpet_ores/uranium.png) Uranium    | ![image](images/game/custom/other_mods/uranium.png) Uranium        | 
+| Limpet Type                                                          | Repair  Mineral                                                    | 
+|----------------------------------------------------------------------|--------------------------------------------------------------------| 
+| ![image](images/game/custom/limpet_ores/none.png) None               | ![image](images/game/custom/vanilla/bone_meal.png) Bonemeal        |
+| ![image](images/game/custom/limpet_ores/emerald.png) Emerald         | ![image](images/game/custom/vanilla/emerald.png) Emerald           |
+| ![image](images/game/custom/limpet_ores/coal.png) Coal               | ![image](images/game/custom/vanilla/coal.png) Coal                 |
+| ![image](images/game/custom/limpet_ores/lapis.png) Lapis Lazuli      | ![image](images/game/custom/vanilla/lapis_lazuli.png) Lapis Lazuli | 
+| ![image](images/game/custom/limpet_ores/amethyst_shard.png) Amethyst | ![image](images/game/custom/vanilla/amethyst_shard.png) Amethyst         | 
+| ![image](images/game/custom/limpet_ores/diamond.png) Diamond         | ![image](images/game/custom/vanilla/diamond.png) Diamond           | 
+| ![image](images/game/custom/limpet_ores/spinel.png) Spinel           | ![image](images/game/custom/other_mods/spinel.png) Spinel          | 
+| ![image](images/game/custom/limpet_ores/uranium.png) Uranium         | ![image](images/game/custom/other_mods/uranium.png) Uranium        | 
 
 Using a silk touch pickaxe on the limpet will remove only the minerals, leaving the shell intact. It will also grant the player an advancement.
 
