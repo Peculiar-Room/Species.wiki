@@ -7,7 +7,7 @@
 |:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Version**   | [<img src="images/game/upscaled_textures/item/advancements/v2.png" alt="Update Two" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v2%29-Mobs-That-Time-Forgot) |
 | **Stackable** | Yes (64)                                                                                                                                                                         |
-| **Tool**      | ![axe](images/game/custom/axe.png)                                                                                                                                               |
+| **Tool**      | ![axe](images/game/custom/tool_axe.png)                                                                                                                                          |
 | **Block ID**  | `species:alphacene_mushroom_growth`                                                                                                                                              |
 
 </div>
