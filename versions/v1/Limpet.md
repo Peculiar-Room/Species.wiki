@@ -67,16 +67,16 @@ When a player holds a pickaxe in their hand, a limpet will sit in place and quiv
 
 Limpet shells have `3` breaking stages, after which the shell will completely break, leaving the limpet exposed and dropping its respective minerals. A partially broken shell can be repaired with its respective minerals. A limpet that has been repaired will not despawn. 
 
-| Limpet Type                                                          | Repair  Mineral                                                    | 
-|----------------------------------------------------------------------|--------------------------------------------------------------------| 
-| ![image](images/game/custom/limpet_ores/none.png) None               | ![image](images/game/custom/vanilla/bone_meal.png) Bonemeal        |
-| ![image](images/game/custom/limpet_ores/emerald.png) Emerald         | ![image](images/game/custom/vanilla/emerald.png) Emerald           |
-| ![image](images/game/custom/limpet_ores/coal.png) Coal               | ![image](images/game/custom/vanilla/coal.png) Coal                 |
-| ![image](images/game/custom/limpet_ores/lapis.png) Lapis Lazuli      | ![image](images/game/custom/vanilla/lapis_lazuli.png) Lapis Lazuli | 
-| ![image](images/game/custom/limpet_ores/amethyst_shard.png) Amethyst | ![image](images/game/custom/vanilla/amethyst_shard.png) Amethyst         | 
-| ![image](images/game/custom/limpet_ores/diamond.png) Diamond         | ![image](images/game/custom/vanilla/diamond.png) Diamond           | 
-| ![image](images/game/custom/limpet_ores/spinel.png) Spinel           | ![image](images/game/custom/other_mods/spinel.png) Spinel          | 
-| ![image](images/game/custom/limpet_ores/uranium.png) Uranium         | ![image](images/game/custom/other_mods/uranium.png) Uranium        | 
+| Limpet Type                                                      | Repair  Mineral                                                    | 
+|------------------------------------------------------------------|--------------------------------------------------------------------| 
+| ![image](images/game/custom/limpet_ores/none.png) None           | ![image](images/game/custom/vanilla/bone_meal.png) Bonemeal        |
+| ![image](images/game/custom/limpet_ores/emerald.png) Emerald     | ![image](images/game/custom/vanilla/emerald.png) Emerald           |
+| ![image](images/game/custom/limpet_ores/coal.png) Coal           | ![image](images/game/custom/vanilla/coal.png) Coal                 |
+| ![image](images/game/custom/limpet_ores/lapis.png) Lapis Lazuli  | ![image](images/game/custom/vanilla/lapis_lazuli.png) Lapis Lazuli | 
+| ![image](images/game/custom/limpet_ores/amethyst.png) Amethyst   |  ![image](images/game/custom/vanilla/amethyst_shard.png) Amethyst  | 
+| ![image](images/game/custom/limpet_ores/diamond.png) Diamond     | ![image](images/game/custom/vanilla/diamond.png) Diamond           | 
+| ![image](images/game/custom/limpet_ores/spinel.png) Spinel       | ![image](images/game/custom/other_mods/spinel.png) Spinel          | 
+| ![image](images/game/custom/limpet_ores/uranium.png) Uranium     | ![image](images/game/custom/other_mods/uranium.png) Uranium        | 
 
 Using a silk touch pickaxe on the limpet will remove only the minerals, leaving the shell intact. It will also grant the player an advancement.
 
