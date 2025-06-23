@@ -31,9 +31,12 @@ Initial release of the mod, including 5 brand-new mobs that influence gameplay i
 * <img src="images/game/custom/spawn_eggs/stackatick.png" width="24"/> [Stackatick/Roombug](https://github.com/Peculiar-Room/Species/wiki/Stackatick)
 
 ### Limpet
-* <img src="images/game/custom/spawn_eggs/limpet.png" width="24"/> [Limpet](https://github.com/Peculiar-Room/Species/wiki/Limpet)
+
+| [<img src="images/game/renders/mob/limpet.png" alt="Limpet" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Limpet) |
+|----------------------------------------------------------------------------------------------------------------------------------|
 
 ### Wraptor 
+
 | [<img src="images/game/renders/mob/wraptor_stage_0.png" alt="Wraptor" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor) | [<img src="images/game/upscaled_textures/item/wraptor_egg.png" alt="Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Egg) | [<img src="images/game/upscaled_textures/item/cracked_wraptor_egg.png" alt="Cracked Wraptor Egg" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Cracked-Wraptor-Egg) | [<img src="images/game/renders/generation/wraptor_coop.png" alt="Wraptor Coop" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Wraptor-Coop) |
 |---------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------:|
 

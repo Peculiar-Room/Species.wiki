@@ -1,15 +1,15 @@
 <div align="center">
 
-|![limpetgif](https://github.com/user-attachments/assets/876766e4-ad43-4ded-bf51-61e5cbf5bf35)| 
-| :--------: |
-|![image](https://github.com/user-attachments/assets/2d976019-f189-47f1-8917-dc7c2f562b1e)|
+|                     ![limpetgif](images/game/renders/mob/limpet.gif)                      | 
+|:-----------------------------------------------------------------------------------------:|
+| [<img src="images/game/custom/spawn_eggs/limpet.png" width="64"/>](## 'Limpet Spawn Egg') |
 
-| Attribute    | Value |
-| --------: | :------- |
-|       **Version** | [<img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Update One" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                                                                                                           |
-| **Health points** | `10` ( ![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![image](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83) ) |
-| **Behavior** | Passive |
-| **Mob ID** | `species:limpet` |
+| Attribute    | Value                                                                                                                                                                                                                            |
+| --------: |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|       **Version** | [<img src="images/game/upscaled_textures/item/advancements/v1.png" alt="Update One" width="64" />](https://github.com/Peculiar-Room/Species/wiki/%28v1%29-Release)                                                               |
+| **Health points** | `10` ( ![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png)![image](images/game/custom/heart_full.png) ) |
+| **Behavior** | Passive                                                                                                                                                                                                                          |
+| **Mob ID** | `species:limpet`                                                                                                                                                                                                                 |
 
 </div>
 
@@ -20,13 +20,13 @@ Limpets are a shy mollusk found all across the overworld. Their unique shells ca
 Limpets spawn naturally on stone, granite, diorite, andesite, tuff, and deepslate. They can spawn in any biome except biomes in the `#species:without_limpet_spawns` tag. They require a light level of `0`, and a sky light of `0` in order to spawn.
 Limpet type depends on various spawning conditions. 
 
-| Limpet Type    | Y-Level | Biome | Chance |
-| :-------- | ------- | ------- | :-------: |
-| ![image](https://i.imgur.com/cOWBtY2.png) Emerald | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> `16` to `30` |[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br /> ANY | `80%`<br />`30%`<br />`20%`<br />`5%`<br /> |
-| ![image](https://i.imgur.com/wleXY2u.png) Coal | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> Above `30`<br /> `16` to `30`<br /> Below `16` | [`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br /> ANY<br /> ANY<br /> ANY | `20%` <br /> `50%` <br /> `60%` <br />`80%` <br />`65%` <br />`45%` <br />|
-| ![image](https://i.imgur.com/f1xvvZl.png) Lapis Lazuli | `30` to `64` <br />  `16` to `30` <br />Above `30` <br /> `16` to `30`<br /> Below `16` | [`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>ANY<br />ANY<br />ANY<br /> | `20%` <br /> `10%` <br /> `20%` <br /> `20%` <br /> `20%` |
-| ![image](https://i.imgur.com/pgq4PDp.png) Amethyst | `16` to `30` | ANY | `10%` |
-| ![image](https://i.imgur.com/BUPjtPi.png) Diamond | Below `16` | ANY | `35%` |
+| Limpet Type    | Y-Level | Biome |                                   Chance                                   |
+| :-------- | ------- | ------- |:--------------------------------------------------------------------------:|
+| ![image](https://i.imgur.com/cOWBtY2.png) Emerald | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> `16` to `30` |[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br /> ANY |                `80%`<br />`30%`<br />`20%`<br />`5%`<br />                 |
+| ![image](https://i.imgur.com/wleXY2u.png) Coal | Above `64` <br /> `30` to `64` <br />  `16` to `30` <br /> Above `30`<br /> `16` to `30`<br /> Below `16` | [`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br /> ANY<br /> ANY<br /> ANY | `20%` <br /> `50%` <br /> `60%` <br />`80%` <br />`65%` <br />`45%` <br /> |
+| ![image](https://i.imgur.com/f1xvvZl.png) Lapis Lazuli | `30` to `64` <br />  `16` to `30` <br />Above `30` <br /> `16` to `30`<br /> Below `16` | [`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>[`#minecraft:is_mountain`](https://minecraft.wiki/w/Tag)<br/>ANY<br />ANY<br />ANY<br /> |         `20%` <br /> `10%` <br /> `20%` <br /> `20%` <br /> `20%`          |
+| ![image](https://i.imgur.com/pgq4PDp.png) Amethyst | `16` to `30` | ANY |                                   `10%`                                    |
+| ![image](https://i.imgur.com/BUPjtPi.png) Diamond | Below `16` | ANY |                                   `35%`                                    |
 
 `#species:without_limpet_spawns` by default only comprehends the deep dark
 
@@ -66,7 +66,7 @@ Using a silk touch pickaxe on the limpet will remove only the minerals, leaving 
 
 ### Easter eggs
 Limpets named `Gary` will take on a unique skin. 
-![limpet(18)](https://github.com/user-attachments/assets/00959a9e-0cef-4b2f-9eb6-96d0eef5d311)
+![limpet(18)](images/game/renders/mob/limpet_gary.gif)
 
 
 ## Advancements
