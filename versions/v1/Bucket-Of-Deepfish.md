@@ -46,7 +46,8 @@ If a bucket of deepfish is inside a dispenser, the dispenser spawns the deepfish
 
 ## Related Features
 
+|                                                                Deepfish                                                                |
+|:--------------------------------------------------------------------------------------------------------------------------------------:|
 | [<img src="images/game/renders/mob/deepfish.png" alt="Deepfish" width="100"/>](https://github.com/Peculiar-Room/Species/wiki/Deepfish) |
-|----------------------------------------------------------------------------------------------------------------------------------------|
 
 </div>
