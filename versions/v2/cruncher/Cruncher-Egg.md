@@ -13,6 +13,16 @@
 </div>
 
 
+## Advancements
+
+<div align="center">
+
+|                                  Icon                                   | Advancement        | In-game description                      |
+|:-----------------------------------------------------------------------:|--------------------|------------------------------------------|
+| <img src="images/game/advancements/tastes_interesting.png" width="64"/> | Tastes Interesting | Obtain a Cruncher Egg                    |
+|     <img src="images/game/advancements/we're_back.png" width="64"/>     | We're Back         | Have all Ancient Eggs in your inventory  |
+
+</div>
 <div align="center">
 
 ## Related Features
