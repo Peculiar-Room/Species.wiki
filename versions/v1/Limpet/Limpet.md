@@ -13,8 +13,6 @@
 
 </div>
 
-* Uranium and Spinel limpets are only present from version 3.0 onwards, same thing for the datapack system to implement new variants and other tweaks.
-
 Limpets are a shy mollusk found all across the overworld. Their unique shells can occasionally have minerals on them. The type of mineral depends on the limpet's environment. These minerals can be extracted, but not before chasing the limpet down. Designed by [GLaDOS edition](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
