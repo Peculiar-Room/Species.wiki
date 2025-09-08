@@ -32,9 +32,8 @@ Wraptors ( and their [eggs](https://github.com/Peculiar-Room/Species/wiki/Wrapto
 - `1`-`3` experience points when killed by a player or tamed wolf. Baby wraptors (?)
 
 ### Shearing
-Each time they are sheared, wraptors give `2`-`7` feathers and do not take any damage. 
+Each time they are sheared, wraptors give `1`-`4` feathers and do not take any damage. 
 This is not affected by Fortune or Looting.
-* from version 3.0 onwards wraptor will give `1`-`4` feathers
 
 ### Breeding
 Upon successful breeding, `1`–`7` experience points is dropped.
@@ -49,9 +48,7 @@ When in the overworld or the end, wraptors begin to shiver. A few seconds after 
 Naturally spawned wraptors will despawn over time, you can prevent this by simply interacting them successfully once, like feeding them in order to breed them or shearing them.
 
 ### Shearing 
-Wraptors have `4` stages of feathers. Each stage can be sheared once to drop feathers. After being completely sheared, a pair of hidden wings will be revealed, and the wraptor will roar and attack the player that sheared it. Wraptors that have been hatched from eggs will not attack players when sheared fully. 
-
-* from version 3.0 onwards wraptor will have `5` stages of feathers
+Wraptors have `5` stages of feathers. Each stage can be sheared once to drop feathers. After being completely sheared, a pair of hidden wings will be revealed, and the wraptor will roar and attack the player that sheared it. Wraptors that have been hatched from eggs will not attack players when sheared fully. 
 
 `150` seconds (`450` ticks) after being sheared, wraptors will begin to regrow their feathers, one stage at a time. 
 
