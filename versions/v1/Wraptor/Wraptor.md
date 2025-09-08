@@ -14,7 +14,6 @@
 
 </div>
 
-* Wraptors will be remodelled in version 3.0, the wiki here is displaying the new designs
 
 A large, neutral avian found in warped forests, these creatures can be spotted donning glamorous turquoise coats, and with the right care, can prove to be a reliable source of feathers. Beware their tempers, however, as wild Wraptors will burst into a flurry of rage if completely bereaved of their plumage. Designed by [Noonyeyz](https://github.com/Peculiar-Room/Species/wiki#development). 
 
