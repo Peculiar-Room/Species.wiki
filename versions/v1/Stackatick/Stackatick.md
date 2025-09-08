@@ -51,7 +51,7 @@ Tamed stackaticks will follow the player around, and if the player leaves a radi
 
 Players may also mount a stackatick by right-clicking them, but their movement can only be controlled if tamed.
 
-Stackaticks themselves are not fast, but controlling them can be an easy way to position them correctly to then make themsleep.
+Stackaticks themselves are not fast, but controlling them can be an easy way to position them correctly to then make them sleep.
 
 
 ### Sleep 
