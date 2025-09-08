@@ -13,8 +13,6 @@
 
 </div>
 
-* From version 3.0 onwards, roombugs will be replaced by stackaticks. This page will be on par with the 3.0 changes, but as a disclaimer, Roombugs in 2.0 cannot be controlled when ridden, cannot be bred, cannot be dyed, cannot be made quiet, cannot be stacked and do not fit to the block grid when sleeping
-
 Stackaticks are lazy arthropods found lounging around in hot biomes. Their thick shells resemble pottery and allow them to withstand heavy loads, so they can easily carry other mobs on top of them. Their trust can be gained using their affinity for honey. Once trusted they make a quirky little companion... Or a nice chair. Designed by [Ninni](https://github.com/Peculiar-Room/Species/wiki#development). 
 
 ## Spawning
